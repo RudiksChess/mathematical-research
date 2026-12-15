@@ -1,0 +1,4 @@
+Positive words 18355
+Spare roots 4589
+Nonnegative balance among spare roots 4580
+Distinct count and residue pairs 188

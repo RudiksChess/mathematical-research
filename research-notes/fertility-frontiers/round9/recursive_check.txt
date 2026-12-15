@@ -1,0 +1,9 @@
+Base labels 2 first level 8 second level 16
+First-level products and numbers of distinct offsets
+15130397951 4
+27835312261 4
+29859103921 4
+54931633931 4
+Nested recoveries from the product offset alone 16
+Exact retained coefficients at the three levels 8 7 6
+Toy scales only. No asymptotic estimates tested.

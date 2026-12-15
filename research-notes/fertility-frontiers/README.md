@@ -11,6 +11,13 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Ninth review packet
+
+[Round nine](round9/README.md) proposes an equivalence between the two
+sharp prime-row conjectures, a stronger lower bound for typical rows and
+a second-order estimate using products of the first primes. The
+unconditional quarter is open. See the [finite checks](round9/verify.sh).
+
 ## Eighth review packet
 
 [Round eight](round8/README.md) studies growth within the finite prime rows.

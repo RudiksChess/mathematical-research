@@ -1,0 +1,7 @@
+cumulative lift checks 597688
+level 1 charge checks 132182
+level 2 charge checks 44703
+level 3 charge checks 11099
+nonempty residue checks 7952
+normalized positive words 16927
+four-factor example 36 letters, H 12155 D 311249 offsets {17: 98, 13: 62, 11: 47, 5: 14}
