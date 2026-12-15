@@ -1,0 +1,6 @@
+0 0 875
+0 1 337
+1 0 195
+1 1 143
+Nonempty prefixes with mean below 7/2: 22
+Both polynomial identities passed through their degree bounds

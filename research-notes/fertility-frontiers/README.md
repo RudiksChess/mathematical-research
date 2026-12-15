@@ -11,6 +11,15 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Thirteenth review packet
+
+[Round thirteen](round13/README.md) gives an ordering restriction and
+quantitative bounds for two steps against three or more. The collision
+exponent clears the target on [specified ranges](round13/ranges.md).
+A [depth hierarchy](round13/growth.md) explains the limits of fixed-depth
+constructions on typical primes. The global bound and the unconditional
+quarter remain open. See the [verification suite](round13/verify.sh).
+
 ## Twelfth review packet
 
 [Round twelve](round12/README.md) gives local forms of three-coefficient

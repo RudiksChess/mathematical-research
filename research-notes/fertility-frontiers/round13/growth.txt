@@ -1,0 +1,7 @@
+('depth one', 3440)
+('depth-one losses', 540)
+('positive hare words', 18355)
+('positive unit words', 10988)
+('stopping tests', 97113)
+codes 388 forests 443
+doubled seeds 9, successive promotions 4, wraps 12
