@@ -11,6 +11,13 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Eighth review packet
+
+[Round eight](round8/README.md) studies growth within the finite prime rows.
+It proposes upper and lower constants, a quantitative estimate for typical
+rows, structural constraints on extremizers and an exact extremal law for
+binary cut sums. These are written arguments with [finite tests](round8/verify.sh).
+
 ## Seventh review packet
 
 [Round seven](round7/README.md) verifies the full finite versus cofinite
