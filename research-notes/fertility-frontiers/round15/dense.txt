@@ -1,0 +1,5 @@
+dense masks 130076
+paired determinants 978
+signed examples 502
+single determinants 502
+sparse masks 992

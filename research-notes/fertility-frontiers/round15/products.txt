@@ -1,0 +1,6 @@
+order 3 products 15 shifts 60 coprime pairs decoded 1627
+order 4 products 15 shifts 60 coprime pairs decoded 1631
+order 5 products 15 shifts 60 coprime pairs decoded 1661
+order 6 products 15 shifts 60 coprime pairs decoded 1600
+order 7 products 15 shifts 60 coprime pairs decoded 1585
+One-step potential and width inequalities checked through order 10000.

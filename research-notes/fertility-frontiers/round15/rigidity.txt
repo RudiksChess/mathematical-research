@@ -1,0 +1,8 @@
+Mixed-mode expansions with fixed doubled count: 528
+Ordinary translated sign sequences: 8000
+Mixed comparisons with at most one sign change: 92224
+Of these, strict jumps over zero: 17624
+Tied counts (modes, H, D1, D2): (0, 0, 0) 25472 534082 499614
+Tied counts (modes, H, D1, D2): (0, 1, 0) 614 5381 4993
+Tied counts (modes, H, D1, D2): (1, 1, 1) 786 8184 8066
+Nonexpansive convolutions by z: 3566

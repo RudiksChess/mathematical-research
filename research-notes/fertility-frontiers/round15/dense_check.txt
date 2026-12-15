@@ -1,0 +1,4 @@
+Nonempty masks, sparse and dense: 33793 97215
+Signed Laurent identities on all suffixes: 32805
+Nonsingular single and paired systems: 2026 3694
+Subsets skipped by the paired row condition: 179

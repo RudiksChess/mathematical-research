@@ -1,0 +1,6 @@
+Exact moment expansion identities: 2256
+Reference pairs, tail minors and Cramer scale tests: (58, 78, 418)
+Small block length 2 distinct normalized jets 75
+Small block length 3 distinct normalized jets 375
+Small block length 4 distinct normalized jets 1875
+Both integer grouping checks passed.
