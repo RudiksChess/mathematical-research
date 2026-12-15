@@ -11,6 +11,23 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Fifth review packet
+
+[Round five](round5/README.md) adds a Lean proof for the whole progression
+$283+130j$ and all seven known realizations in the row $H=17$. It
+proposes a finite versus cofinite classification of rows, lower bounds
+for finite row sizes, large Cartesian products of attainable counts,
+a one-divisor criterion and new estimates for short witnesses.
+
+## Fourth review packet
+
+[Round four](round4/README.md) gives Lean certificates for prime
+diagonal values 223, 233 and 283. This settles existence. Earlier
+notes about the search for a first example describe the state before
+these certificates. A proposed density theorem, a finite search for
+the least such prime, subpolynomial hare witnesses and strict moment
+inequalities are separate written results awaiting review.
+
 ## Third review packet
 
 [Round three](round3/README.md) gives a proposed finite reduction for
@@ -22,7 +39,7 @@ for almost all prime counts.
 
 [Round two](round2/README.md) extends this work to the seven and eleven
 rows, shorter hare witnesses and the dependence of agreement on the order
-of the multiplicities. The verification command below runs all three rounds.
+of the multiplicities. The verification command below runs all five rounds.
 
 ## 1. What to review first
 
@@ -92,7 +109,7 @@ The Catalan shape bound supplies the matching lower bound $L(f)\ge\log_4 f$.
 
 ## Reproduction
 
-From this folder, run `bash verify.sh` with unoptimized Python 3.9+.
+From this folder, run `bash verify.sh` with unoptimized Python 3.9+ and a C++17 compiler (Clang or GCC).
 Use `bash verify.sh --lean` to include the Lean proofs. That step expects
 a neighboring checkout of [joint-fertility at 978bf0b](https://github.com/RudiksChess/joint-fertility/tree/978bf0b1ac057af844fc65b995aac45eac16ad77)
 or set JOINT_ROOT to the absolute path of that checkout. It uses the pinned Lean

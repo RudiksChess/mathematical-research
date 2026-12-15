@@ -21,7 +21,7 @@ I work on combinatorics, mathematical logic and verified algorithms. This reposi
 
 ## Research workspace
 
-The [stack-sorting review packet](research-notes/fertility-frontiers/round3/) collects a proposed finite reduction for prime diagonal counts, shorter witnesses and agreement probabilities. It includes reproducible checks and lists the questions that remain open. The new proofs await independent review.
+The [stack-sorting review packet](research-notes/fertility-frontiers/round5/) includes a Lean proof of the full diagonal progression $283+130j$. The proposed classification of prime and composite rows, large products of attainable counts and witness length bounds await independent review.
 
 - [Open questions](open-problems/) and [conjectures](conjectures/) separate questions under investigation from precise proposed statements.
 - [Literature](literature/) records source questions and related work.

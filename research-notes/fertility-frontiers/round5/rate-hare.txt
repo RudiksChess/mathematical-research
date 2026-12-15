@@ -1,0 +1,7 @@
+dimension 2 target digits 34 trials 33
+dimension 3 target digits 53 trials 13
+dimension 4 target digits 83 trials 4060
+dimension 5 target digits 129 trials 612
+dimension 6 target digits 198 trials 56781
+416 exact rational checks of leading derivative terms
+756 exact checks of the bilinear inequality
