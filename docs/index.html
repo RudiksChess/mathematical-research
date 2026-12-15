@@ -47,7 +47,7 @@
     <p class="label">Applied mathematics</p>
     <h1 id="name">Rudik Rompich</h1>
     <p class="university" lang="es">Universidad del Valle de Guatemala</p>
-    <p class="bio">I study combinatorics on words and formalize proofs in Lean 4. My current work asks how many different inputs can produce the same word after one pass through a sorting stack.</p>
+    <p class="bio">I study combinatorics on words and formalize proofs in Lean 4. I count the inputs that yield a given word after one pass through a sorting stack. I also contribute to the <a href="#riemann">Riemann hypothesis project</a>.</p>
     <div class="contact">
       <a href="mailto:rom19857@uvg.edu.gt"><svg width="19" height="16" viewBox="0 0 21 16" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><rect x="1" y="1" width="19" height="14" rx="2"/><path d="m1.5 2 9 7 9-7"/></svg>rom19857@uvg.edu.gt</a>
       <a href="https://orcid.org/0009-0000-0506-5493" rel="me" class="external">ORCID iD</a>
@@ -116,9 +116,23 @@
 <article><span class="label">01 &nbsp; / &nbsp; Thesis</span>
 <div><h3>Propositional completeness &amp; Quicksort</h3><p>Two case studies in Lean 4. The first uses Kalmár’s lemma to prove completeness for classical propositional logic. The second proves that Quicksort returns a sorted permutation of its input.</p>
 <div class="links"><a class="external" href="https://github.com/RudiksChess/lean_execution/blob/main/Thesis/Prop/Completeness.lean">Completeness</a><a class="external" href="https://github.com/RudiksChess/lean_execution/blob/main/Thesis/Sort/Quicksort.lean">Quicksort</a></div></div></article>
-<article><span class="label">02 &nbsp; / &nbsp; Open source</span>
-<div><h3>Proof maintenance in Lean</h3><p>Contributions to the Lean community’s Riemann hypothesis project include simplifying proofs in <i>p</i>-adic comparison and removing local elaboration settings in étale cohomology.</p>
-<div class="links"><a class="external" href="https://github.com/leanprover-community/riemann-hypothesis/pull/6431">PR #6431</a><a class="external" href="https://github.com/leanprover-community/riemann-hypothesis/pull/1493">PR #1493</a></div></div></article>
+<article id="riemann">
+  <span class="label">02 &nbsp; / &nbsp; Open source</span>
+  <div>
+    <h3>The Riemann hypothesis in Lean 4</h3>
+    <p>In November 2026, the Lean community merged 35 of my pull requests to its
+      <a href="https://github.com/leanprover-community/riemann-hypothesis">Riemann hypothesis project</a>.
+      My contributions focus on making the formal proofs easier to read and maintain.</p>
+    <p>In the <i>p</i>-adic comparison library, I replaced nine rewrite steps with
+      <a href="https://github.com/leanprover-community/riemann-hypothesis/pull/6431">explicit chains of equalities</a>.
+      In étale cohomology, I removed <a href="https://github.com/leanprover-community/riemann-hypothesis/pull/1493">24 local Lean settings</a>
+      across 22 files while preserving the theorem statements.</p>
+    <div class="links">
+      <a class="external" href="https://github.com/RudiksChess/riemann-hypothesis">My GitHub fork</a>
+      <a class="external" href="https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+is%3Amerged+author%3ARudiksChess">All merged pull requests</a>
+    </div>
+  </div>
+</article>
 <article><span class="label">03 &nbsp; / &nbsp; Teaching</span>
 <div><h3 lang="es">Lean para matemáticos</h3><p>An interactive guide in Spanish, from lambda calculus and types to natural deduction and verification of sorting algorithms.</p>
 <div class="links"><a class="external" href="https://tesis.rudiks.com/">Read the guide</a><a class="external" href="https://github.com/RudiksChess/lean-para-matematicos">Source</a></div></div></article>

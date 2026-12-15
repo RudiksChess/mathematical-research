@@ -27,7 +27,10 @@ h1,h2,h3 {font:400 1em/1.17 var(--serif); text-wrap:pretty}
 h1 {font-size:clamp(52px,5.6vw,76px);letter-spacing:-.052em;margin:8px 0}
 h2 {font-size:39px;letter-spacing:-.035em;border-bottom:1px solid var(--ink);padding-bottom:14px}
 h3 {font-size:clamp(25px,2.3vw,31px);letter-spacing:-.024em}
-section[id] {scroll-margin-top:28px;padding-bottom:48px}
+section[id], article[id] {scroll-margin-top:28px}
+section[id] {padding-bottom:48px}
+.bio a, #riemann p a {display:inline-block; text-decoration:underline; text-decoration-color:#91aeb9}
+.bio a:hover, #riemann p a:hover {text-decoration-color:currentColor}
 .label,.date time,.axis {font:600 12px/1.5 var(--mono);text-transform:uppercase;letter-spacing:1.4px;color:var(--accent)}
 .intro {display:grid;grid-template-columns:1fr 29%;gap:8%;align-items:center;padding:62px 0 70px}
 .portrait {display:block;width:100%;height:auto;aspect-ratio:1.05;object-fit:cover;object-position:center 10%;box-shadow:9px 9px 0 #e8eae5}
