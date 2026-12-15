@@ -10,6 +10,7 @@ python3 agreement.py | diff -u agreement.tsv -
 python3 common_check.py
 python3 short_hare.py
 python3 check_tortoise.py
+bash round2/verify.sh
 echo 'All finite checks passed.'
 if [[ "${1:-}" == "--lean" ]]; then
     src="$PWD/Descent.lean"

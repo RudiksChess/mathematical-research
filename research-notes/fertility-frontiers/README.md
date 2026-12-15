@@ -11,6 +11,12 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Second review packet
+
+[Round two](round2/README.md) extends this work to the seven and eleven
+rows, shorter hare witnesses and the dependence of agreement on the order
+of the multiplicities. The verification command below runs both rounds.
+
 ## 1. What to review first
 
 [Five preimages](five.md) proposes the exact $H=5$ row of the double-occurrence
@@ -26,7 +32,7 @@ the numerical results. The hypotheses on the terminal maximum matter.
 | 4234211355 | 5 | 2 |
 
 The argument would eliminate the diagonal pair $(5,5)$ for all lengths.
-It does not settle $(7,7)$ or the general prime question. The [forward check](crosscheck.txt)
+The [seven argument](round2/seven.md) treats $(7,7)$ separately. The [forward check](crosscheck.txt)
 covers every normalized input of length at most nine with multiplicities at most
 two and maximum repeated twice. A [second check](five-results.txt) includes
 every double-occurrence input on five letters.
