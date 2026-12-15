@@ -17,8 +17,10 @@ bash round5/verify.sh
 python3 round6/boundary.py
 python3 round6/audit.py | diff -u round6/audit.tsv -
 python3 round6/check.py | diff -u round6/results.tsv -
+bash round7/verify.sh
 echo 'All finite checks passed.'
 if [[ "${1:-}" == "--lean" ]]; then
+    bash round7/verify-lean.sh
     packet="$PWD"
     cd "${JOINT_ROOT:-../../../joint-fertility}"
     lake build Joint.Reduction

@@ -11,6 +11,15 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Seventh review packet
+
+[Round seven](round7/README.md) verifies the full finite versus cofinite
+classification in Lean on the two sorting functions, including both
+zero axes. The independent [clean build](round7/verify-lean.sh) checks
+the dependencies and all new modules from source. Its quantitative
+bound is coarser than the written estimate in round six. The new
+initial segment and mixed tie rules are written results with tests.
+
 ## Sixth review packet
 
 [Round six](round6/README.md) proposes a classification for every
@@ -48,7 +57,7 @@ for almost all prime counts.
 
 [Round two](round2/README.md) extends this work to the seven and eleven
 rows, shorter hare witnesses and the dependence of agreement on the order
-of the multiplicities. The verification command below runs all six rounds.
+of the multiplicities. The verification command below runs all seven rounds.
 
 ## 1. What to review first
 
@@ -137,6 +146,9 @@ and Quot.sound. No private services or external data are needed for the Python t
 | round6/boundary.py | Sharp cut family and small-row witnesses |
 | round6/audit.py | Both crossing assertions through length eight |
 | round6/check.py | Leading coefficients, equality factors and uniform constructions |
+| round7/initial.py | Extremal rows and all terminal-run targets through length twelve |
+| round7/forward.py | Mixed tie rules against independent forward histograms |
+| round7/mixed.py | Ordered sign assignments, constructions and a reversal family |
 
 ## Sources and remaining review
 

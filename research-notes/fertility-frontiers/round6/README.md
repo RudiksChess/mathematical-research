@@ -2,6 +2,10 @@
 
 Rudik Rompich · December 2026 · research notes for independent review
 
+**Update.** [Round seven](../round7/README.md) subsequently verified
+the classification on actual words in Lean with a coarser finite
+bound. The formalization notes below describe round six.
+
 Fix a positive integer $n$. On a target word with each letter present
 exactly $k$ times, count the inputs that produce that word in one
 hare pass and in one tortoise pass. Call the two counts $H$ and $T$.
