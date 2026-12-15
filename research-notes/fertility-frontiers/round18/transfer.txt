@@ -1,0 +1,6 @@
+worst-multiplier overlap tests 720
+color-compatible CRT pairs 62208 hits with shared auxiliary divisor 4192
+crossed-pair failures without colors 18864
+shared hits violating the standard-offset divisor test 3400
+rational parameter checks 4851
+both strict row tests pass at beta = 1/10000000000000 and c = 999/100000000000000000

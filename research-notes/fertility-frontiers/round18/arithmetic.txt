@@ -1,0 +1,43 @@
+Dispersion and gap sums: 49
+Uniform entropy coefficient below 6.04 for k >= 2050
+sigma 33/25 K 3073 b 8479/10000 r 3/200000 log mass > 81/1250
+order 1537 ceil(1000*b) 1741 ceil(1000*r) 1
+order 769 ceil(1000*b) 4369 ceil(1000*r) 4
+order 385 ceil(1000*b) 11331 ceil(1000*r) 19
+order 193 ceil(1000*b) 29453 ceil(1000*r) 95
+order 97 ceil(1000*b) 76150 ceil(1000*r) 487
+order 49 ceil(1000*b) 194550 ceil(1000*r) 2467
+order 25 ceil(1000*b) 485703 ceil(1000*r) 12132
+order 13 ceil(1000*b) 1161978 ceil(1000*r) 56357
+order 7 ceil(1000*b) 2582934 ceil(1000*r) 236827
+order 4 ceil(1000*b) 5127364 ceil(1000*r) 848144
+order 3 ceil(1000*b) 7257348 ceil(1000*r) 2129985
+order 2 ceil(1000*b) 11806448 ceil(1000*r) 4549100
+order-two budget < 11850 Y 23800 verified exponent 27/10000000
+sigma 32/25 K 4097 b 1719/2000 r 1/100000 log mass > 81/1250
+order 2049 ceil(1000*b) 1760 ceil(1000*r) 1
+order 1025 ceil(1000*b) 4414 ceil(1000*r) 3
+order 513 ceil(1000*b) 11456 ceil(1000*r) 14
+order 257 ceil(1000*b) 29823 ceil(1000*r) 72
+order 129 ceil(1000*b) 77342 ceil(1000*r) 372
+order 65 ceil(1000*b) 198779 ceil(1000*r) 1898
+order 33 ceil(1000*b) 501945 ceil(1000*r) 9474
+order 17 ceil(1000*b) 1226019 ceil(1000*r) 45255
+order 9 ceil(1000*b) 2822296 ceil(1000*r) 199535
+order 5 ceil(1000*b) 5901035 ceil(1000*r) 769685
+order 3 ceil(1000*b) 10775764 ceil(1000*r) 2437365
+order 2 ceil(1000*b) 16805049 ceil(1000*r) 6029286
+order-two budget < 16900 Y 34000 verified exponent 19/10000000
+sigma 57/40 K 2049 b 8123/10000 r 27/1000000 log mass > 809/10000
+order 1025 ceil(1000*b) 1679 ceil(1000*r) 1
+order 513 ceil(1000*b) 4214 ceil(1000*r) 5
+order 257 ceil(1000*b) 10915 ceil(1000*r) 27
+order 129 ceil(1000*b) 28285 ceil(1000*r) 136
+order 65 ceil(1000*b) 72688 ceil(1000*r) 694
+order 33 ceil(1000*b) 183544 ceil(1000*r) 3465
+order 17 ceil(1000*b) 448311 ceil(1000*r) 16548
+order 9 ceil(1000*b) 1032011 ceil(1000*r) 72963
+order 5 ceil(1000*b) 2157793 ceil(1000*r) 281446
+order 3 ceil(1000*b) 3940303 ceil(1000*r) 891256
+order 2 ceil(1000*b) 6144993 ceil(1000*r) 2204690
+order-two budget < 6150 Y 12320 verified exponent 13/2000000

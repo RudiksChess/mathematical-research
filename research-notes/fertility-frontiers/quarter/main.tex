@@ -1,0 +1,711 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.07in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathpazo,microtype,fancyhdr,xcolor,titling}
+\definecolor{ink}{HTML}{164E57}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+pdftitle={The sharp quarter for prime rows of joint stack-sorting fertility},
+pdfauthor={Rudik Rompich}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}The sharp quarter for prime rows}
+\fancyhead[R]{\small Rudik Rompich}
+\fancyfoot[C]{\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\J}{\mathcal J}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\suc}{\succeq}
+\newcommand{\len}{\ell}
+\setlength{\droptitle}{-1.6em}
+\raggedbottom
+\title{\bfseries\LARGE The sharp quarter for prime rows of\\joint stack-sorting fertility}
+\author{Rudik Rompich\\[3pt]
+\small Universidad del Valle de Guatemala\\
+\small\href{mailto:rom19857@uvg.edu.gt}{\texttt{rom19857@uvg.edu.gt}}}
+\date{\small Research draft for independent review, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Fix the number $p$ of hare preimages of a double-occurrence word and
+vary the target. We determine the upper limit, over primes $p$, of the
+logarithm of the number of distinct tortoise fertilities, divided by
+$(\log p)^2/\log\log p$. It is $1/4$, and the same primes attain the
+same upper limit for the logarithm of the largest fertility.
+We obtain matching second terms by optimizing over primorials.
+The upper bound compares two decompositions of the target.
+The lower bound uses a single reduced residue class, the recently
+machine-checked theorem on zeros of Dirichlet $L$-functions, and a
+construction in which large prime factors encode the distinct values.
+\end{abstract}
+
+\section{The extremal problem}
+Write $H(W)$ and $T(W)$ for the numbers of preimages of a word $W$
+under the hare and tortoise maps of Defant and Kravitz~\cite{DK}.
+We count distinct input words. With the alphabet allowed to vary, put
+\[
+ \J_n=\{T(W):H(W)=n,\ \text{every letter present in $W$ occurs twice}\}.
+\]
+The two preimage counts refer to the same target. The joint spectrum
+was studied in~\cite{Joint}. We ask how large a prime row can be, both
+in the number of distinct entries and in their size. We write
+$M(p)=\max\J_p$ and prove below that this is defined and positive.
+
+All logarithms are natural. For the successive primes $q_1=2,q_2=3,\ldots$
+define
+\[
+ S(j)=\sum_{i=1}^j\log q_i,\qquad
+ \Psi(t)=\max_{j\in\mathbb Z_{\ge0}}j(t-S(j)),\qquad
+ R(x)=\frac{(\log x)^2}{\log\log x}.
+\]
+The empty sum is zero. The maximum exists since $S(j)\to\infty$.
+
+\begin{theorem}\label{thm}
+For primes $p$ with $t=\log p$ tending to infinity,
+\begin{equation}\label{ub}
+ \max\{\log M(p),\log|\J_p|\}\le\Psi(t)+O(t^{11/6}).
+\end{equation}
+There is a constant $C>0$ such that, for every sufficiently large $X$,
+at least $\sqrt X$ primes $p\in(X,2X)$ have at least
+$\exp(\Psi(t)-Ct)$ distinct entries in $\J_p$, each at least
+$\exp(\Psi(t)-Ct)$. In particular
+\[
+ \boxed{\displaystyle
+ \limsup_{\substack{p\to\infty\\p\ {\rm prime}}}\frac{\log M(p)}{R(p)}
+ =\limsup_{\substack{p\to\infty\\p\ {\rm prime}}}\frac{\log|\J_p|}{R(p)}
+ =\frac14.}
+\]
+\end{theorem}
+
+On the primes in the lower bound, both logarithms are
+\begin{equation}\label{secondary}
+ \frac{t^2}{4\log t}+(1+\log 2+o(1))\frac{t^2}{4(\log t)^2}.
+\end{equation}
+In particular, the coefficient $1/4$ is a limiting constant.
+A pointwise upper bound with just the leading term would be false.
+We make no assertion that every large prime attains this scale.
+
+The lower construction uses $r$ small prime counts with product $A$.
+Each supports a large independent choice at scale $p/(Ar)$.
+For the converse we locate the part of the hare decomposition carrying
+the prime count. Disjoint subwords there pay for the large factors
+in the tortoise count. Some can reuse primes, but the associated
+factors then have less length available. This leads to the same
+optimization $j(t-S(j))$ in both directions.
+
+\section{Cuts and products}
+A word is a finite sequence in a totally ordered alphabet.
+Throughout the proof each letter occurs at most twice.
+Both maps fix the empty word $\eps$. Splitting an input as $AmB$
+at its first maximum for hare and last maximum for tortoise gives
+output $f(A)f(B)m$ for the corresponding map $f$.
+Thus $H(\eps)=T(\eps)=1$. For $F=H,T$ the last letter of a nonempty
+positive target (one with $F>0$) must be a maximum. In that case
+\begin{equation}\label{split}
+ F(Wm)=\sum_{UV=W} F(U)F(V),
+\end{equation}
+where $m$ is forbidden in $U$ for hare and in $V$ for tortoise.
+This follows from uniqueness of the input split and preservation
+of length and content.
+
+Let $C^F_j(W)$ be the sum of the products of the $F$-counts over cuts
+of $W$ into $j+1$ ordered consecutive factors, allowing empty factors.
+Set
+\[
+ D_F(W)=C^F_1(W),\qquad
+ G^F_W=\sum_{j\ge0} C^F_j(W)u^j,\qquad z=(1-u)^{-1}.
+\]
+In particular $G^F_\eps=z$. If $m$ is a fresh maximum then
+\begin{equation}\label{fresh}
+ F(Wm)=D_F(W),\quad H(Wmm)=C^H_2(W),\quad
+ G^F_{Wm}=z(G^F_W-F(W))/u .
+\end{equation}
+For two hare maxima, the first split leaves the earlier copy
+in the right factor, where a second split gives three slots.
+For the series, stripping $m$ from the last nonempty factor provides
+one additional cut, and trailing empty factors supply $z$.
+As an operation on a polynomial $P(z)$ the last identity reads
+\[
+ P\longmapsto z^2\frac{P(z)-P(1)}{z-1},\qquad
+ z^i\longmapsto z^2+\cdots+z^{i+1}\quad(i\ge1).
+\]
+
+For $A,B$ strictly below $v$, possibly empty, one has
+\begin{equation}\label{twice}
+ T(AvBv)=T(Av)T(B),\qquad G^T_{AvBv}=G^T_{Av}G^T_B.
+\end{equation}
+In~\eqref{split} the only contributing cut can be just after the first $v$.
+In a weak cut with both copies in the same factor, the same reasoning
+gives total series $G^T_{Av}T(B)$. If the copies are separated,
+the first must end its factor. Cut there, disallowing trailing
+empty factors on the left, to get $(u/z)G^T_{Av}G^T_{Bv}$.
+Adding and using~\eqref{fresh} proves~\eqref{twice}.
+
+For nonempty $A,B$ such that no $F$-positive interval crosses
+their boundary, cutting after the last nonempty left factor similarly gives
+\begin{equation}\label{product}
+ G^F_{AB}=(u/z)G^F_A G^F_B,\qquad
+ G^F_{ABm}=G^F_A G^F_B
+\end{equation}
+for a fresh maximum $m$. This applies to both maps whenever $A$ ends above
+all letters of $B$. We call $ABm$ a separated join when we take
+disjoint alphabets with all letters of $A$ above those of $B$.
+
+\section{Encoding products in one row}
+A tight word of parameter $c\ge2$ has both series $z^c$.
+A singleton and an equal pair have parameters two and three.
+Surrounding a word by two new larger letters, the last larger than
+the first, adds two to its parameter by~\eqref{product}.
+Thus all parameters occur. Given any set of singleton labels,
+we can make a tight word using each exactly once, adding a fresh
+doubled minimum when their number is even. Start with the least
+singleton in the odd case and the doubled minimum otherwise, then
+use the remaining labels in increasing pairs. This includes the empty set.
+
+For any nonempty $U$ let $C$ be this tight word on the singleton labels
+of $U$. Relabel increasingly if necessary. With new maxima $x<y$,
+\begin{equation}\label{completion}
+ W=xUxCyy,\qquad (H(W),T(W))=(D_H(U),T(U)).
+\end{equation}
+Indeed $W$ is double-occurrence. In the three hare slots the only
+possible positive split is $x\mid Ux\mid C$, since an output of
+hare has all copies of its maximum in a terminal run by~\eqref{split}.
+In the tortoise computation $T(W)=D_T(xUxC)$, where the only
+possible positive cut is $xUx\mid C$. Apply~\eqref{twice}.
+In particular $\J_p$ contains one by using a tight $U$ of parameter $p$.
+
+\begin{lemma}\label{encode}
+Take distinct primes $a_i\ge11$, $1\le i\le r$, $r\ge1$, and put
+\[
+ A=\prod_i a_i,\qquad d(a)=\frac{a^2+6a+1}{4},\qquad
+ D=\sum_i(A/a_i)d(a_i).
+\]
+If $n\equiv D\bmod A$, $n\ge2D+4A$ and
+$Y=n/(8Ar)>\max_i a_i$, then for large $Y$ the row $\J_n$ contains
+at least
+\[
+ \exp\big(r\log Y-O(r\log\log Y+r\log(2r))\big)
+\]
+distinct entries, each at least $Y^r$.
+\end{lemma}
+\begin{proof}
+Fix $a=a_i$ and $h=(a+1)/2$. The word $12$ has both series
+$z^2+z^3$ by~\eqref{fresh}. A separated join with a tight word
+of parameter $h-3$ gives a word $B$ with both series
+$z^{h-1}+z^h$. Append a fresh maximum $v$ to get $V=Bv$.
+By the monomial rule, $H(V)=T(V)=2h-1=a$, and
+$D_H(V)$ is the sum of $2,\ldots,h$ and $2,\ldots,h+1$,
+namely $h^2+a=d(a)$. Here $[u]z^i=i$.
+
+Replace $Bv$ by $vBvm$ with a fresh maximum $m$.
+No positive hare interval crosses $v\mid Bv$, since a crossing
+ends below its maximum or has separated maxima. Thus the hare
+series is multiplied by $z^2$. On deleting the final letter
+before and after replacement, the tortoise series of the truncated
+word is also multiplied by $z^2$ by~\eqref{twice}.
+Its constant term stays $T(B)=2$, so the full tortoise count
+increases by four by~\eqref{fresh}. The new maximum is unique,
+and the old one now occurs twice. After $k_i$ replacements the
+three quantities $H,D_H,T$ are $a_i,d(a_i)+2k_i a_i,a_i+4k_i$.
+
+Take separated joins of these $r$ words and a tight word
+of parameter $c\ge2$. By~\eqref{product}, the binary hare sum
+of the result is $D+A(2\sum_i k_i+c)$ and the tortoise count is
+$\prod_i(a_i+4k_i)$. Use~\eqref{completion}.
+For each $i$ independently choose a prime $b_i\in[Y,2Y]$.
+Choose $e_i\in\{1,3\}$ so that $e_i b_i\equiv a_i\bmod4$ and put
+\[
+ k_i=(e_i b_i-a_i)/4,\qquad c=(n-D)/A-2\sum_i k_i .
+\]
+These are integers with $k_i\ge0$ and $2\sum_i k_i\le3rY=3n/(8A)$,
+so $c\ge2$. The resulting product is at least $Y^r$. Its prime factors
+above three recover the multiset of the $b_i$, hence at most $r!$
+ordered choices give any one product. The prime number theorem
+gives $\gg Y/\log Y$ choices per index. This proves the lemma.
+\end{proof}
+
+\section{Where to stop the product of primes}
+The progression used below will depend on $X$ both in modulus and
+residue. We give the arithmetic input explicitly to separate this
+issue from the word identities.
+
+\begin{lemma}\label{ap}
+For all sufficiently large $X$, if $3\le A\le\sqrt X/(\log X)^4$
+and $(D,A)=1$, there are at least $\sqrt X$ primes in $(X,2X)$
+congruent to $D$ modulo $A$.
+\end{lemma}
+\begin{proof}
+We invoke the recent formal theorem of Alp\"oge with Claude,
+in the shorter Lean development of Sernau and collaborators
+\cite{GRH,check}. For every positive $N$, every Dirichlet character
+$\chi$ modulo $N$, and every complex $s$, it gives
+\[
+ 0<\Re s<1,\quad L(s,\chi)=0\quad\Longrightarrow\quad \Re s=1/2.
+\]
+This is the Dirichlet form of GRH. In particular the modulus is
+unrestricted and the statement includes the zeta function.
+The exact theorem, its interpretation and the verification records
+are identified at the end of this paper.
+
+Apply the second assertion of Dudek, Greni\'e and Molteni
+\cite[Theorem~1.2]{DGM} with $x=3X/2$, $h=X/2$, modulus $A$
+and residue $D$. The two sufficient inequalities for at least
+$\sqrt x$ primes with $|p-x|<h$ in this class are
+\[
+ h\ge\varphi(A)\big(\tfrac12\log(A^2 x^3)+15\big)\sqrt x,
+ \qquad \sqrt x\ge15\varphi(A)\log A\log\log A .
+\]
+The right sides are respectively $O(X/(\log X)^3)$ and
+$O(\sqrt X\log\log X/(\log X)^3)$ since $\varphi(A)\le A$.
+This proves the assertion, uniformly in the required range.
+\end{proof}
+
+\begin{lemma}\label{opt}
+Let $t\to\infty$, $L=\log t$, and let $j$ be any maximizing index
+for $\Psi(t)$. Then
+\[
+ j\sim\frac{t}{2L},\qquad
+ S(j)\le\frac t2-(1/2+o(1))j,\qquad
+ \Psi(t)=\frac{t^2}{4L}+(1+\log 2+o(1))\frac{t^2}{4L^2}.
+\]
+\end{lemma}
+\begin{proof}
+By partial summation and the prime number theorem, as $k\to\infty$,
+\[
+ S(k)=k\log q_k-\int_2^{q_k}\frac{\pi(x)}{x}\,dx
+     =k(\log k+\log\log k-1+o(1)).
+\]
+Indeed the integral is asymptotic to $q_k/\log q_k\sim k$.
+The trial index $\lfloor t/(2L)\rfloor$ gives
+$(1/4+o(1))t^2/L$. Since $S(j)\le t$, we have $j=O(t/L)$,
+and the trial bound implies $j\gg t/L$. Writing $u=jL/t$, the
+normalized objective is $u(1-u)+o(1)$. Thus $u\to1/2$.
+Comparison with the preceding index gives
+\[
+ t\ge S(j)+(j-1)\log q_j=2S(j)+j+o(j).
+\]
+Finally $S(j)=j(L-1-\log 2+o(1))$ on this scale. Maximizing the
+resulting quadratic over real indices gives the upper expansion.
+Taking the nearest integer to $t/(2(L-1-\log2))$ gives the lower
+expansion using the same estimate.
+\end{proof}
+
+\begin{proof}[Proof of the lower bound of Theorem~\ref{thm}]
+Take $t_0=\log X$ and maximize at $j$ for $\Psi(t_0)$.
+Choose as labels all primes from $11$ through $q_j$.
+Thus $r=j-4$, $A=\exp(S(j))/210$, and $q_j=O(t_0)$.
+Lemma~\ref{opt} gives $A\le\sqrt X/(\log X)^4$ eventually
+since $j/\log t_0\to\infty$.
+The residue of Lemma~\ref{encode} satisfies
+$4D\equiv A/a_i\pmod{a_i}$ for every label. The labels are
+distinct odd primes, so this class is reduced. Lemma~\ref{ap}
+gives the required number of primes.
+
+For each such $p$, $D/A=O(r q_j)$ and $p/A\ge\sqrt X$,
+so all hypotheses of Lemma~\ref{encode} hold with $n=p$.
+Both the logarithm of the number of entries produced and the
+logarithm of the smallest of them are at least
+\[
+ r(t_0-\log A)-O(r\log t_0)
+ \ge j(t_0-S(j))-O(t_0)=\Psi(t_0)-O(t_0).
+\]
+Discarding the first four prime labels costs only $O(t_0)$.
+For $t=\log p$, a maximizing index at $t$ is $O(t_0/\log t_0)$.
+Evaluating its linear function also at $t_0$ shows
+$0\le\Psi(t)-\Psi(t_0)=O(t_0/\log t_0)$, since
+$0<t-t_0<\log2$. This proves the simultaneous lower bound.
+\end{proof}
+
+\section{Two decompositions of the same word}
+We now prove the upper bound independently of the zero theorem.
+We use the word itself throughout. In particular there is no a priori
+bound on its length in terms of the prime.
+
+\begin{lemma}\label{blocks}
+For either map, overlapping positive intervals have positive union.
+The maximal positive intervals, called blocks, partition the word.
+Each positive factorization refines the partition, and consecutive
+blocks meet at a strict descent.
+\end{lemma}
+\begin{proof}
+Suppose $XY$ and $YZ$ are positive with $Y$ nonempty. Induct on
+$|Z|$, the empty case being immediate. Write $m=\max(YZ)$.
+If $Y$ ends at $m$ then $XY$ ends at its maximum $m$.
+For nonempty $Z$ the hare case forces $Z=m$ and one can add an
+empty slot to the decomposition before that terminal run. In the
+tortoise case $Z=Bm$ with $T(B)>0$ by~\eqref{twice}, which also
+gives positivity of $XYZ$.
+
+Otherwise all of $XY$ lies below $m$ since $XY$ ends in its maximum.
+Before the first $m$ in $YZ$ there is a positive decomposition into
+two slots for one maximum, three for two hare maxima, and two for
+two tortoise maxima by~\eqref{fresh} and~\eqref{twice}.
+The slot containing the last letter of $Y$ has form $Y'Z'$ for a
+nonempty suffix $Y'$ of $Y$ and a prefix $Z'$ of $Z$ shorter than $Z$.
+Induction makes $XYZ'$ positive. Put it in this slot and empty the
+earlier slots. This certifies positivity of $XYZ$.
+
+Singletons are positive, so the partition and refinement follow.
+If a positive left block ends at most as high as the first letter of
+a positive right block, use inverse trees given by~\eqref{split}.
+Each target is the postorder reading of its tree. At the first
+postorder leaf of the right tree attach the left tree as a right
+child for hare or a left child for tortoise. These are the sides
+allowing equality, and all new labels are at most the old leaf label,
+preserving ancestor inequalities. Thus the concatenation is positive,
+contrary to maximality.
+\end{proof}
+
+Write $\delta(E)$ for the number of strict ascents minus strict
+descents in $E$, with value zero on the empty word.
+Consider a double-occurrence target $W$ with $H(W)=p$ prime and
+$T(W)>0$.
+
+\paragraph{Hare tree.}
+The constant words $m,mm$ are leaves.
+At any other node $E=Ym^a$, where $a=1,2$ and $Y$ lies below $m$,
+take the $r$ hare blocks $B_i$ of $Y$ as children. Here
+$1\le r\le a+1$. Write $\Delta(E)=a+1-r$, calling the node
+\emph{spare} for $\Delta>0$ and \emph{full} otherwise. Set
+$\Delta=0$ on leaves. By placing the blocks in slots,
+\begin{equation}\label{count}
+ H(E)\ge\binom{a+1}{r}\prod_i H(B_i),\qquad
+ \delta(E)=\sum_i\delta(B_i)+2-r .
+\end{equation}
+The first relation is equality at full nodes by Lemma~\ref{blocks}.
+In particular the product of counts on any antichain is bounded by
+the root count. Also $H(E)\ge2^{\delta(E)}$ by induction, since
+$\binom{a+1}{r}\ge2^{2-r}$. A node of count one, called a unit,
+has nonpositive balance.
+
+\paragraph{Tortoise tree.}
+Stop at singletons and empty words. Split $AmBm$ at its repeated
+maximum into $Am,B$. For a unique maximum $Ym$ with two tortoise
+blocks of $Y$, split into those blocks. In both splits the series
+multiply by~\eqref{twice} or~\eqref{product}, and balances add.
+Indeed a nonempty $B$ in the first split has a descent before it and
+an ascent after it. The remaining operation, passing from $Ym$ to
+a nonempty positive $Y$, is called a lift. This accounts for one
+ascent, so the number of lifts is exactly $\delta(W)\le \log p/\log 2$.
+A tortoise-positive node of length $n$ has a series polynomial in
+$z$ with nonnegative coefficients, no constant monomial and degree
+at most $n+1$. This follows from $z,z^2$ for the empty word and
+singleton, the two products and the monomial rule in~\eqref{fresh}.
+At a lift of length $n$ the child degree is at most $n$. Evaluating
+at $z=1$ shows that the factor gained in tortoise count is at most
+$n$. Thus $\log T(W)$ is bounded by the sum of the logarithms of the
+lift lengths.
+
+\begin{lemma}\label{interval}
+A spare hare node $E$ contains at least $\delta(E)-1$ entire
+tortoise lift intervals.
+\end{lemma}
+\begin{proof}
+Use half-open intervals and write $E=W[a:b]$, $m=\max E$.
+If $a>0$, ascend through hare ancestors to the first decrease
+in left endpoint. There is a sibling immediately before the child
+starting at $a$. Its last letter $x=W[a-1]$ must be at least $m$.
+Otherwise that entire sibling lies below $m$ and fits into a spare
+slot before the children of $E$. This gives a positive interval
+crossing the sibling boundary, contradicting maximality.
+
+A tortoise node starting left of $a$ cannot end strictly between
+$a$ and $b$. It would contain $x$ but end below $m$, except possibly
+at the first of two terminal copies of $m$, when $x>m$ by the
+multiplicity cap. Choose the smallest tortoise node containing $E$.
+If it starts left of $a$, it ends at $b$. Indeed if longer on the
+right, it has a child still containing $E$ since an interior split
+violates the endpoint exclusion. Now $x=m$, so the repeated-maximum
+split leaves $E$ minus its last letter as a child. This child has
+balance $\delta(E)-1$, since the final step of $E$ was an ascent.
+
+It remains to consider a smallest node starting at $a$. If it ends
+at $b$, all $\delta(E)$ lifts are present. Otherwise minimality forces
+a split inside $E$.
+A repeated-maximum split would put a letter at least $m$ strictly
+inside $E$ and another beyond $E$. Only the first of two terminal
+copies in $E$ could be that interior letter, forcing a third copy.
+Thus the split occurs at a strict descent. Retain the whole left
+child and repeat on the smallest descendant containing the remaining
+suffix of $E$. It starts at the beginning of this suffix since the
+right child already does. The suffix ends at $m$, so the exclusion
+of a repeated-maximum split persists. This partitions $E$ into
+complete tortoise nodes separated by descents. Their balances sum
+to at least $\delta(E)$, proving the lemma.
+\end{proof}
+
+\paragraph{Localizing the lifts.}
+Follow the unique child of count $p$ at each full node of count $p$.
+We reach a first spare node $V$ with $H(V)=p$ since leaves have
+count one. If $V\ne W$, the full root has three children because
+the maximum of $W$ occurs twice. Its balance increment is $-1$.
+The other full nodes on the path have nonpositive increments and
+all children off the path are units. Thus $\delta(W)\le\delta(V)-1$.
+Lemma~\ref{interval} places every lift inside $V$. This containment
+also holds when $V=W$. In both cases $\delta(W)\le\delta(V)$.
+We now use only the hare tree rooted at $V$ and the original tortoise
+lifts inside it.
+
+\section{How length and prime divisors constrain the lifts}
+For a hare node $E$ put $F_E=G^H_E/z$ and let $S_d^*$ discard
+the first $d$ coefficients of a series in $u$, shifting the remainder
+down $d$ places. Write $\suc$ for coefficientwise domination in $u$.
+For a leaf $F_m=z$ and $F_{mm}=z^2$. At a nonconstant node
+$E=Ym^a$ put $B=\prod_i F_{B_i}$. The compulsory cuts between
+blocks give $G_Y^H=u^{r-1}zB$. One has
+\begin{equation}\label{shift}
+ F_{Ym}=S_1^*(G_Y^H),\qquad
+ F_{Ymm}=S_2^*(G_Y^H)+uz S_1^*(G_Y^H).
+\end{equation}
+For the second formula, two maxima in one factor add two cuts by
+\eqref{fresh}. When they are in different factors, stripping the
+first adds one cut, and $j\ge1$ subsequent slots give $j$ placements
+for the second. Their generating series is $uz^2$ before division by $z$.
+
+At full nodes $F_E$ is $zB$ or $(1+uz^2)B$.
+At spare nodes $F_E\suc S_\Delta^*(zB)$.
+It follows inductively that the coefficients are nonnegative,
+that $F_E\suc B$ and $F_E\suc S_\Delta^*(B)$ at internal nodes, and that
+\begin{equation}\label{size}
+ F_E\suc z^{(|E|+1)/2}\quad\text{for all $E$},\qquad H(E)>|E|/2\quad\text{for spare $E$}.
+\end{equation}
+Indeed both full prefactors dominate $z$, and $S_d^*(z^c)\suc z^c$
+for $c\ge1$ by the binomial series. The exponent
+$1+\sum_i(|B_i|+1)/2$ is at least $(|E|+1)/2$.
+At a spare the constant term of $S_\Delta^*(zB)$ is at least that
+exponent by the same comparison at degree $\Delta\ge1$.
+
+For a prime $q$ write
+\[
+ v_q(F)=\min_{j\ge0}\big(j+\nu_q([u^j]F)\big),\qquad \nu_q(0)=+\infty .
+\]
+The order of a product is at least the sum of the orders, and that of
+a sum is at least their minimum, by convolution and divisibility.
+A shift by $d$ lowers order by at most $d$. Therefore
+\begin{equation}\label{order}
+ v_q(F_E)\ge\sum_i v_q(F_{B_i})-\Delta(E).
+\end{equation}
+Indeed in~\eqref{shift} the doubled spare case has extra term
+$uzS_1^*(zB)$ for $r=1$ or $uz^2B$ for $r=2$, both satisfying
+the bound. Positivity of $v_q(F_E)$ is equivalent to $q\mid H(E)$.
+
+\subsection{Two length ranges}
+Let $t=\log p$, $s=\lfloor t^{1/6}\rfloor$ and $Z=2(s+1)p^{1/(s+1)}$.
+Call a node large when its length exceeds $Z$.
+For a hare node $E$ at or below $V$, let $k_E$ be the sum of the
+shifts $\Delta$ on its strict ancestors up to and including $V$,
+with $k_V=0$. Put $d_E=k_E+\Delta(E)$.
+Keeping sibling constant terms in the successive shift bounds gives,
+if $k_E\ge s+1$,
+\[
+ p=H(V)\ge [u^{k_E}]F_E
+ \ge [u^{s+1}] z^{(|E|+1)/2}
+ \ge \left(\frac{|E|}{2(s+1)}\right)^{s+1}.
+\]
+Thus a large node has $k_E\le s$. Large spare nodes at any fixed
+$k_E$ form an antichain. Each has count greater than $Z/2$
+by~\eqref{size}, so there are at most $s+1$ of them at that value.
+The total number $b$ of large spares is $O(s^2)$.
+If $V$ is small then all lifts have length at most $Z$, giving
+$\log T(W)=O(t\log Z)=O(t^{11/6})$. Henceforth suppose $V$ is large.
+
+Starting at $V$, stop on each branch at the first unit or the first
+small spare. Among stopped spares let $m_1$ count those with $k_E=1$
+and $m_2$ those with $k_E\ge2$. These exhaust the possibilities
+since the root $V$ is large and spare. Write $P$ for the product
+of their hare counts and $U=t-\log P$. By~\eqref{count},
+$U\ge0$ and $m_1+m_2\le t/\log 2$.
+
+Charge each stopped unit to its nearest large spare ancestor.
+If $l_E$ is the total length charged to a large spare $E$, then
+\begin{equation}\label{charge}
+ p\ge P[u^{d_E}]z^{l_E/2}
+ \ge P\frac{(l_E/2)^{d_E}}{d_E!},
+ \qquad l_E\le2d_E e^{U/d_E}.
+\end{equation}
+To see this, start with the children of $E$ and descend through
+full nodes to the next spares or units. At each unit $Q$ keep
+$z^{|Q|/2}$ by~\eqref{size}.
+At the next spares keep only constant terms. Their product is at least
+the product of the stopped spare counts below $E$ by the antichain
+bound in each subtree. Full prefactors dominate one. Apply the shifts
+at $E$ and up to $V$, retaining the constant terms of siblings
+along the path. Those constants account for at least all remaining
+stopped spare counts. Taking the constant term at $V$ proves
+\eqref{charge}.
+
+For $i=1,2$, every large spare $E$ with $d_E\ge i$ consequently has
+\begin{equation}\label{tiers}
+ \log|E|\le U/i+O(t^{5/6}).
+\end{equation}
+All stopped units below it have been charged within that subtree,
+where the inclusive shifts lie between $i$ and $s+2$.
+Their total length is at most $2b(s+2)e^{U/i}$.
+The stopped spares contribute at most $(m_1+m_2)Z$.
+In the truncated subtree each unary internal node is a large spare,
+and branching nodes number less than the leaves. Each internal node
+adds at most two letters. Each unit leaf has length at least one.
+Together these estimates give~\eqref{tiers}, since $\log Z=O(t^{5/6})$.
+
+\subsection{Counting the lifts in each range}
+The number of large tortoise lifts is at most $b+m_1+m_2$.
+Indeed $\delta(W)\le\delta(V)$, and expanding the latter in the
+truncated tree gives at most $b$ plus the balances of stopped spares.
+Full increments and unit balances are nonpositive.
+Each stopped spare $E$ accounts for at least $\delta(E)-1$
+lifts within its own small interval by Lemma~\ref{interval}.
+Subtracting over the disjoint stops gives the bound.
+
+Now stop earlier at the first large spare with $d_E\ge2$ on
+each branch where one occurs. The remaining small spare stops
+have $k_E=1$, since a strict ancestor would otherwise qualify.
+There are at most $b$ new stops, possibly including $V$.
+The same subtraction, this time including the lifts inside the
+new stops, gives at most $2b+m_1$ large lifts that are not contained
+in any new stop. This counts a lift crossing a stop among the
+potentially more expensive lifts.
+
+By~\eqref{tiers} at $V$ and at the new stops, we may allow
+$U/2+O(t^{5/6})$ in logarithmic cost to each large lift and another
+$U/2$ to each outside the new stops. Small lifts cost $O(t^{5/6})$
+each. Since there are at most $t/\log2$ lifts in total and
+$bt=O(t^{4/3})$, we obtain
+\begin{equation}\label{cost}
+ \log T(W)\le(m_1+m_2/2)U+O(t^{11/6}).
+\end{equation}
+
+\subsection{The cost in prime divisors}
+Choose one prime divisor of each stopped spare count.
+All chosen primes are smaller than $p$, by the strict factor gain
+at $V$ in~\eqref{count}. Thus $v_q(F_V)=0$ for each chosen prime $q$.
+Summing~\eqref{order} over the truncated tree shows that a given
+prime occurs at most $2b$ times. Among the $m_1$ choices alone
+it occurs at most once. Indeed if this group is nonempty then
+$\Delta(V)=1$, and all intermediate nodes on paths to these stops
+are full. On the union of just these paths, dropping other nonnegative
+orders in~\eqref{order} spends only the single shift at $V$.
+
+For any $m$ primes with multiplicity at most $K$ the sum of the
+logarithms is at least $m\log y-Ky$ for $y\ge1$. The total deficit
+below $\log y$ is at most $K\sum_{n\le y}\log(y/n)\le Ky$ by
+integration over $(0,y]$. Take $K=2b$ and $y=\sqrt t$.
+Since $2b\sqrt t=O(t^{5/6})$ and $\log P\le t$, we get
+$m_1+m_2=O(t/\log t)$. Put $j=\lceil m_1+m_2/2\rceil$.
+For $j\ge1$, $q_j\le C_0t$ for an absolute $C_0$ by the prime
+number theorem. Group one contributes at least $S(m_1)$.
+Apply the deficit estimate to group two with $y=\sqrt{C_0t}$.
+Allowing another $\log(C_0t)$ for rounding gives
+\[
+ \log P\ge S(m_1)+(m_2/2)\log(C_0t)-O(t^{5/6})
+ \ge S(j)-O(t^{5/6}).
+\]
+This holds also if $j=0$. As $U\ge0$,~\eqref{cost} yields
+\[
+ \log T(W)\le j(t-S(j))+O(t^{11/6})\le\Psi(t)+O(t^{11/6}).
+\]
+The bound is uniform in the word. For finiteness even at small
+primes, $|V|<2p$ by~\eqref{size} and all lifts occur inside $V$.
+As $\J_p$ contains one and consists of nonnegative integers,
+$|\J_p|\le M(p)+1$. This proves~\eqref{ub}.
+Lemma~\ref{opt} and the simultaneous lower bound now give
+\eqref{secondary} and both limits superior in Theorem~\ref{thm}.
+
+\section{An explicit prime row above the leading term}
+Here is a finite instance independent of Lemma~\ref{ap} and of any
+asymptotic threshold. Set
+\[
+ k=170152520082498140521315548987960165637,\qquad p=k2^{128}+1.
+\]
+Then $\J_p$ contains at least $2^{2575}$ distinct entries each at
+least $2^{2820}$.
+
+First, $k$ is odd and $2^{127}<k<2^{128}$. Repeated squaring gives
+$3^{(p-1)/2}\equiv-1\bmod p$. For any prime divisor $q$ of $p$,
+the order of $3$ modulo $q$ divides $p-1$ but does not divide
+$(p-1)/2$. Hence $2^{128}\mid q-1$. Since $p<2^{256}$, this
+forces $p$ to be prime.
+
+Use the twenty primes from $11$ through $89$ in Lemma~\ref{encode}.
+Direct integer arithmetic gives
+\[
+ (p-D)/A=511553347248420924347078993529956472046697978.
+\]
+In particular $p\ge 2D+4A$ and $N=2^{141}\le p/(8Ar)$.
+We may therefore take the $b_i$ in $(N,2N]$ in the same proof,
+with $2\sum k_i\le3rN$.
+
+For completeness we count these primes in bits. Write
+$\vartheta_2(v)=\sum_{q\le v,\ q\ {\rm prime}}\log_2 q$.
+For integers $m\ge2$,
+$\vartheta_2(m)\le2(m+\lceil\log_2 m\rceil)$.
+Indeed primes in $(j,2j]$ divide $\binom{2j}{j}\le4^j$,
+so iterate with $j=\lceil m/2\rceil$ until reaching one, summing
+the geometric series and allowing one for each rounding.
+The central binomial coefficient $\binom{2N}{N}$ has binary
+logarithm at least $2N-143$ by the binomial theorem.
+Each base prime contributes at most $142$ bits, since each power
+at most $2N$ contributes at most one to the valuation by the
+factorial formula. Above $2^{71}=\sqrt{2N}$ the multiplicity
+is at most one and no prime in $(2N/3,N]$ occurs. Consequently
+\[
+ \vartheta_2(2N)-\vartheta_2(N)
+ \ge 2N-143-142\cdot 2^{71}-2(\lfloor 2N/3\rfloor+141)>N/4.
+\]
+Thus there are at least $B=\lfloor N/(4\cdot142)\rfloor$ prime
+choices per index. Removing factors of three as before gives
+$B^{20}/20!>2^{2575}$ distinct values as a lower bound.
+Each is at least $N^{20}=2^{2820}$.
+Finally $2/3<\log 2<7/10$, $e<11/4$ and $p>2^{255}$
+give $\log\log p>5$. Hence
+\[
+ R(p)/4 < (256\cdot 7/10)^2/20 < 2575\log 2.
+\]
+The accompanying integer certificate checks the modular power,
+the quotient and all integer inequalities in this example.
+
+\section*{Scope and verification}
+In the compact edition
+of~\cite{GRH}, the theorem
+\texttt{LFunction\_eq\_zero\_re} in
+\href{https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src/Main.lean}{Main.lean}
+proves the proposition \texttt{DirichletLZerosOnLine} in
+\href{https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src/Statements.lean}{Statements.lean}.
+It quantifies over all complex Dirichlet characters of all positive
+moduli. Mathlib's
+\href{https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/LSeries/DirichletContinuation.lean}{Dirichlet continuation}
+agrees with the defining Dirichlet series on $\Re s>1$ and hence
+with its analytic continuation on the open strip.
+Independent comparisons with the theorem statements, axiom checks
+and kernel replays are reported in~\cite{check}.
+Only Lemma~\ref{ap} invokes this external result. The upper bound uses
+only the ordinary prime number theorem as analytic input.
+
+This draft has not had independent mathematical review.
+The word arguments and the deduction here are written proofs.
+The external Lean project was not rebuilt locally for this draft.
+OpenAI Codex and its agents contributed to the proofs, drafting and
+finite checks. Theorem~\ref{thm} does not use the finite instance.
+
+\begin{thebibliography}{9}\small\setlength{\itemsep}{1pt}
+\bibitem{DK} C. Defant and N. Kravitz, \emph{Stack-sorting for words},
+\href{https://ajc.maths.uq.edu.au/pdf/77/ajc_v77_p051.pdf}{Australas.
+J. Combin. \textbf{77} (2020), 51--68}.
+\bibitem{Joint} R. Rompich, \emph{Joint stack-sorting fertilities
+of double-occurrence words},
+\href{https://doi.org/10.5281/zenodo.25224601}{Zenodo preprint (2026)}.
+\bibitem{DGM} A. W. Dudek, L. Greni\'e and G. Molteni,
+\emph{Explicit short intervals for primes in arithmetic progressions on GRH},
+\href{https://doi.org/10.1142/S1793042119500441}{Int. J. Number Theory (2019)}.
+We use \href{https://arxiv.org/pdf/1606.08616v2#page=2}{arXiv:1606.08616v2, Theorem 1.2}.
+\bibitem{GRH} L. Alp\"oge with Claude,
+\href{https://alpo.ge/remark.pdf}{announcement}, 20 November 2026.
+L. Sernau and collaborators, \emph{GRH for Dirichlet $L$-functions,
+in Lean 4}, \href{https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact}{compact edition},
+commit \texttt{72fead102f66}, 25 November 2026.
+\bibitem{check} A. Sutherland,
+\href{https://math.mit.edu/~drew/shortgrh/}{verification files for the shorter proof},
+MIT, and M. Rubinstein,
+\href{https://mrubinst.github.io/grh-lean-compact-check/}{compact proof verification},
+University of Waterloo, November 2026.
+\end{thebibliography}
+\end{document}

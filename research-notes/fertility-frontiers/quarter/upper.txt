@@ -1,0 +1,7 @@
+labels candidates jointly_positive spare_intervals prime_positive prime_full_root
+2 1 1 1 0 0
+3 6 6 11 3 1
+4 90 68 169 26 7
+5 2520 1241 3791 162 76
+6 113400 33401 120845 2735 993
+total 116017 34717 124817 2926 1077

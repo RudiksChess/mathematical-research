@@ -1,0 +1,7 @@
+79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf https://raw.githubusercontent.com/lsernau/grh-lean/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src/Statements.lean
+e831c518e29e2f1bc06965cda6fed7a8ea77740915c64fdbb96639126ff1c013 https://raw.githubusercontent.com/lsernau/grh-lean/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src/Main.lean
+1390a02c1729c30db51ee0b19ea7199a129ed899ac571a48956da719573590ae https://raw.githubusercontent.com/lsernau/grh-lean/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/lake-manifest.json
+1c69c37e826c6bd7918f03afbc02bde8da8dcd9852ae91d3829aec863e3f435d https://raw.githubusercontent.com/leanprover-community/mathlib4/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/LSeries/DirichletContinuation.lean
+b60d35c22c66934c0ad0b96ac7f33b08b06cd4012e119da75563c6c8d6bd1769 https://math.mit.edu/~drew/shortgrh/compact-axioms.log
+fe96560210ab6b98b7ff5fd5f24d371f722f23255f12b77d9b12f851054c7c03 https://math.mit.edu/~drew/shortgrh/compact-standalone-con-ron-compare.log
+d4ec5069774b0dc38e910adfd57b3ead6f04ed7e5c704d2ddc1df6b3e0fd6cd2 https://math.mit.edu/~drew/shortgrh/compact-lake-comparator-paranoid-remote.log

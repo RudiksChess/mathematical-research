@@ -11,6 +11,27 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## The sharp quarter on prime rows
+
+The [new paper](quarter/main.pdf) and [review notes](quarter/README.md)
+give the simultaneous $1/4$ limsup and a matching second term.
+The proof uses a direct upper bound on the original word and the
+recent machine-checked Dirichlet zero theorem for the lower bound.
+It supersedes the open status recorded in the earlier packets.
+The [finite prime example](quarter/witness.py) needs no zero theorem.
+
+## Eighteenth review packet
+
+[Round eighteen](round18/README.md) audits the [earlier proofs](round18/audit.md)
+and proposes $c=1.36\cdot10^{-6}$ for [typical rows](round18/rows.md).
+The [weighted sieve](round18/quarter.md) reaches the quarter in the binary
+subset on a family with at most two prime factors. It could miss all primes.
+The [centered product test](round18/energy.md) for the prime quarter passes
+on every tested prime in $(1024,16384]$ for the larger construction.
+Its asymptotic hypothesis remains open. The new proof bypasses this test.
+See also [common roots](round18/roots.md), [rigidity](round18/rigidity.md),
+[mixed spectra](round18/mixed.md) and [reproduction](round18/verify.sh).
+
 ## Seventeenth review packet
 
 [Round seventeen](round17/README.md) proposes a fixed coefficient on the scale

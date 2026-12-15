@@ -1,0 +1,3 @@
+r 4 support 17/65 forced 20 checks 4667
+r 5 support 16/65 forced 108 checks 3947
+r 6 support 46/195 forced 360 checks 2897

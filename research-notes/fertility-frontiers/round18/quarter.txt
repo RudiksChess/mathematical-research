@@ -1,0 +1,4 @@
+margin exceeds 25784 / 1000000
+both bilinear savings before truncation: 1/400
+sifted squarefree cases, one, two, three or more factors: 20683 32224 13902
+completed-phase pairs: 196402
