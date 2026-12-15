@@ -1,0 +1,2 @@
+Assignments through length 5 203604 e=0 36089 d=0 167908 bound (1) with both counts positive 506
+Uniform constructions 500 maximum length 378

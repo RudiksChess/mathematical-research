@@ -1,0 +1,2 @@
+Content (3, 3, 3, 2) tail () histories 92400 swap checks 37800 pairs [6, 0, 0]
+Content (3, 3, 3, 2) tail ((2, 0),) histories 92400 swap checks 37800 pairs [0, 0, 0]

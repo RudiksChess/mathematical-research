@@ -11,6 +11,14 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Fourteenth review packet
+
+[Round fourteen](round14/README.md) proposes an [exact growth exponent](round14/pressure.md)
+for restricted histories with or without coprimality, a [converse for typical prime rows](round14/growth.md)
+and an [eventual polynomial description](round14/profile.md) for a family of
+letter-dependent rules. The [collision test](round14/orders.md) and the
+unconditional quarter remain open. See the [verification suite](round14/verify.sh).
+
 ## Thirteenth review packet
 
 [Round thirteen](round13/README.md) gives an ordering restriction and
