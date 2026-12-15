@@ -88,7 +88,7 @@ sixth-root argument particularly carefully.
 
 From the parent folder run `bash verify.sh` with Python 3.9+ or
 `bash verify.sh --lean` with the [pinned Lean dependency](../README.md#reproduction).
-Only [the earlier descent lemma](../Descent.lean) is formally verified here.
+For the first two rounds only [the earlier descent lemma](../Descent.lean) is formally verified. [Round three](../round3/README.md) adds balance and prefix proofs.
 From this folder run `bash verify.sh` for just the second round.
 
 | Test | Scope |

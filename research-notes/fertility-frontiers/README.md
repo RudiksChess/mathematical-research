@@ -2,8 +2,8 @@
 
 Working notes for Rudik Rompich. These are proposed proofs developed with
 OpenAI Codex and its agents. No priority, independent review, journal submission
-or arXiv posting is claimed. Only the separate descent lemma in Descent.lean
-has been machine-checked here. The numerical checks are supporting evidence.
+or arXiv posting is claimed. Lean checks the descent lemma in Descent.lean and the general balance
+and prefix bounds in [BalanceBound.lean](round3/BalanceBound.lean). The numerical checks are supporting evidence.
 
 We consider one pass, with the hare rule splitting at the first maximum and
 the tortoise rule at the last. Each letter is retained. $H(w),T(w)$ count
@@ -11,11 +11,18 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Third review packet
+
+[Round three](round3/README.md) gives a proposed finite reduction for
+every prime, a sharper size bound and a replay through 43. It also
+extends the agreement analysis and gives shorter tortoise witnesses
+for almost all prime counts.
+
 ## Second review packet
 
 [Round two](round2/README.md) extends this work to the seven and eleven
 rows, shorter hare witnesses and the dependence of agreement on the order
-of the multiplicities. The verification command below runs both rounds.
+of the multiplicities. The verification command below runs all three rounds.
 
 ## 1. What to review first
 
@@ -86,7 +93,7 @@ The Catalan shape bound supplies the matching lower bound $L(f)\ge\log_4 f$.
 ## Reproduction
 
 From this folder, run `bash verify.sh` with unoptimized Python 3.9+.
-Use `bash verify.sh --lean` to include the Lean proof. That step expects
+Use `bash verify.sh --lean` to include the Lean proofs. That step expects
 a neighboring checkout of [joint-fertility at 978bf0b](https://github.com/RudiksChess/joint-fertility/tree/978bf0b1ac057af844fc65b995aac45eac16ad77)
 or set JOINT_ROOT to the absolute path of that checkout. It uses the pinned Lean
 toolchain and Lake dependencies. The axiom audit printed propext, Classical.choice

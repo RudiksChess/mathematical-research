@@ -11,10 +11,15 @@ python3 common_check.py
 python3 short_hare.py
 python3 check_tortoise.py
 bash round2/verify.sh
+bash round3/verify.sh
 echo 'All finite checks passed.'
 if [[ "${1:-}" == "--lean" ]]; then
-    src="$PWD/Descent.lean"
+    packet="$PWD"
     cd "${JOINT_ROOT:-../../../joint-fertility}"
     lake build Joint.Reduction
-    lake env lean "$src"
+    for src in Descent.lean round3/BalanceBound.lean; do
+        report=$(lake env lean "$packet/$src") || { printf '%s\n' "$report"; exit 1; }
+        printf '%s\n' "$report"
+        if [[ "$report" == *sorryAx* ]]; then exit 1; fi
+    done
 fi
