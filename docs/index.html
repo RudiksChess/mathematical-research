@@ -1,44 +1,114 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rudik Rompich · Mathematical research</title>
-<meta name="description" content="Rudik Rompich’s preprints, Lean 4 proofs and research notes in combinatorics, logic and verified algorithms.">
-<meta name="theme-color" content="#f9f8f3">
-<link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<script src="fibers.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rudik Rompich · Mathematical Research</title>
+  <meta name="description" content="Research in combinatorics, logic and formal verification. Preprints, Lean 4 proofs and experiments by Rudik Rompich.">
+  <meta name="author" content="Rudik Rompich">
+  <link rel="canonical" href="https://research.rudiks.com/">
+  <meta property="og:url" content="https://research.rudiks.com/">
+  <meta property="og:title" content="Rudik Rompich · Mathematical Research">
+  <meta property="og:description" content="Research in combinatorics, logic and formal verification. Preprints, Lean 4 proofs and experiments by Rudik Rompich.">
+  <meta property="og:image" content="https://research.rudiks.com/rudik-rompich.webp">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="fibers.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Rudik Rompich",
+      "affiliation": {"@type": "Organization", "name": "Universidad del Valle de Guatemala"},
+      "url": "https://research.rudiks.com/",
+      "image": "https://research.rudiks.com/rudik-rompich.webp",
+      "sameAs": ["https://github.com/RudiksChess", "https://rudiks.com/"],
+      "knowsAbout": ["Enumerative combinatorics", "Combinatorics on words", "Formal verification", "Lean 4"]
+    }
+  }
+  </script>
 </head>
 <body id="top">
+<a class="skip" href="#main">Skip to content</a>
 <header class="wrap">
-<a href="#top" class="brand"><img src="mark.svg" alt="" width="38" height="38">Mathematical research</a>
-<nav aria-label="Main"><a href="#preprint">Preprint</a><a href="#work">Projects</a><a href="#notes">Notes</a><a class="external" href="https://github.com/RudiksChess/mathematical-research">GitHub</a></nav>
+  <a href="#top" class="brand"><img src="mark.svg" alt="" width="36" height="36">Mathematical Research</a>
+  <nav aria-label="Main">
+    <a href="#preprint">Preprints</a>
+    <a href="#notes">Notes</a>
+    <a href="#work">Projects</a>
+    <a class="external" href="https://github.com/RudiksChess/mathematical-research">GitHub</a>
+  </nav>
 </header>
-<main>
+<main id="main">
 <section class="wrap intro" aria-labelledby="name">
-<div class="identity">
-<p class="label"><span class="dot"></span> Applied mathematics &nbsp; / &nbsp; Guatemala</p>
-<h1 id="name">Rudik <em>Rompich</em></h1>
-<p class="about">I study combinatorics, logic and algorithms. I write proofs in detail and formalize them in Lean&nbsp;4.</p>
-<p class="contact"><a href="mailto:rom19857@uvg.edu.gt">rom19857@uvg.edu.gt</a><span>Universidad del Valle de Guatemala</span></p>
-</div>
-<figure aria-labelledby="fig-title">
+  <div>
+    <p class="label">Applied mathematics</p>
+    <h1 id="name">Rudik Rompich</h1>
+    <p class="university" lang="es">Universidad del Valle de Guatemala</p>
+    <p class="bio">I study combinatorics on words and formalize proofs in Lean 4. My current work asks how many different inputs can produce the same word after one pass through a sorting stack.</p>
+    <div class="contact">
+      <a href="mailto:rom19857@uvg.edu.gt"><svg width="19" height="16" viewBox="0 0 21 16" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><rect x="1" y="1" width="19" height="14" rx="2"/><path d="m1.5 2 9 7 9-7"/></svg>rom19857@uvg.edu.gt</a>
+      <a href="https://github.com/RudiksChess" class="external">GitHub profile</a>
+    </div>
+  </div>
+  <img class="portrait" src="rudik-rompich.webp" width="900" height="1125" alt="Rudik Rompich">
+</section>
+<section class="wrap" id="preprint">
+  <h2>Preprints</h2>
+  <a class="allbib" href="rompich.bib" download>Download both citations (.bib) ↓</a>
+  <article>
+    <div class="date"><time datetime="2026-12-14">14 Dec 2026</time><span>Zenodo · v1</span></div>
+    <div>
+      <h3><a href="papers/joint-fertility/">Joint stack-sorting fertilities of double-occurrence words</a></h3>
+      <p>Given any two positive integers <i>a</i> and <i>b</i>, there is a word with two copies of each letter and exactly 4<i>a</i> hare preimages and 4<i>b</i> tortoise preimages. Four is the smallest factor that works for every pair.</p>
+      <div class="links">
+      <a href="papers/joint-fertility/joint-fertility.pdf">Read PDF <span>(8 pages)</span></a>
+      <a class="external" href="https://github.com/RudiksChess/joint-fertility/tree/978bf0b1ac057af844fc65b995aac45eac16ad77">Lean 4 proofs</a>
+      <a href="papers/joint-fertility/joint-fertility.bib" download>BibTeX ↓</a>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.25224601">doi.org/10.5281/zenodo.25224601</a>
+    </div>
+    </div>
+  </article>
+  <article>
+    <div class="date"><time datetime="2026-12-14">14 Dec 2026</time><span>Zenodo · v1</span></div>
+    <div>
+      <h3><a href="papers/stack-sorting-fertility/">Stack-sorting fertilities of uniform words</a></h3>
+      <p>For the hare and tortoise maps separately, every nonnegative preimage count occurs even when each letter must appear exactly <i>k</i> times, for any fixed <i>k</i> ≥ 2. The target word can depend on the map.</p>
+      <div class="links">
+      <a href="papers/stack-sorting-fertility/stack-sorting-fertility.pdf">Read PDF <span>(6 pages)</span></a>
+      <a class="external" href="https://github.com/RudiksChess/stack-sorting-fertility/tree/3f9ad41ff591049e64f164c81aa51710a9962557">Lean 4 proofs</a>
+      <a href="papers/stack-sorting-fertility/stack-sorting-fertility.bib" download>BibTeX ↓</a>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.25224505">doi.org/10.5281/zenodo.25224505</a>
+    </div>
+    </div>
+  </article>
+</section>
+<section id="notes" class="wrap">
+  <h2>Research notes</h2>
+  <div class="note">
+    <div>
+      <h3>When do the two counts agree?</h3>
+      <p>Switch between the two maps to see where the six arrangements of 1122 end up. The number of inputs leading to a given output is its <em>fertility</em>.</p>
+      <p>With five letters, each appearing twice, nine of the 113,400 target words have equal positive counts. Four have count 4 and five have count 8. Can both counts ever be 5?</p>
+      <div class="links">
+        <a href="https://github.com/RudiksChess/mathematical-research/blob/main/research-notes/equal-counts.md">Read the note</a>
+        <a href="https://github.com/RudiksChess/mathematical-research/tree/main/experiments">Code &amp; data</a>
+      </div>
+      <details><summary>Example targets with five letters</summary>
+        <table><thead><tr><th>Word</th><th>Hare</th><th>Tortoise</th></tr></thead>
+        <tbody><tr><td>2124143355</td><td>4</td><td>4</td></tr><tr><td>1434212355</td><td>8</td><td>8</td></tr></tbody></table>
+      </details>
+    </div>
+    <figure aria-labelledby="fig-title">
 <div class="fighead"><span id="fig-title">One pass through a stack</span>
 <div class="switch" role="group" aria-label="Stack-sorting map"><button aria-pressed="true" data-mode="tortoise">Tortoise</button><button aria-pressed="false" data-mode="hare">Hare</button></div></div>
 <svg id="plot" viewBox="0 0 440 228" role="img" aria-label="Six input words and their outputs under one sorting pass"></svg>
 <figcaption aria-live="polite" id="caption">Six arrangements of 1122. Tortoise gives three outputs and Hare gives one.</figcaption>
 <noscript>The interactive comparison requires JavaScript.</noscript>
 </figure>
-</section>
-<section id="preprint" class="feature">
-<div class="wrap paper">
-<div class="paper-info"><h2 class="label">Featured preprint</h2><p><span>December 2026</span><br><span>6 pages</span></p></div>
-<div><h3>Stack-sorting fertilities of uniform words</h3>
-<p>How many inputs can lead to the same output? For either the hare or the tortoise map, every nonnegative count occurs, even when each letter must appear exactly <i>k</i> times for any fixed <i>k</i>&nbsp;≥&nbsp;2. The two maps can use different target words.</p>
-<div class="links"><a class="button external" href="https://raw.githubusercontent.com/RudiksChess/stack-sorting-fertility/main/paper/main.pdf">Read PDF</a>
-<a class="external" href="https://github.com/RudiksChess/stack-sorting-fertility/blob/main/Fertility/Function.lean">Lean proof</a><a class="external" href="https://github.com/RudiksChess/stack-sorting-fertility">Repository</a></div>
-</div></div>
+  </div>
 </section>
 <section id="work" class="wrap work">
 <h2>Selected projects</h2>
@@ -52,16 +122,11 @@
 <div><h3 lang="es">Lean para matemáticos</h3><p>An interactive guide in Spanish, from lambda calculus and types to natural deduction and verification of sorting algorithms.</p>
 <div class="links"><a class="external" href="https://tesis.rudiks.com/">Read the guide</a><a class="external" href="https://github.com/RudiksChess/lean-para-matematicos">Source</a></div></div></article>
 </section>
-<section id="notes" class="wrap notebook">
-<h2>Research notes</h2>
-<div class="note"><div><span class="label">Finite experiment</span>
-<h3>When do the two counts agree?</h3>
-<p>Among all 113,400 words with two copies each of the digits 1 to 5, exactly nine have equal, positive hare and tortoise counts. Four have count 4 and five have count 8.</p>
-<div class="links"><a class="external" href="https://github.com/RudiksChess/mathematical-research/blob/main/research-notes/equal-counts.md">Read the note</a><a class="external" href="https://github.com/RudiksChess/mathematical-research/tree/main/experiments">Code &amp; data</a></div></div>
-<div class="examples"><table><caption>Example targets</caption><thead><tr><th>Word</th><th>Hare</th><th>Tortoise</th></tr></thead>
-<tbody><tr><td>2124143355</td><td>4</td><td>4</td></tr><tr><td>1434212355</td><td>8</td><td>8</td></tr></tbody></table></div></div>
-</section>
 </main>
-<footer class="wrap"><span>Rudik Rompich</span><a href="mailto:rom19857@uvg.edu.gt">rom19857@uvg.edu.gt</a><a href="#top">Back to top ↑</a></footer>
+<footer class="wrap">
+  <span>Rudik Rompich</span>
+  <a href="mailto:rom19857@uvg.edu.gt">rom19857@uvg.edu.gt</a>
+  <a href="#top">Back to top ↑</a>
+</footer>
 </body>
 </html>

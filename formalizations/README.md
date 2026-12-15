@@ -2,11 +2,12 @@
 
 | Result | Lean source | Scope |
 | --- | --- | --- |
+| Joint fertility | [Construction](https://github.com/RudiksChess/joint-fertility/blob/main/Joint.lean), [optimality](https://github.com/RudiksChess/joint-fertility/blob/main/Joint/Optimal.lean), [density](https://github.com/RudiksChess/joint-fertility/blob/main/density/Density.lean) | Joint counts, minimal universal scale and density one |
 | Uniform fertility spectra | [Function.lean](https://github.com/RudiksChess/stack-sorting-fertility/blob/main/Fertility/Function.lean) | Totality, functionality and the main theorem for each map |
 | Natural deduction | [Completeness.lean](https://github.com/RudiksChess/lean_execution/blob/main/Thesis/Prop/Completeness.lean) | Classical propositional logic with negation and implication |
 | Quicksort | [Quicksort.lean](https://github.com/RudiksChess/lean_execution/blob/main/Thesis/Sort/Quicksort.lean) | Sortedness and permutation |
 
-The two repositories pin their own Lean toolchains. Follow their local build instructions. For the stack-sorting paper, run `bash scripts/audit.sh` inside its repository to check the main declarations and their axiom dependencies.
+The repositories pin their own Lean toolchains. Follow their local build instructions. For the joint paper, run `bash scripts/verify.sh` in its repository. For the uniform paper, run `bash scripts/audit.sh` inside its repository to check the main declarations and their axiom dependencies.
 
 ## Community contributions
 
