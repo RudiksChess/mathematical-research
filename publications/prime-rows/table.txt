@@ -1,0 +1,12 @@
+Forward inputs through length eight 425062
+Double-occurrence inputs of length ten 113400
+Prefix and reduction tests through length seven 8839 47
+Middle [2, 4, 6, 8]
+2 13254768
+4 51563247
+6 21535647
+8 21436567
+Root [2, 4, 9]
+2 1214332455
+4 2124331455
+9 2213143455

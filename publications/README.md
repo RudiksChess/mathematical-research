@@ -1,6 +1,12 @@
 # Preprints and publications
 
-Both preprints are by Rudik Rompich and were released on 14 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [BibTeX for both papers](../docs/rompich.bib) · [arXiv checklist](arxiv.md)
+The two archived preprints are by Rudik Rompich and were released on 14 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [BibTeX for both papers](../docs/rompich.bib) · [arXiv checklist](arxiv.md)
+
+## Working draft for review
+
+[Prime and composite rows in the joint stack-sorting spectrum](prime-rows/) · [PDF, 9 pages](prime-rows/main.pdf) · [LaTeX](prime-rows/main.tex)
+
+The draft studies how fixing the hare count restricts the tortoise count. The main argument and the generating-function consequences await external review.
 
 ## Joint stack-sorting fertilities of double-occurrence words
 
