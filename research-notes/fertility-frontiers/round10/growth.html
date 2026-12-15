@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joint fertility • The cost of collisions</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142f40;background:#f6f5ef;font:16px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1080px;margin:auto;padding:32px 40px 56px}header{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:1.6px;font-weight:650;text-transform:uppercase;color:#38605f}h1,h2{font-family:Georgia,serif;font-weight:400;margin:10px 0;line-height:1.16}h1{font-size:clamp(31px,4vw,44px);letter-spacing:-1px}h2{font-size:26px}p{margin:6px 0 16px;color:#385366}section{border-top:1px solid #bbc7c4;padding:16px 0}label{display:flex;align-items:center;gap:20px;font-size:15px}output{min-width:89px;font-weight:600;font-size:19px;text-align:right}input{flex:1;accent-color:#0d746d;min-width:64px}
+.stats,.plots{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:17px 0 0}.stats strong{font-size:clamp(21px,3vw,32px);letter-spacing:-.8px;display:block;line-height:1.25}.stats span{color:#415e6c;font-size:14px}.plots{grid-template-columns:repeat(2,1fr);gap:30px}article{min-width:0}h3{font-size:17px;line-height:1.2;margin:0 0 6px}small{font-size:13px;line-height:1.45;display:block;color:#486171}svg{display:block;width:100%;font:13px -apple-system,Arial;overflow:visible}text{fill:#486171}.teal{color:#047066}.orange{color:#ae481c}.key{font-size:13px;font-weight:600;margin:0 0 4px} .key span{margin-right:12px}details{border-top:1px solid #bac9c6;padding:14px 0}summary{cursor:pointer;font-weight:600} details p{font-size:15px;margin-top:12px}.plots p{font-size:14px;min-height:40px} @media(max-width:690px){main{padding:20px}.plots{grid-template-columns:1fr}.stats{gap:5px}.stats strong{font-size:18px}.stats span{font-size:12px}header{font-size:10px}label{gap:5px}output{font-size:16px;min-width:62px}h1{font-size:32px}}
+</style>
+<main><header><span>Rudik Rompich &nbsp; / &nbsp; Joint fertility</span><span>Finite experiment</span></header>
+<h1>Few collisions, but growth is slowing</h1>
+<p>Each construction gives a hare count <i>H</i> and a cut sum <i>D</i>. Keep coprime pairs, then count each record <b>(H, D mod H)</b> once. Move the slider to compare cutoffs in one restricted family of words.</p>
+<section><label for="cut">Maximum hare count <i>y</i><input id="cut" type="range" min="1" max="12" value="12" step="1"><output id="cap"></output></label>
+<div class="stats"><div><strong id="paths"></strong><span>Construction paths</span></div><div><strong id="valid"></strong><span>Paths passing coprimality</span></div><div><strong id="records" class="teal"></strong><span>Distinct records</span></div></div></section>
+<section class="plots">
+<article><h3>How much survives?</h3>
+<div class="key"><span class="teal">Distinct records ÷ coprime paths</span></div>
+<svg viewBox="0 0 440 214" id="keep" role="img" aria-label="Ratio of distinct records to coprime paths across cutoffs"></svg>
+<p id="keepinfo"></p></article>
+<article><h3>How fast does the weighted count grow?</h3>
+<div class="key"><span class="teal">All records</span><span class="orange">Eligible prime records</span></div>
+<svg viewBox="0 0 440 214" id="rate" role="img" aria-label="Local exponents of weighted residue counts across cutoffs"></svg>
+<p id="rateinfo"></p></article>
+</section>
+<section><h2>What would settle the typical case?</h2><p>Each distinct record contributes 1/H to the weighted count W. A proof that W(y) grows at least as fast as any one fixed positive power of y would remove the iterated-logarithm loss. The right plot shows log₂(W(y)/W(y/2)). A pure power yᵃ would give a horizontal line at a. The measured slopes are still falling.</p>
+<small>The horizontal axis is the hare-count cutoff, doubled at every step. The prime series requires a prime H and a final single maximum. These are local data used to build rows. Neither curve measures the quarter constant. The plots include all cutoffs and the vertical markers follow the slider.</small></section>
+<details><summary>How to interpret collisions</summary><p id="pairs"></p><p>Write nᵢ for the number of paths with the same record. There are ∑ nᵢ(nᵢ−1)/2 unordered pairs that collide. This counts paths, including any that already agree on their full polynomial. A useful conjecture is that this total is O(y) for this particular family. One would also need enough paths passing coprimality.</p></details>
+<details><summary>Scope and reproducibility</summary><p>The enumeration starts with a tight block and uses the two lifts of the round-ten residue census, with arbitrary permitted shifts and no side factors. It reproduces all ten older checkpoints through 16,384 and adds three further doublings. Exact integer counts precede the decimal summaries. The finite census supplies lower bounds for counts over the unrestricted family. Growth rates of these restricted counts need not bound growth rates of the unrestricted counts.</p></details>
+</main>
+<script>
+const data=[{"y": 32, "paths": 150, "unit_paths": 82, "records": 72, "sum_squares": 104, "peak": 3, "W": 5.1019501689, "prime_records": 15, "W_pr": 1.3168731522, "prime_max": 4}, {"y": 64, "paths": 459, "unit_paths": 249, "records": 223, "sum_squares": 303, "peak": 3, "W": 8.2682565718, "prime_records": 36, "W_pr": 1.7427233675, "prime_max": 5}, {"y": 128, "paths": 1332, "unit_paths": 703, "records": 644, "sum_squares": 825, "peak": 3, "W": 12.6614499984, "prime_records": 99, "W_pr": 2.4236938216, "prime_max": 12}, {"y": 256, "paths": 3893, "unit_paths": 2020, "records": 1880, "sum_squares": 2310, "peak": 3, "W": 19.1921714805, "prime_records": 270, "W_pr": 3.349000696, "prime_max": 13}, {"y": 512, "paths": 11154, "unit_paths": 5767, "records": 5452, "sum_squares": 6419, "peak": 3, "W": 28.6353739653, "prime_records": 738, "W_pr": 4.5788781124, "prime_max": 22}, {"y": 1024, "paths": 31702, "unit_paths": 16340, "records": 15681, "sum_squares": 17698, "peak": 3, "W": 42.1811865235, "prime_records": 1962, "W_pr": 6.1920191244, "prime_max": 32}, {"y": 2048, "paths": 89207, "unit_paths": 46062, "records": 44685, "sum_squares": 48862, "peak": 3, "W": 61.4265983835, "prime_records": 5110, "W_pr": 8.3032768545, "prime_max": 43}, {"y": 4096, "paths": 248804, "unit_paths": 128741, "records": 125890, "sum_squares": 134551, "peak": 4, "W": 88.392858701, "prime_records": 13344, "W_pr": 11.0476626505, "prime_max": 64}, {"y": 8192, "paths": 687783, "unit_paths": 356885, "records": 351074, "sum_squares": 368681, "peak": 4, "W": 125.8087737561, "prime_records": 34134, "W_pr": 14.5167534051, "prime_max": 87}, {"y": 16384, "paths": 1888004, "unit_paths": 982039, "records": 970671, "sum_squares": 1005025, "peak": 4, "W": 177.3041168969, "prime_records": 87966, "W_pr": 19.0160902227, "prime_max": 114}, {"y": 32768, "paths": 5147392, "unit_paths": 2684511, "records": 2662393, "sum_squares": 2729111, "peak": 4, "W": 247.6230558532, "prime_records": 223604, "W_pr": 24.6785346717, "prime_max": 163}, {"y": 65536, "paths": 13944616, "unit_paths": 7292866, "records": 7250610, "sum_squares": 7377864, "peak": 4, "W": 343.0218605679, "prime_records": 568754, "W_pr": 31.8890632356, "prime_max": 197}, {"y": 131072, "paths": 37559527, "unit_paths": 19697284, "records": 19617250, "sum_squares": 19858028, "peak": 4, "W": 471.631408825, "prime_records": 1445730, "W_pr": 41.0445873463, "prime_max": 264}];
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-US'), teal='#047066',orange='#ae481c';
+const slope=(i,k)=>Math.log2(data[i][k]/data[i-1][k]);
+const x=i=>53+347*(i-1)/11;
+function plot(id,series,min,max,ticks,i){
+const y=v=>165-149*(v-min)/(max-min);
+let r=ticks.map(v=>'<path d="M53 '+y(v)+'h347" stroke="#d2dbd8"/><text x="45" y="'+(y(v)+4)+'" text-anchor="end">'+(id=='keep'?v+'%':v.toFixed(1))+'</text>').join('');
+for(const j of [1,4,7,10,12])r+='<text x="'+x(j)+'" y="188" text-anchor="middle">'+fmt(data[j].y)+'</text>';
+r+='<line x1="'+x(i)+'" x2="'+x(i)+'" y1="9" y2="165" stroke="#839a98" stroke-dasharray="3 4"/>';
+for(const [fn,col] of series){
+const points=data.slice(1).map((d,h)=>[x(h+1),y(fn(h+1))]);
+r+='<polyline points="'+points.map(p=>p.join(',')).join(' ')+'" fill="none" stroke="'+col+'" stroke-width="2.8"/>';
+r+=points.map(([a,b],h)=>'<circle cx="'+a+'" cy="'+b+'" r="'+(h+1==i?5.5:3.1)+'" fill="'+col+'" stroke="#f6f5ef" stroke-width="1.4"/>').join('');
+}
+$(id).innerHTML=r;
+}
+function update(){
+const i=+$('cut').value,d=data[i],keep=j=>100*data[j].records/data[j].unit_paths;
+for(const [k,v] of Object.entries({cap:d.y,paths:d.paths,valid:d.unit_paths,records:d.records}))$(k).textContent=fmt(v);
+plot('keep',[[keep,teal]],88,100,[88,91,94,97,100],i);
+plot('rate',[[j=>slope(j,'W'),teal],[j=>slope(j,'W_pr'),orange]],0,.75,[0,.2,.4,.6],i);
+$('keepinfo').innerHTML='<b class="teal">'+keep(i).toFixed(2)+'%</b> remain after merging duplicates. The largest group contains '+d.peak+' paths.';
+$('rateinfo').innerHTML='At this doubling the local exponents are <b class="teal">'+slope(i,'W').toFixed(3)+'</b> overall and <b class="orange">'+slope(i,'W_pr').toFixed(3)+'</b> for eligible prime records.';
+$('pairs').textContent='Through '+fmt(d.y)+' there are '+fmt((d.sum_squares-d.unit_paths)/2)+' colliding pairs. The ratio to the cutoff is '+((d.sum_squares-d.unit_paths)/2/d.y).toFixed(3)+'.';
+}
+$('cut').oninput=update;update();
+</script></html>

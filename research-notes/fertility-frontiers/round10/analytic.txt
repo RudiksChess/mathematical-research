@@ -1,0 +1,8 @@
+lambda   w*   refined exception   plain exception   bias threshold
+13/30 5/17 71/221 6/13 0
+11/25 8/29 119/319 16/33 3/286
+9/20 1/4 4/9 14/27 1/39
+7/15 1/5 4/7 4/7 9/182
+12/25 14/75 11/18 11/18 7/104
+1/2 1/6 2/3 2/3 6/65
+Endpoint rows are limiting exponents. Mesh checks are diagnostics only.

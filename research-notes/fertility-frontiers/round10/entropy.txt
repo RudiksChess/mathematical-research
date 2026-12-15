@@ -1,0 +1,11 @@
+largest weight < 13/50
+leaf mass < .685
+leaf marked mass < .499
+mass coefficient < .442
+marked unary coefficient < .323
+marked branching coefficient < .440
+tail ratio < 1/3
+multiset sum < 1.81
+multiset sum marked < .34
+new mass < 3/2
+new marked mass < .97
