@@ -16,7 +16,7 @@ For a fixed alphabet of size q, take the words containing two copies of each let
 
 Among the nine targets in the final row, four have pair (4,4) and five have pair (8,8). The first examples in lexicographic order are **2124143355** and **1434212355**, respectively. These are finite computations. Larger alphabets may exhibit other values.
 
-The [joint preprint](https://doi.org/10.5281/zenodo.25224601) later gave a construction for every composite diagonal value. The question for primes remains open in this project.
+The [joint preprint](https://doi.org/10.5281/zenodo.25224601) later gave a construction for every composite diagonal value. The [fourth review packet](fertility-frontiers/round4/) gives Lean certificates for 223, 233 and 283. The complete set of prime values is still unknown.
 
 ## How to check the observation
 

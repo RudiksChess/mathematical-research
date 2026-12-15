@@ -1,0 +1,8 @@
+prime	length	hare	tortoise	intersection
+223	28	223	223	0
+233	26	233	233	10
+283	42	283	283	0
+3321245	hare	2	2	9	0	0	0	0	2
+332124	tortoise	1	1	4	0	0	0	1
+4312345	hare	5	24	0	0	0	0	0	5
+4312345	tortoise	13	34	0	0	0	0	2	13
