@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rudik Rompich · Mathematical research</title>
+<meta name="description" content="Rudik Rompich’s preprints, Lean 4 proofs and research notes in combinatorics, logic and verified algorithms.">
+<meta name="theme-color" content="#f9f8f3">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="fibers.js" defer></script>
+</head>
+<body id="top">
+<header class="wrap">
+<a href="#top" class="brand"><img src="mark.svg" alt="" width="38" height="38">Mathematical research</a>
+<nav aria-label="Main"><a href="#preprint">Preprint</a><a href="#work">Projects</a><a href="#notes">Notes</a><a class="external" href="https://github.com/RudiksChess/mathematical-research">GitHub</a></nav>
+</header>
+<main>
+<section class="wrap intro" aria-labelledby="name">
+<div class="identity">
+<p class="label"><span class="dot"></span> Applied mathematics &nbsp; / &nbsp; Guatemala</p>
+<h1 id="name">Rudik <em>Rompich</em></h1>
+<p class="about">I study combinatorics, logic and algorithms. I write proofs in detail and formalize them in Lean&nbsp;4.</p>
+<p class="contact"><a href="mailto:rom19857@uvg.edu.gt">rom19857@uvg.edu.gt</a><span>Universidad del Valle de Guatemala</span></p>
+</div>
+<figure aria-labelledby="fig-title">
+<div class="fighead"><span id="fig-title">One pass through a stack</span>
+<div class="switch" role="group" aria-label="Stack-sorting map"><button aria-pressed="true" data-mode="tortoise">Tortoise</button><button aria-pressed="false" data-mode="hare">Hare</button></div></div>
+<svg id="plot" viewBox="0 0 440 228" role="img" aria-label="Six input words and their outputs under one sorting pass"></svg>
+<figcaption aria-live="polite" id="caption">Six arrangements of 1122. Tortoise gives three outputs and Hare gives one.</figcaption>
+<noscript>The interactive comparison requires JavaScript.</noscript>
+</figure>
+</section>
+<section id="preprint" class="feature">
+<div class="wrap paper">
+<div class="paper-info"><h2 class="label">Featured preprint</h2><p><span>December 2026</span><br><span>6 pages</span></p></div>
+<div><h3>Stack-sorting fertilities of uniform words</h3>
+<p>How many inputs can lead to the same output? For either the hare or the tortoise map, every nonnegative count occurs, even when each letter must appear exactly <i>k</i> times for any fixed <i>k</i>&nbsp;≥&nbsp;2. The two maps can use different target words.</p>
+<div class="links"><a class="button external" href="https://raw.githubusercontent.com/RudiksChess/stack-sorting-fertility/main/paper/main.pdf">Read PDF</a>
+<a class="external" href="https://github.com/RudiksChess/stack-sorting-fertility/blob/main/Fertility/Function.lean">Lean proof</a><a class="external" href="https://github.com/RudiksChess/stack-sorting-fertility">Repository</a></div>
+</div></div>
+</section>
+<section id="work" class="wrap work">
+<h2>Selected projects</h2>
+<article><span class="label">01 &nbsp; / &nbsp; Thesis</span>
+<div><h3>Propositional completeness &amp; Quicksort</h3><p>Two case studies in Lean 4. The first uses Kalmár’s lemma to prove completeness for classical propositional logic. The second proves that Quicksort returns a sorted permutation of its input.</p>
+<div class="links"><a class="external" href="https://github.com/RudiksChess/lean_execution/blob/main/Thesis/Prop/Completeness.lean">Completeness</a><a class="external" href="https://github.com/RudiksChess/lean_execution/blob/main/Thesis/Sort/Quicksort.lean">Quicksort</a></div></div></article>
+<article><span class="label">02 &nbsp; / &nbsp; Open source</span>
+<div><h3>Proof maintenance in Lean</h3><p>Contributions to the Lean community’s Riemann hypothesis project include simplifying proofs in <i>p</i>-adic comparison and removing local elaboration settings in étale cohomology.</p>
+<div class="links"><a class="external" href="https://github.com/leanprover-community/riemann-hypothesis/pull/6431">PR #6431</a><a class="external" href="https://github.com/leanprover-community/riemann-hypothesis/pull/1493">PR #1493</a></div></div></article>
+<article><span class="label">03 &nbsp; / &nbsp; Teaching</span>
+<div><h3 lang="es">Lean para matemáticos</h3><p>An interactive guide in Spanish, from lambda calculus and types to natural deduction and verification of sorting algorithms.</p>
+<div class="links"><a class="external" href="https://tesis.rudiks.com/">Read the guide</a><a class="external" href="https://github.com/RudiksChess/lean-para-matematicos">Source</a></div></div></article>
+</section>
+<section id="notes" class="wrap notebook">
+<h2>Research notes</h2>
+<div class="note"><div><span class="label">Finite experiment</span>
+<h3>When do the two counts agree?</h3>
+<p>Among all 113,400 words with two copies each of the digits 1 to 5, exactly nine have equal, positive hare and tortoise counts. Four have count 4 and five have count 8.</p>
+<div class="links"><a class="external" href="https://github.com/RudiksChess/mathematical-research/blob/main/research-notes/equal-counts.md">Read the note</a><a class="external" href="https://github.com/RudiksChess/mathematical-research/tree/main/experiments">Code &amp; data</a></div></div>
+<div class="examples"><table><caption>Example targets</caption><thead><tr><th>Word</th><th>Hare</th><th>Tortoise</th></tr></thead>
+<tbody><tr><td>2124143355</td><td>4</td><td>4</td></tr><tr><td>1434212355</td><td>8</td><td>8</td></tr></tbody></table></div></div>
+</section>
+</main>
+<footer class="wrap"><span>Rudik Rompich</span><a href="mailto:rom19857@uvg.edu.gt">rom19857@uvg.edu.gt</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
