@@ -1,0 +1,8 @@
+Affine cases (zero f, nonzero resultant, zero resultant) [2400, 4800, 2400]
+Endpoint factorizations 2400 two-point recoveries 900
+Ordinary lifts checked 2520
+Pairs with matching lower cumulants, orders 2 to 4 [745, 0, 0]
+Pairs with equal fractional cumulants through 4, different means 30
+Example (8, (8,), (4, 4), Fraction(11, 2), Fraction(7, 2))
+Finite differences checked at every order from 2 through 7
+Cumulant CRT checks 25512

@@ -1,0 +1,13 @@
+Lean (version 4.29.0, arm64-apple-darwin24.6.0, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)
+'Ledger.lift_count' depends on axioms: [propext]
+'Ledger.lift_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.linear_record' depends on axioms: [propext]
+'Ledger.mass_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.sparse_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean build and 11 axiom checks passed.

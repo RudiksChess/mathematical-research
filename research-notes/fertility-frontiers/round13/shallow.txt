@@ -1,0 +1,5 @@
+Formal extrapolations, lift congruences and quartics 528
+Depth two histories through 8192 119596
+Depth three, four, and five or more 263276 216443 72087
+Matches on (H,N) 0
+Matches on normalized triples 0

@@ -1,0 +1,19 @@
+0 0 875
+0 1 337
+1 0 195
+1 1 143
+Nonempty prefixes with mean below 7/2: 22
+Both polynomial identities passed through their degree bounds
+Small-ratio cases: 25
+Comparisons for z < 10: 608
+Exceptions (y, b, j, i, Y, mean, variance, third centered moment):
+2 0 0 1 5 14/5 14/25 18/125
+2 1 1 1 7 25/7 96/49 450/343
+Impossible shifts (Y, x, d, w, c):
+5 4 0 1 5/4
+7 6 0 1 5/6
+Diagonal obstructions (Y, d, c-w):
+5 0 -6/5
+5 1 -7/5
+7 0 -10/7
+7 1 -11/7

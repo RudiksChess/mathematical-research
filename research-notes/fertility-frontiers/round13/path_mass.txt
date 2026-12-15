@@ -1,0 +1,3 @@
+Bound for means at least 128, in units 1e-14 88281250000000
+Grid intervals 1011
+Bound for smaller means, in units 1e-14 98925362625345
