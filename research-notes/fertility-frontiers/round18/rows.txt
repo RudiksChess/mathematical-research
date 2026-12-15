@@ -1,0 +1,4 @@
+Classical zero-density gap after height exponent: 8069/44310000
+Row margin: 689/73850000000
+Exact containment tests: 171
+CRT assignment tests: 324

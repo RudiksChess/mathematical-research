@@ -1,0 +1,4 @@
+terminal minors: 6108
+three-row minor bounds: 768
+paired Pascal minors: 59706
+forced hits decoded: 5184

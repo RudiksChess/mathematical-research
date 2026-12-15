@@ -1,0 +1,10 @@
+sigma=33/25, u=1/50, modes=[0], primes=35
+Lower bound for Z: 713997749011/1000000000000
+Lower bounds for 1000 E_p: {2: 988, 3: 988, 5: 984}
+Strict upper bounds for 100000 E_p (five largest): [(2, 98858), (3, 98851), (5, 98466), (7, 86813), (11, 60103)]
+Z^1000 / product(tau_p^floor_p) >= 7167441/1000
+sigma=57/40, u=37/1000, modes=[0, 1], primes=35
+Lower bound for Z: 439200136667/500000000000
+Lower bounds for 1000 E_p: {2: 998, 3: 996}
+Strict upper bounds for 100000 E_p (five largest): [(2, 99887), (3, 99674), (5, 68342), (7, 49723), (11, 32456)]
+Z^1000 / product(tau_p^floor_p) >= 131/100
