@@ -1,6 +1,6 @@
 # Mathematical research · Rudik Rompich
 
-[Portfolio](https://research.rudiks.com/) · [Academic contact](mailto:rom19857@uvg.edu.gt) · [Preprints](publications/) · [Proof index](formalizations/) · [Research questions](open-problems/)
+[Portfolio](https://research.rudiks.com/) · [ORCID iD](https://orcid.org/0009-0000-0506-5493) · [Academic contact](mailto:rom19857@uvg.edu.gt) · [Preprints](publications/) · [Proof index](formalizations/) · [Research questions](open-problems/)
 
 I work on combinatorics, mathematical logic and verified algorithms. This repository collects my research notes, computational experiments and links to formal proofs. Each paper has its own repository so its manuscript, Lean version and verification history can be cited together.
 
