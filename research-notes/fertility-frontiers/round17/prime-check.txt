@@ -1,0 +1,3 @@
+Common inputs 14 rough first records 105 compatible noncoprime pairs same, different 8 2
+Integer first and second moment sums 286115 326277 distinct final prime records 19991
+Product pairs with exact common CRT densities 1225

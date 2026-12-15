@@ -1,0 +1,7 @@
+Short-side divisibility checks 1224
+Resultants checked 192 exceptional zeros 1
+Paired evaluations and divisor tests 960
+Exceptional family c <= 500 admissible shift tests 132729
+Equal variances in these tests 0
+Three-step raw divisibilities checked 792
+Doubled-start gcd checks in each final mode 32768

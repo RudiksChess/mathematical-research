@@ -1,0 +1,3 @@
+Common lifts per local factor 2 CRT corrections checked 8
+Common lifts per local factor 3 CRT corrections checked 12
+Common lifts per local factor 4 CRT corrections checked 16

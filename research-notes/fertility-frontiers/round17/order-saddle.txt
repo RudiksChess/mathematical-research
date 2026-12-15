@@ -1,0 +1,3 @@
+Restoration minor ratios checked 292
+Exact Wronskian identities checked 192
+Signed terminal coefficients checked 405

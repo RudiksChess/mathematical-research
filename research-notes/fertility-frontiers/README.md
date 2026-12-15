@@ -11,6 +11,21 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Seventeenth review packet
+
+[Round seventeen](round17/README.md) proposes a fixed coefficient on the scale
+$(\log X)^2/\log\log X$ for both the number and the size of large values
+on almost every row. The [explicit inventory exponent](round17/rootfinish.md)
+is $10^{-13}$, using [prime powers](round17/private.md) and
+[projection of the moments](round17/rootadic.md). The
+[analytic proof](round17/power.md) gives another route to a positive power.
+The [planar transfer](round17/prime-colors.md) and
+[centered second moment](round17/exceptions.md) give a smaller exceptional set.
+The [common-root test](round17/grid.md) on the original family and the prime-row
+quarter remain open. See the [review guide](round17/review.md) and
+[verification](round17/verify.sh). Statements of open problems in the earlier
+packets describe the position at those rounds.
+
 ## Sixteenth review packet
 
 [Round sixteen](round16/README.md) proposes a [typical-row bound](round16/logarithm.md)

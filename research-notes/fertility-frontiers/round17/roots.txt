@@ -1,0 +1,7 @@
+constructed collisions 128
+crossing comparisons 290529
+line images 4864
+surviving common-shift records 186
+threshold pairs 2304
+unit tests 1848
+walks 4536
