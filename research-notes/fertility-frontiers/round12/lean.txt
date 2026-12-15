@@ -1,0 +1,54 @@
+Lean (version 4.29.0, arm64-apple-darwin24.6.0, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)
+Checking Fertility
+Checking Fertility/Counting
+Checking Fertility/Seeds
+Checking Fertility/Maps
+Checking Fertility/Function
+Checking Joint/Cuts
+Checking Joint/Blocks
+Checking Joint
+Checking Joint/Balance
+Checking Series
+Checking Collision
+'Threshold.Collision.nodup_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.loss' depends on axioms: [propext, Quot.sound]
+'Threshold.Collision.histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.finite_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.denom_pos' does not depend on any axioms
+'Threshold.Collision.word_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.last_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.last_gcd_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.last_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.collision_gcd_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.collision_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Projection
+'Threshold.Projection.normalize' depends on axioms: [propext, Quot.sound]
+'Threshold.Projection.one_class' depends on axioms: [propext, Quot.sound]
+'Threshold.Projection.two_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.determinant_zero' depends on axioms: [propext, Quot.sound]
+'Threshold.Projection.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.shifts_unique' depends on axioms: [propext, Quot.sound]
+'Threshold.Projection.build_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.build_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.Child.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.Child.score_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.Child.cut_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.Child.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.Child.gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.Child.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.Child.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.word_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.divisor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.N_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.M_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.aligned_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.aligned_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.two_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.three_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.quartic_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Projection.Child.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean build and 28 axiom checks passed.

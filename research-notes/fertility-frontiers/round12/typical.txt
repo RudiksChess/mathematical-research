@@ -1,0 +1,3 @@
+lift identities 30300 unit records 16387 equal pairs tested 20
+product classes 4972 multiplicity 3
+auxiliary reciprocal bounds 11
