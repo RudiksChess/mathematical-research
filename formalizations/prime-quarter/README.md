@@ -1,10 +1,12 @@
 # The prime-row quarter in Lean
 
-This development studies the leading constant in [the prime-row manuscript](../../research-notes/fertility-frontiers/quarter/main.tex). It does not address the secondary term or the claim about how many primes attain the sharper bound.
+**The unified build proves both limsups equal $1/4$.** The declaration [`Quarter.quarter`](full/Complete.lean) has no hypotheses and uses only `propext`, `Classical.choice` and `Quot.sound`. See the [verification record](full/RESULTS.md).
+
+This development formalizes the leading constant in [the prime-row manuscript](../../research-notes/fertility-frontiers/quarter/main.tex). It does not address the secondary term or the claim about how many primes attain the sharper bound.
 
 For a prime $p$, the row $J_p$ consists of the tortoise preimage counts of all nonempty words in which each letter present appears twice and the hare preimage count is $p$. Both counts refer to the **same target**. We use [the original word semantics](https://github.com/RudiksChess/joint-fertility/blob/978bf0b1ac057af844fc65b995aac45eac16ad77/Joint.lean) via `Joint.Realizes`. The alphabet is the natural numbers. Every finite ordered alphabet embeds in it, and both maps preserve content.
 
-Write $M(p)=\max J_p$ and $R(p)=(\log p)^2/\log\log p$. The target is
+Write $M(p)=\max J_p$ and $R(p)=(\log p)^2/\log\log p$. The result is
 
 $$
 \limsup_{p\to\infty,\ p\ \mathrm{prime}} \frac{\log M(p)}{R(p)}
@@ -55,4 +57,4 @@ The script builds the library, checks [28 declarations](Audit.lean) against the 
 
 The separate [Lean 4.35 build](full/Complete.lean) applies [the compact Dirichlet nonvanishing theorem](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src/Main.lean) to the prime-distribution problem via [Banthia's estimate](https://github.com/anotb/grh-bridge-lean/blob/ab0e8163e21bc233c03754a61094256d8d1bb962/ErdosGRH/Bridge/PsiAP.lean). The deduction from the estimate is in [PrimeSupply.lean](PrimeSupply.lean). It compares the prime-power sums in the given class at $X$ and $3X/2$, then subtracts a global bound for the higher powers. The two extra powers of $\log X$ in the modulus restriction absorb the absolute constant in the estimate.
 
-Run `bash full/verify.sh` for a fresh build. The script prints its workspace path under `.lake/`. It checks out the pinned dependencies and [prepares copies](full/prepare.py) of the two word libraries from their exact Git objects. For Lean 4.35 it makes two simplifications explicit in the copied proofs and uses the new Mathlib name for a product inequality in two files. The theorem statements stay unchanged. The full build is substantially larger than the core and requires network access on first use. Set `LEAN_NUM_THREADS` to control concurrency. The final command checks the axioms of `Quarter.quarter` and the intervening number-theory declarations.
+Run `bash full/verify.sh --replay` for a fresh build. The script prints its workspace path under `.lake/`. It checks out the pinned dependencies and [prepares copies](full/prepare.py) of the two word libraries from their exact Git objects. For Lean 4.35 it makes two simplifications explicit in the copied proofs and uses the new Mathlib name for a product inequality in two files. The theorem statements stay unchanged. The full build is substantially larger than the core and requires network access on first use. Set `LEAN_NUM_THREADS` to control concurrency. The script checks the final axiom lists and [expanded theorem statement](full/Challenge.lean). The optional `--replay` step covers the [60 listed modules](full/replay.txt).

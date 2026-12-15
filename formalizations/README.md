@@ -2,7 +2,7 @@
 
 | Result | Lean source | Scope |
 | --- | --- | --- |
-| Prime-row quarter | [Formalization](prime-quarter/README.md), [axiom checks](prime-quarter/Audit.lean) | Both upper limsups, finite rows and the lower construction with a uniform prime input |
+| Prime-row quarter | [Formalization](prime-quarter/README.md), [axiom checks](prime-quarter/Audit.lean) | Both prime-row limsups equal 1/4 in the unified Lean build. The core also proves finiteness for every prime |
 | Joint fertility | [Construction](https://github.com/RudiksChess/joint-fertility/blob/main/Joint.lean), [optimality](https://github.com/RudiksChess/joint-fertility/blob/main/Joint/Optimal.lean), [density](https://github.com/RudiksChess/joint-fertility/blob/main/density/Density.lean) | Joint counts, minimal universal scale and density one |
 | Uniform fertility spectra | [Function.lean](https://github.com/RudiksChess/stack-sorting-fertility/blob/main/Fertility/Function.lean) | Totality, functionality and the main theorem for each map |
 | Natural deduction | [Completeness.lean](https://github.com/RudiksChess/lean_execution/blob/main/Thesis/Prop/Completeness.lean) | Classical propositional logic with negation and implication |

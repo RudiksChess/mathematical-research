@@ -50,7 +50,8 @@ def prepare(root):
         path.write_text(src.replace("prod_le_prod (", "prod_le_prod₀ ("))
     for file in ["Quarter.lean", "Audit.lean", "PrimeSupply.lean"]:
         shutil.copyfile(HERE / file, root / file)
-    shutil.copyfile(HERE / "full/Complete.lean", root / "Complete.lean")
+    for file in ["Complete.lean", "Challenge.lean"]:
+        shutil.copyfile(HERE / "full" / file, root / file)
 
 
 if __name__ == "__main__":

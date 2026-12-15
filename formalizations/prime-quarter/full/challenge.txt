@@ -1,0 +1,12 @@
+prime_row_challenge :
+  have J := fun p =>
+    {z |
+      ∃ w,
+        w ≠ [] ∧
+          (∀ (x : ℕ), List.count x w = 0 ∨ List.count x w = 2) ∧
+            Counts (fun u => run Mode.hare u = w) p ∧ Counts (fun u => run Mode.tortoise u = w) z};
+  have R := fun p => Real.log ↑p ^ 2 / Real.log (Real.log ↑p);
+  have F := atTop ⊓ 𝓟 {p | Nat.Prime p};
+  limsup (fun p => Real.log ↑(sSup (J p)) / R p) F = 1 / 4 ∧ limsup (fun p => Real.log ↑(J p).ncard / R p) F = 1 / 4
+'prime_row_challenge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 1 declarations.
