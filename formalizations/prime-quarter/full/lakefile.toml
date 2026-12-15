@@ -1,0 +1,33 @@
+name = "quarter_all"
+defaultTargets = ["Complete"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[require]]
+name = "GRH"
+git = "https://github.com/lsernau/grh-lean"
+rev = "72fead102f663d5c7a407964a13dc0cf9d977207"
+subDir = "grh-compact"
+
+[[require]]
+name = "ErdosGRH"
+git = "https://github.com/anotb/grh-bridge-lean"
+rev = "ab0e8163e21bc233c03754a61094256d8d1bb962"
+
+[[lean_lib]]
+name = "Fertility"
+
+[[lean_lib]]
+name = "Joint"
+
+[[lean_lib]]
+name = "Quarter"
+
+[[lean_lib]]
+name = "PrimeSupply"
+
+[[lean_lib]]
+name = "Complete"
