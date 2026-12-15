@@ -1,0 +1,4 @@
+Lattice index and box controls: 7840
+Colorings, product classes: 128 74
+Compatible nontrivial h>1 pairs with distinct bases and auxiliaries: 16
+CRT moments G^2, FG, F^2: 1281022050/709316689 818638748137210/542934401211337 60229501087465180480625/3740219167701575825289

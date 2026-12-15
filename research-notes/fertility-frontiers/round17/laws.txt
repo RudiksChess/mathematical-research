@@ -1,0 +1,6 @@
+Certified Z(147/128,u)<1 for 1/8<=u<1 on 16 intervals
+Both conditional shift means exceed 3 through cutoff 20 at ratio 4/5.
+sigma=176/125, mode upper bound=1, 100 E2 >= 94, 100 E3 >= 80
+Strict upper bounds for 1000 E_p: [942, 802, 509, 404, 268, 193, 151, 135, 108]
+sigma=32/25, mode upper bound=0, 100 E2 >= 90, 100 E3 >= 88
+Strict upper bounds for 1000 E_p: [908, 890, 683, 573, 409, 300, 250, 230, 195]

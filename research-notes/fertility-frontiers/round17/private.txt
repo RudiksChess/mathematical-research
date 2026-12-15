@@ -1,0 +1,4 @@
+Nonzero Sylvester determinants: 35
+Root evaluations and nontrivial common divisors: 54 6
+Private powers with other primes shared: 132
+Matched CRT reference comparisons and shared-auxiliary hits: 900 36

@@ -1,0 +1,6 @@
+edge coordinates 5760
+maximum levels per threshold pair 8
+order drops 84
+paired modular walks 47808
+threshold comparisons 23554
+unit endings 21
