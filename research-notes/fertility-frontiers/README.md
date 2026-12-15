@@ -11,6 +11,15 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Sixth review packet
+
+[Round six](round6/README.md) proposes a classification for every
+multiplicity $k\ge2$. A positive hare row is cofinite precisely when
+the count has at least $k$ prime factors with multiplicity. The proof
+also gives an alternative to the prime crossing argument. Lean verifies
+the arithmetic induction on abstract cut data. The proof connecting
+these data to words and the uniform construction are written arguments.
+
 ## Fifth review packet
 
 [Round five](round5/README.md) adds a Lean proof for the whole progression
@@ -39,7 +48,7 @@ for almost all prime counts.
 
 [Round two](round2/README.md) extends this work to the seven and eleven
 rows, shorter hare witnesses and the dependence of agreement on the order
-of the multiplicities. The verification command below runs all five rounds.
+of the multiplicities. The verification command below runs all six rounds.
 
 ## 1. What to review first
 
@@ -125,6 +134,9 @@ and Quot.sound. No private services or external data are needed for the Python t
 | common_check.py | Common-fiber recurrence for all 52,610 normalized words through length seven |
 | short_hare.py | Arithmetic parameters, inverse seed and uniform counts |
 | check_tortoise.py | First two post-leading coefficients on bounded-length words |
+| round6/boundary.py | Sharp cut family and small-row witnesses |
+| round6/audit.py | Both crossing assertions through length eight |
+| round6/check.py | Leading coefficients, equality factors and uniform constructions |
 
 ## Sources and remaining review
 
