@@ -1,0 +1,14 @@
+Y, forced, other initial, ordinary prefix pair, both double prefixes
+64 14 3 6 2
+128 29 3 8 7
+256 62 5 8 14
+512 125 8 12 25
+1024 254 9 14 37
+2048 509 11 19 63
+4096 1022 15 20 101
+8192 2045 17 20 150
+16384 4094 20 22 212
+32768 8189 25 26 307
+65536 16382 34 32 414
+Swapped pairs and resonances 19375 12
+Swapped unit collision at 4899 with residue 185

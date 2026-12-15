@@ -1,0 +1,4 @@
+Restricted step mass > 1.02
+Tilted step mass > 0.95 and entropy slack positive
+Mean orders (upper bounds in thousandths) [(2, 922), (3, 782), (5, 496), (7, 392), (11, 257), (13, 185), (17, 143), (19, 127), (23, 100)]
+Modular transitions 7776 inactive 2976 inactive increases 1296

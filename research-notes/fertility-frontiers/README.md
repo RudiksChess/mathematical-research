@@ -11,6 +11,14 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Eleventh review packet
+
+[Round eleven](round11/README.md) gives a proposed superlinear lower
+bound on coprime construction paths. It reduces the typical-row problem
+to a smaller collision count, supplies a sharp shallow asymptotic and
+checks the finite collision inequalities in Lean. The [census](round11/jets.txt)
+extends through 524,288. Both main asymptotic targets remain open.
+
 ## Tenth review packet
 
 [Round ten](round10/README.md) connects the frequency of near-extremal
