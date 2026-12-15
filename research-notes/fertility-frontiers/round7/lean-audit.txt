@@ -1,0 +1,32 @@
+Lean (version 4.29.0, arm64-apple-darwin24.6.0, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)
+Checking Fertility
+Checking Fertility/Counting
+Checking Fertility/Seeds
+Checking Fertility/Maps
+Checking Fertility/Function
+Checking Joint/Cuts
+Checking Joint/Blocks
+Checking Joint
+Checking Joint/Balance
+Checking Series
+Checking Leading
+Checking Lifts
+Checking Mass
+Checking Trace
+Checking Prep
+Checking Padding
+Checking Assembly
+Checking Identity
+Checking Words
+Checking Dichotomy
+'Threshold.finiteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.cofiniteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.uniform_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PrimeCount
+'Threshold.prime_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Axes
+'Threshold.zero_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.zero_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean build and axiom checks passed.

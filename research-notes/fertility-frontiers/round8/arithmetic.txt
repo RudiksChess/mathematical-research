@@ -1,0 +1,17 @@
+labels (5, 5) H 315 products 3
+labels (9, 11) H 1490 products 4
+labels (5, 13, 5, 13) H 110435 products 9
+labels (11, 15, 17) H 68173 products 8
+labels (5, 9, 13, 17) H 279571 products 16
+labels (13, 13, 13, 13) H 859027 products 5
+tuples 114 products 60
+events 570 pairs 162165 {'coprime': 7500, 'same b': 32205, 'shared compatible': 7583, 'shared incompatible': 114877}
+P 5 v 1 m 14 n 14
+P 5 v 2 m 38 n 190
+P 5 v 4 m 6 n 750
+P 65 v 1 m 102 n 102
+P 65 v 2 m 74 n 4810
+P 65 v 4 m 278 n 76345750
+P 1105 v 1 m 1474 n 1474
+P 1105 v 2 m 5158 n 5699590
+P 1105 v 4 m 3686 n 4973271455750
