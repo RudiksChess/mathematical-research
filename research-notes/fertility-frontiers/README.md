@@ -11,6 +11,16 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Fifteenth review packet
+
+[Round fifteen](round15/README.md) proposes [a typical-row denominator](round15/subpower.md)
+smaller than every positive power of $\log^* X$. The key step
+[counts collisions by the last dense suffix](round15/dense.md).
+See also [record growth](round15/growth.md), [continuation recovery](round15/rigidity.md),
+[prime frequency](round15/quarter.md), and [mixed spectra](round15/profile.md).
+The fixed-power estimate and the unconditional quarter remain open.
+The [verification suite](round15/verify.sh) includes five Lean lemmas.
+
 ## Fourteenth review packet
 
 [Round fourteen](round14/README.md) proposes an [exact growth exponent](round14/pressure.md)
