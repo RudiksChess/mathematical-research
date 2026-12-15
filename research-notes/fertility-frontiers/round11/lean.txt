@@ -1,0 +1,23 @@
+Lean (version 4.29.0, arm64-apple-darwin24.6.0, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)
+Checking Fertility
+Checking Fertility/Counting
+Checking Fertility/Seeds
+Checking Fertility/Maps
+Checking Fertility/Function
+Checking Joint/Cuts
+Checking Joint/Blocks
+Checking Joint
+Checking Collision
+'Threshold.Collision.nodup_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.loss' depends on axioms: [propext, Quot.sound]
+'Threshold.Collision.histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.finite_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.denom_pos' does not depend on any axioms
+'Threshold.Collision.word_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.last_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.last_gcd_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.last_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.collision_gcd_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Collision.collision_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean build and 12 axiom checks passed.

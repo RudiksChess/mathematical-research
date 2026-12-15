@@ -1,0 +1,4 @@
+sum of weights to -287/250 >= 100087442/100000000
+largest observed starting order at tested primes 11
+restoration letters 1901 completed paths 1024
+order 1023 suffix lengths checked 5
