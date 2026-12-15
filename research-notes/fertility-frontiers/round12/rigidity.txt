@@ -1,0 +1,7 @@
+Largest count tested 10000
+Initial histories 19997
+Two-operation histories 150060
+Distinct (H,N) pairs 170057
+Repeated keys 0
+All-depth paths through 32 150
+Deeper matches to initial (H,N) or adjusted parent records 0

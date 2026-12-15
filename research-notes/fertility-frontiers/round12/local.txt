@@ -1,0 +1,3 @@
+Direct moment tests: 624
+Positive translated coefficients in 16 polynomials: 5392
+Exceptional L=1 tuples (d,e,i,j,q,t',A-delta): [(1, 0, 1, 0, 2, 0, Fraction(-3, 1)), (1, 0, 1, 0, 3, 0, Fraction(-2, 1))]

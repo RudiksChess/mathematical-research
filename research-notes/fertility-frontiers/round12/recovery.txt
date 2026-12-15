@@ -1,0 +1,2 @@
+Signed polynomial tests 15600 mode reversals 260
+Recovered composite-label collections 4760

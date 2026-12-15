@@ -11,6 +11,14 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Twelfth review packet
+
+[Round twelve](round12/README.md) gives local forms of three-coefficient
+rigidity and proposes a sharp typical scale for the original construction.
+The recursive construction reaches a larger scale with a remaining
+factor of $2^{\log^* X}$. Global rigidity and the unconditional quarter
+remain open. See the [proof guide](round12/lean.md) and [checks](round12/verify.sh).
+
 ## Eleventh review packet
 
 [Round eleven](round11/README.md) gives a proposed superlinear lower
