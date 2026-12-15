@@ -45,6 +45,8 @@ article .label,.date {padding-top:6px}
 article p,.note p {margin-top:12px;color:var(--copy);max-width:750px}
 .links {margin-top:17px;font-size:14px}
 .links span {font-weight:400}
+.science-link {display:inline-flex;align-items:center;gap:5px}
+.science-link span {font-weight:inherit}
 .doi {font-weight:400;overflow-wrap:anywhere}
 .note {display:grid;grid-template-columns:1fr 1.05fr;gap:6%;padding:34px 0 24px}
 figure {background:#f1f3f1;padding:22px 26px;align-self:start}
