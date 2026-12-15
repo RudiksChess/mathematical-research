@@ -2,6 +2,8 @@
 
 **Rudik Rompich · Round eighteen · December 2026 · proposed proofs for review**
 
+**Later update.** The [prime-quarter paper](../quarter/README.md) supplies a separate proof using the Dirichlet zero theorem. The open status below describes the end of Round 18.
+
 For a target word $w$, let $H(w)$ and $T(w)$ count hare and tortoise preimages. Write $\mathcal J_m$ for all distinct $T(w)$ at $H(w)=m$ when every letter occurs exactly twice. The [binary construction](../round8/construction.md) gives a subset $\mathcal B_m\subseteq\mathcal J_m$. Put $R(X)=(\log X)^2/\log\log X$ with natural logarithms.
 
 The goal was to try to break the [Round 17 proofs](../round17/README.md) and to reach the [upper coefficient $1/4$ on prime rows](../round8/upper.md) for log cardinality and log height simultaneously. **Prime attainment remains open.** Our [audit](audit.md) details the checks and failed extensions. These are research notes developed with Codex and three agents. All proposed arguments need independent review. No priority, full formal verification or publication is claimed.

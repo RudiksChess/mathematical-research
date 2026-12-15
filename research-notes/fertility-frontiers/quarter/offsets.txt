@@ -1,0 +1,4 @@
+stack and root, both maps 39502
+completion of arbitrary nonempty targets 532
+wraps on all prefixes through length four 82
+seeds, joins and completion 276
