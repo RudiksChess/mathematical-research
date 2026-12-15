@@ -5,7 +5,7 @@
 For a fixed k ≥ 2, which pairs of positive integers (a,b) occur as the hare and tortoise preimage counts of **the same** k-uniform word? A word is k-uniform if each letter that appears occurs exactly k times.
 
 - **Starting point.** The [preprint](https://github.com/RudiksChess/stack-sorting-fertility) handles the two projections separately. Corollary 6 gives the coordinate axes by a written proof.
-- **First case.** Which values occur on the positive diagonal for k = 2? The [experiment](../research-notes/equal-counts.md) exhibits 1, 4 and 8.
+- **First case.** For k = 2, the [joint paper](https://doi.org/10.5281/zenodo.25224601) realizes every composite diagonal value. Can a prime occur, in particular 5? The [search through eight letters](https://github.com/RudiksChess/joint-fertility/blob/main/RESEARCH.md) found none.
 - **Next test.** Seek a construction that preserves both counts when adding a new letter. The current construction guarantees preservation for only one selected map.
 
 ## Q2 · Shortest witnesses

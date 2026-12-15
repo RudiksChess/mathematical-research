@@ -1,16 +1,15 @@
 # Mathematical research · Rudik Rompich
 
-[Portfolio](https://rudikschess.github.io/mathematical-research/) · [Academic contact](mailto:rom19857@uvg.edu.gt) · [Preprints](publications/) · [Proof index](formalizations/) · [Research questions](open-problems/)
+[Portfolio](https://research.rudiks.com/) · [Academic contact](mailto:rom19857@uvg.edu.gt) · [Preprints](publications/) · [Proof index](formalizations/) · [Research questions](open-problems/)
 
 I work on combinatorics, mathematical logic and verified algorithms. This repository collects my research notes, computational experiments and links to formal proofs. Each paper has its own repository so its manuscript, Lean version and verification history can be cited together.
 
-## Featured work
+## Preprints
 
-**[Stack-sorting fertilities of uniform words](https://github.com/RudiksChess/stack-sorting-fertility)** · December 2026 · GitHub preprint
+- [Joint stack-sorting fertilities of double-occurrence words](https://research.rudiks.com/papers/joint-fertility/) · [Zenodo](https://doi.org/10.5281/zenodo.25224601) · [Lean 4](https://github.com/RudiksChess/joint-fertility). A single word realizes any prescribed positive pair of counts scaled by four. This factor is optimal, and the set of attainable pairs has density one.
+- [Stack-sorting fertilities of uniform words](https://research.rudiks.com/papers/stack-sorting-fertility/) · [Zenodo](https://doi.org/10.5281/zenodo.25224505) · [Lean 4](https://github.com/RudiksChess/stack-sorting-fertility). Each map separately realizes every nonnegative count for each fixed multiplicity of at least two.
 
-For either stack-sorting map and any fixed multiplicity of at least two, every nonnegative integer occurs as a preimage count. The word may depend on the map. [Read the PDF](https://raw.githubusercontent.com/RudiksChess/stack-sorting-fertility/main/paper/main.pdf) or inspect the [main theorem in Lean](https://github.com/RudiksChess/stack-sorting-fertility/blob/main/Fertility/Function.lean).
-
-The [joint counts experiment](research-notes/equal-counts.md) asks what happens when the target word must be the same for both maps.
+[Download the BibTeX file for both papers](https://research.rudiks.com/rompich.bib). The [joint counts experiment](research-notes/equal-counts.md) motivates the question of whether both counts can equal five.
 
 ## Selected projects
 
@@ -27,4 +26,4 @@ The [joint counts experiment](research-notes/equal-counts.md) asks what happens 
 - [Experiments](experiments/) contains executable searches and their data. [Research notes](research-notes/equal-counts.md) explain what the computations establish.
 - [Project template](templates/project.md) and [arXiv checklist](publications/arxiv.md) support new work.
 
-The [website](docs/) runs directly from this repository. Preview it locally with `python3 -m http.server 8080 --directory docs`. The static page uses no external scripts. OpenAI Codex assisted with the portfolio, experiment and notes. The paper describes its own use of AI in Section 6.
+The [website](docs/) runs directly from this repository. Preview it locally with `python3 -m http.server 8080 --directory docs`. The static page uses no external scripts. OpenAI Codex assisted with the portfolio, experiment and notes. Both preprints disclose their use of AI. The PDFs in `docs/papers/` reproduce the Zenodo v1 files under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

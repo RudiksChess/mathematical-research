@@ -1,11 +1,15 @@
 # Preprints and publications
 
+Both preprints are by Rudik Rompich and were released on 14 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [BibTeX for both papers](../docs/rompich.bib) · [arXiv checklist](arxiv.md)
+
+## Joint stack-sorting fertilities of double-occurrence words
+
+[Zenodo v1](https://doi.org/10.5281/zenodo.25224601) · [PDF, 8 pages](../docs/papers/joint-fertility/joint-fertility.pdf) · [Formal proofs and computations](https://github.com/RudiksChess/joint-fertility/tree/978bf0b1ac057af844fc65b995aac45eac16ad77)
+
+The paper treats the two counts on one target. It gives an optimal universal scale of four, proves density one and realizes every composite diagonal. The finite search for prime diagonals is computational.
+
 ## Stack-sorting fertilities of uniform words
 
-**Rudik Rompich · December 2026 · GitHub preprint · 6 pages**
+[Zenodo v1](https://doi.org/10.5281/zenodo.25224505) · [PDF, 6 pages](../docs/papers/stack-sorting-fertility/stack-sorting-fertility.pdf) · [Formal proofs and computations](https://github.com/RudiksChess/stack-sorting-fertility/tree/3f9ad41ff591049e64f164c81aa51710a9962557)
 
-[Paper](https://raw.githubusercontent.com/RudiksChess/stack-sorting-fertility/main/paper/main.pdf) · [Formal proof](https://github.com/RudiksChess/stack-sorting-fertility/blob/main/Fertility/Function.lean) · [Source and verification](https://github.com/RudiksChess/stack-sorting-fertility) · [Submission checklist](arxiv.md)
-
-The manuscript proves that every nonnegative integer is attained by each map on k-uniform words for each fixed k ≥ 2. The target may depend on the map. The main result has a Lean 4 formalization. The bound and joint-axis corollary are written proofs. The paper discloses the role of AI in Section 6.
-
-No arXiv identifier or journal publication is claimed.
+The paper extends the double-occurrence result of Zixuan He to each fixed multiplicity k ≥ 2. The target may depend on the map. Lean 4 checks the main theorem. The length bound and joint-axis corollary have written proofs.
