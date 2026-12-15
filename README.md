@@ -16,7 +16,7 @@ I work on combinatorics, mathematical logic and verified algorithms. This reposi
 | Project | Scope |
 | --- | --- |
 | [Thesis formalizations](https://github.com/RudiksChess/lean_execution) | Kalmár-style propositional completeness and correctness of Quicksort |
-| [Community contributions](formalizations/#community-contributions) | Lean proof maintenance in the Riemann hypothesis project |
+| [Riemann hypothesis in Lean 4](https://research.rudiks.com/#riemann) | [My fork](https://github.com/RudiksChess/riemann-hypothesis) · [Merged pull requests](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+is%3Amerged+author%3ARudiksChess) · [Selected proof changes](formalizations/#community-contributions) |
 | [Lean para matemáticos](https://tesis.rudiks.com/) | Interactive introduction to Lean 4 in Spanish |
 
 ## Research workspace

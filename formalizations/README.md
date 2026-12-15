@@ -11,7 +11,7 @@ The repositories pin their own Lean toolchains. Follow their local build instruc
 
 ## Community contributions
 
-Selected merged contributions to [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) concern proof maintenance.
+In November 2026, [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) merged 35 of my pull requests from [my fork](https://github.com/RudiksChess/riemann-hypothesis). The [full list of merged contributions](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+is%3Amerged+author%3ARudiksChess) includes proof simplifications and reuse of existing lemmas.
 
 - [PR 6431](https://github.com/leanprover-community/riemann-hypothesis/pull/6431) replaces nine extended rewrites with term proofs in the p-adic comparison library.
-- [PR 1493](https://github.com/leanprover-community/riemann-hypothesis/pull/1493) removes local elaboration options in étale cohomology.
+- [PR 1493](https://github.com/leanprover-community/riemann-hypothesis/pull/1493) removes 24 local elaboration settings across 22 files in étale cohomology without changing theorem statements.
