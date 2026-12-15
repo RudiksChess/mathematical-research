@@ -1,0 +1,4 @@
+step mass lower bound in millionths 1070320
+two-step round trips 2304
+paths 4096 units 2505 distinct records 2505 largest multiplicity 1
+collision [(27677, 232757), (27677, 398819)] common unit residue 11341

@@ -1,0 +1,28 @@
+Lean (version 4.29.0, arm64-apple-darwin24.6.0, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)
+Checking Fertility
+Checking Fertility/Counting
+Checking Fertility/Seeds
+Checking Fertility/Maps
+Checking Fertility/Function
+Checking Joint/Cuts
+Checking Joint/Blocks
+Checking Joint
+Checking Joint/Balance
+Checking Series
+Checking Leading
+Checking Lifts
+Checking Transfer
+'Threshold.Transfer.up_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.attach_hare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.attach_tortoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.consume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.Built.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.Built.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.Built.vary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.transfer_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.Transfer.output_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean build and 13 axiom checks passed.

@@ -11,6 +11,14 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Tenth review packet
+
+[Round ten](round10/README.md) connects the frequency of near-extremal
+prime rows to a local residue count, constructs many distinct cut
+polynomials, and verifies the finite transfer construction in Lean.
+The projection to two coefficients remains open. See the
+[proof guide](round10/lean.md) and [reproducible checks](round10/verify.sh).
+
 ## Ninth review packet
 
 [Round nine](round9/README.md) proposes an equivalence between the two
