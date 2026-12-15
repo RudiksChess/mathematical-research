@@ -1,0 +1,117 @@
+# Fertility frontiers • review packet, December 15, 2026
+
+Working notes for Rudik Rompich. These are proposed proofs developed with
+OpenAI Codex and its agents. No priority, independent review, journal submission
+or arXiv posting is claimed. Only the separate descent lemma in Descent.lean
+has been machine-checked here. The numerical checks are supporting evidence.
+
+We consider one pass, with the hare rule splitting at the first maximum and
+the tortoise rule at the last. Each letter is retained. $H(w),T(w)$ count
+distinct input words giving target $w$ under each rule. A $k$-uniform word
+uses every letter present exactly $k$ times. Unless indicated, $N$ is the
+word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
+
+## Second review packet
+
+[Round two](round2/README.md) extends this work to the seven and eleven
+rows, shorter hare witnesses and the dependence of agreement on the order
+of the multiplicities. The verification command below runs both rounds.
+
+## 1. What to review first
+
+[Five preimages](five.md) proposes the exact $H=5$ row of the double-occurrence
+joint spectrum. Its key step blocks tortoise cuts crossing a tight prefix.
+A counterexample would need to invalidate the small-count classification,
+the crossing argument, or a base lemma. Please read the proof before consulting
+the numerical results. The hypotheses on the terminal maximum matter.
+
+| Target | H | T |
+| --- | ---: | ---: |
+| 4412321355 | 5 | 0 |
+| 221133 | 5 | 1 |
+| 4234211355 | 5 | 2 |
+
+The argument would eliminate the diagonal pair $(5,5)$ for all lengths.
+The [seven argument](round2/seven.md) treats $(7,7)$ separately. The [forward check](crosscheck.txt)
+covers every normalized input of length at most nine with multiplicities at most
+two and maximum repeated twice. A [second check](five-results.txt) includes
+every double-occurrence input on five letters.
+
+[Descent.lean](Descent.lean) independently trims the prime search in the
+separated case of Theorem 10 of the joint draft. For a prime $p$,
+if $D_H(UmVm)=T(UmVm)=p$ with $U,V$ below $m$, $V$ nonempty and
+multiplicities at most two, then the strictly shorter $V$ has the same two
+counts. Here $D_H$ is the weighted binary cut count. This reduction does not
+eliminate the cases of a single maximum or adjacent maxima. The proof specializes
+the pinned prime-middle lemma to an empty outer tail.
+
+## 2. How short can a witness be?
+
+[Hare construction](SHORT_HARE.md) • [Generator](short_hare.py) •
+[Tortoise obstruction](TORTOISE.md)
+
+The new seed uses a quadratic term plus a controlled remainder. Combined with
+multiplicity completion this gives a proposed $O_k(\sqrt f)$ upper bound for
+hare at **every** positive fertility. For example, the seed for 10,007 has 147
+positions. The tortoise proof explains why simply copying that adjustment
+cannot work. A logarithmic upper bound for all $f$ remains open in these notes.
+
+For either rule and $d=k$ (hare) or $d=1$ (tortoise), the earlier forced-cut
+lemma gives $L(ab)\le L(a)+L(b)+kd$ for $a,b\ge 2$. Use two increasingly
+relabeled witnesses on disjoint alphabets, putting the larger alphabet first.
+Follow with $d-1$ descending constant blocks of length $k$ below both alphabets
+and append a fresh largest letter $k$ times. All $d$ cuts are forced. Thus
+a logarithmic bound for primes suffices for all integers by prime factorization.
+The Catalan shape bound supplies the matching lower bound $L(f)\ge\log_4 f$.
+
+## 3. What is typical?
+
+- [Moment definitions and separator proof](theorem.md) gives existence of the
+  permutation moment rates, with a direct transfer argument for $K=N^{o(1)}$.
+- [Typical log fertility](typical.md) gives a convergent series for conditional
+  entropy per position and a law of large numbers, with its own sparse regime.
+- [Compressed tree comparison](transfer.md) strengthens **both** single-map
+  results to $K=o(N)$. In particular at any fixed $k$ the ratio of the two
+  degrees of noninvertibility has $n$th root tending to one. Which degree is
+  larger, and whether their ratio diverges, are separate questions.
+- [Overlap](overlap.md) treats common inputs and mixed moments under
+  $K\log^2(N+1)=o(N)$ and gives a counterexample to extending that conclusion
+  to all $K=o(N)$.
+- [Agreement](agreement.md) gives an exact insertion recurrence and a proposed
+  sharp asymptotic for fixed $k$. For two copies each, the probability of
+  identical outputs on the same input is asymptotic to $e/\binom{2n}{2}$.
+  [Computed values](agreement.tsv) compare exact probabilities to the expression.
+  This is different from equality of two inverse-image counts.
+
+## Reproduction
+
+From this folder, run `bash verify.sh` with unoptimized Python 3.9+.
+Use `bash verify.sh --lean` to include the Lean proof. That step expects
+a neighboring checkout of [joint-fertility at 978bf0b](https://github.com/RudiksChess/joint-fertility/tree/978bf0b1ac057af844fc65b995aac45eac16ad77)
+or set JOINT_ROOT to the absolute path of that checkout. It uses the pinned Lean
+toolchain and Lake dependencies. The axiom audit printed propext, Classical.choice
+and Quot.sound. No private services or external data are needed for the Python tests.
+
+| File | Check |
+|---|---|
+| check_five.py | Forward histograms and three exact witnesses |
+| crosscheck.py | Separate enumeration, marked-rank coupling, entropy identities |
+| moments.py | Simulated and inverse counts, collision and common statistics |
+| agreement.py | Full marked-gap histograms for small cases, recurrence through 100 classes |
+| common_check.py | Common-fiber recurrence for all 52,610 normalized words through length seven |
+| short_hare.py | Arithmetic parameters, inverse seed and uniform counts |
+| check_tortoise.py | First two post-leading coefficients on bounded-length words |
+
+## Sources and remaining review
+
+The [uniform manuscript](https://github.com/RudiksChess/stack-sorting-fertility/tree/3f9ad41ff591049e64f164c81aa51710a9962557)
+supplies the completion construction. The [joint draft](https://github.com/RudiksChess/joint-fertility/blob/978bf0b1ac057af844fc65b995aac45eac16ad77/paper/main.tex)
+supplies the small-count balance and cut lemmas. See
+[Defant and Kravitz](https://arxiv.org/abs/1809.09158) for the maps and
+[Defant and Propp, Theorem 2.5](https://arxiv.org/pdf/2002.07144#page=7)
+for the known permutation degree limit. The two manuscripts credit
+[He](https://doi.org/10.5281/zenodo.24665846) for the separate double-occurrence
+spectra. Targeted searches for the map names with agreement, noninvertibility,
+entropy and joint fertility did not establish priority. No external reviewer has
+validated the proof drafts. Review the crossing lemma, bounds on compressed
+tree encodings, and summable majorant in the agreement proof in particular.

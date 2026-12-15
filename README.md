@@ -21,6 +21,8 @@ I work on combinatorics, mathematical logic and verified algorithms. This reposi
 
 ## Research workspace
 
+The [stack-sorting review packet](research-notes/fertility-frontiers/round2/) collects proposed proofs for the rows with five, seven and eleven hare preimages, shorter witnesses and agreement probabilities. It includes reproducible checks and lists the questions that remain open. The new proofs await independent review.
+
 - [Open questions](open-problems/) and [conjectures](conjectures/) separate questions under investigation from precise proposed statements.
 - [Literature](literature/) records source questions and related work.
 - [Experiments](experiments/) contains executable searches and their data. [Research notes](research-notes/equal-counts.md) explain what the computations establish.
