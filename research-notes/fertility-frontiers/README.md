@@ -11,6 +11,14 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Fifth review packet
+
+[Round five](round5/README.md) adds a Lean proof for the whole progression
+$283+130j$ and all seven known realizations in the row $H=17$. It
+proposes a finite versus cofinite classification of rows, lower bounds
+for finite row sizes, large Cartesian products of attainable counts,
+a one-divisor criterion and new estimates for short witnesses.
+
 ## Fourth review packet
 
 [Round four](round4/README.md) gives Lean certificates for prime
@@ -31,7 +39,7 @@ for almost all prime counts.
 
 [Round two](round2/README.md) extends this work to the seven and eleven
 rows, shorter hare witnesses and the dependence of agreement on the order
-of the multiplicities. The verification command below runs all four rounds.
+of the multiplicities. The verification command below runs all five rounds.
 
 ## 1. What to review first
 

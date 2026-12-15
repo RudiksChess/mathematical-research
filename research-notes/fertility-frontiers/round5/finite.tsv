@@ -1,0 +1,17 @@
+length	inputs	positive_T	sharp_balances
+1	1	1	1
+2	3	2	2
+3	12	5	3
+4	66	19	4
+5	450	88	5
+6	3690	497	6
+7	35280	3289	7
+8	385560	24933	8
+paired_length_10	113400
+row	2	[]
+row	3	[]
+row	5	[2]
+row	7	[]
+row	11	[2]
+row	13	[2, 4, 6, 7]
+row	17	[2, 4, 6, 8, 9]

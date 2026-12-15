@@ -1,0 +1,9 @@
+Rows, residues, maximal D, maximal overhead ceiling 789 43880 222576559 7459
+64 32
+5184 1210
+129600 6324
+6350400 7577
+69854400 832
+908107200 6
+15437822400 0
+Direct checks passed 30

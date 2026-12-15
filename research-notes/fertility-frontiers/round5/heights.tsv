@@ -1,0 +1,4 @@
+factors	H_prime	budget	prime_choices	different_T	min_T	max_T	max_length
+5,13	2377	29	13,17,29	6	169	841	80
+5,13,17	57829	39	17,29	4	4913	24389	116
+5,13,17,29	2919061	69	29,37,41	15	707281	2825761	190

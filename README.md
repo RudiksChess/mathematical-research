@@ -21,7 +21,7 @@ I work on combinatorics, mathematical logic and verified algorithms. This reposi
 
 ## Research workspace
 
-The [stack-sorting review packet](research-notes/fertility-frontiers/round4/) includes Lean certificates for prime diagonal counts 223, 233 and 283. The proposed density theorem, shorter witnesses and moment inequalities await independent review.
+The [stack-sorting review packet](research-notes/fertility-frontiers/round5/) includes a Lean proof of the full diagonal progression $283+130j$. The proposed classification of prime and composite rows, large products of attainable counts and witness length bounds await independent review.
 
 - [Open questions](open-problems/) and [conjectures](conjectures/) separate questions under investigation from precise proposed statements.
 - [Literature](literature/) records source questions and related work.

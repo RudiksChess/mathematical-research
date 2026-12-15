@@ -1,0 +1,5 @@
+2104 distinct pair offsets
+(9, 11) h 1193 ell 1787 H 43433 T 22595 length 52
+(11, 15) h 2069 ell 2399 H 60251 T 26438 length 48
+(9, 11, 13) h 19073 ell 21647 H 597931 T 262866 length 60
+(9, 11, 13, 17) h 450367 ell 537883 H 18582335 T 8646588 length 82
