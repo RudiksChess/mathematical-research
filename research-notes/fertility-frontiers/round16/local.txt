@@ -1,0 +1,8 @@
+approximate paths 64
+compensated changes 160
+exact paths 64
+local moments 1536
+marks 168
+paired matrices 27
+tail moments 4992
+weak nonzero 216

@@ -11,6 +11,16 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## Sixteenth review packet
+
+[Round sixteen](round16/README.md) proposes a [typical-row bound](round16/logarithm.md)
+with denominator $\log(2+\log^*X)$ using a [two-sided moment estimate](round16/balance.md).
+The [cost of the present schedule](round16/barrier.md) matches this loss.
+See [record growth](round16/growth.md), [third moments](round16/skew.md),
+[prime offset tests](round16/energy.md), [mixed densities](round16/profile.md)
+and [verification](round16/verify.sh). The fixed-power inventory and
+unconditional quarter remain open.
+
 ## Fifteenth review packet
 
 [Round fifteen](round15/README.md) proposes [a typical-row denominator](round15/subpower.md)

@@ -1,0 +1,4 @@
+schedule bounds 32512
+polynomial degree checks 3816
+three-count tests 4248
+forced signed roots 72

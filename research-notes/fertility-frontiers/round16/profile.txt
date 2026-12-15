@@ -1,0 +1,4 @@
+Rational substitutions 96
+Cone points 2520 collisions reconstructed 40
+Shared-root groups 176 uniform targets checked by inverse cuts 12
+Uniform first-row densities for k=2..5 ['1', '1/3', '1/12', '1/60']
