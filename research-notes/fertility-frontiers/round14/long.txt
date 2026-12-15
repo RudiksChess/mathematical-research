@@ -1,0 +1,8 @@
+Laurent and determinant checks on triples of paths: 378
+Degrees of the two-row rational functions at infinity:
+  direct first shift 1168
+  fixed C coefficient 64
+  fixed C degree 404
+  second cancellation 12
+  unique q 512
+Order sufficient for four against arbitrary length: 127

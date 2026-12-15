@@ -1,0 +1,10 @@
+TT words through length 5 633 with leading count <=6 570
+Catalogue realizations and extensions 540
+Uniform k=2, n = 1 eventual residues modulo 2 [1]
+Uniform k=2, n = 2 eventual residues modulo 4 [1]
+Uniform k=2, n = 3 eventual residues modulo 6 [0]
+Uniform k=2, n = 4 eventual residues modulo 8 [0, 6]
+Uniform k=2, n = 5 eventual residues modulo 10 [5, 9]
+Uniform k=2, n = 6 eventual residues modulo 12 [3, 9]
+Small uniform row constructions 80
+Permutations through length 7 5913 with leading count <=6 3986 graded constructions 72

@@ -1,0 +1,4 @@
+Unrestricted side alphabet: Z > 1.002 at 106/75.
+Tilted sum > 1.0005 at 134/95. 0.998 < E2 < 0.9999, odd means < 0.9.
+Entropy margin positive by (1.0005)^500 * 0.917 > 1.
+Tilted sum < 1 at 127/90 on (0,1). Intervals after initial tail: 313

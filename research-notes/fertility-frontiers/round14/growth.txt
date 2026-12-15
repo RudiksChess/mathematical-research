@@ -1,0 +1,7 @@
+capped frontiers 291471
+nonpositive stops 96
+nonunit stops 10934
+projection checks 45828
+repair joins 28
+repaired words 18
+unit positive words 10989

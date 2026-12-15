@@ -1,0 +1,5 @@
+Z(147/128, 1/16) > 1.00001
+Z(263/229, u) < 1 on (0,1)
+Certified subintervals after the initial tail: 2038
+Largest dyadic denominator exponent: 26
+147/128 < sigma* < 263/229
