@@ -1,0 +1,638 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathpazo,microtype,booktabs,fancyhdr,xcolor,titling}
+\definecolor{ink}{HTML}{164E57}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+pdftitle={Prime and composite rows in the joint stack-sorting spectrum},
+pdfauthor={Rudik Rompich},pdfkeywords={stack-sorting, fertility, words, generating functions}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Prime and composite rows in the joint stack-sorting spectrum}
+\fancyhead[R]{\small Rudik Rompich}
+\fancyfoot[C]{\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\J}{\mathcal J}
+\newcommand{\N}{\mathbb N_0}
+\newcommand{\ord}{\preccurlyeq}
+\newcommand{\lw}{\mathcal L}
+\setlength{\parindent}{1.2em}
+\setlength{\droptitle}{-1.6em}
+\raggedbottom
+\title{\bfseries\LARGE Prime and composite rows in the joint\\stack-sorting spectrum}
+\author{Rudik Rompich\\[3pt]
+\small Applied Mathematics, Universidad del Valle de Guatemala\\
+\small Guatemala City, Guatemala\\
+\small\href{mailto:rom19857@uvg.edu.gt}{\texttt{rom19857@uvg.edu.gt}}}
+\date{\small Research draft for review, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a word in which every letter occurs twice, fix the number $n$ of
+preimages under the hare map of Defant and Kravitz. How many different
+numbers of tortoise preimages can the same target have? We prove that
+for $n\ge2$ the set is finite exactly when $n$ is prime. In a prime row
+$p$ every entry is at most $2^{(\log_2(2p))^2/4}$. Nevertheless, for
+each fixed $C>0$, a relative density one set of primes has at least $p^C$
+distinct entries. The proof reduces the prime case to bounded words
+while preserving the second count. A specialization of the joint
+indicator series recovers the composite numbers, which rules out
+D-finiteness over the rationals and algebraicity over every finite field.
+\end{abstract}
+
+\section{One target and two inverse images}
+
+For a nonempty word $w$, write $H(w)$ and $T(w)$ for its numbers of
+preimages under hare and tortoise, respectively. Call $w$ a
+\emph{double-occurrence word} if each letter present occurs twice. Put
+\[
+ \J_n=\{T(w):w\text{ is double-occurrence and }H(w)=n\}.
+\]
+The inputs counted by the two maps may differ. For example, the two
+targets $1214332455$ and $2113243455$ both have hare count $17$, but
+their tortoise counts are $2$ and $9$, respectively.
+
+Defant and Kravitz~\cite{DK} realized every common count on unrestricted
+words. Their Question~5.4 asks for the individual spectra on
+double-occurrence words. He~\cite{He} obtained both individual spectra.
+The joint problem instead asks which pairs occur on a single target.
+Earlier work~\cite{Joint} shows that $\J_{rs}$ contains all integers
+at least $r+4$ for $r,s\ge2$. This leaves the prime rows undecided.
+
+\begin{theorem}\label{main}
+For $n\ge2$, $\J_n$ is finite if $n$ is prime and cofinite in $\N$
+if $n$ is composite. For every prime $p$,
+\[
+ t\in\J_p\quad\Longrightarrow\quad t\le 2^{(\log_2(2p))^2/4}.
+\]
+\end{theorem}
+
+\begin{theorem}\label{growth}
+For each fixed $C>0$ the proportion of primes $p\le X$ satisfying
+$|\J_p|\ge p^C$ tends to one as $X\to\infty$.
+\end{theorem}
+
+\section{Cuts and blocks}
+
+Words use a totally ordered alphabet of positive integers. We may
+relabel increasingly. Set $H(\eps)=T(\eps)=1$ for the empty word.
+Unless stated otherwise, all words and concatenations in the proofs
+use each letter at most twice. In either map, splitting an input as
+$AmB$ at its first maximum for hare or last maximum for tortoise gives
+the output $S(A)S(B)m$ for the corresponding map $S$. Thus for a
+maximum $m$ of $Wm$,
+\begin{equation}\label{root}
+ F(Wm)=\sum_{UV=W} F(U)F(V)
+\end{equation}
+where for $F=H$ we require $m\notin U$, and for $F=T$ we require
+$m\notin V$. Indeed the input split is unique and the map preserves
+length and content. A word ending below its maximum has count zero.
+
+Write $C^F_j(W)$ for the sum of products of $F$ over cuts into $j+1$
+successive factors, allowing empty factors. Put $D_F=C^F_1$ and
+$G^F_W=\sum_{j\ge0}C^F_j(W)u^j$, with $z=(1-u)^{-1}$.
+A fresh maximum means a new letter above all letters in question.
+For such a maximum,
+\begin{equation}\label{cuts}
+ F(Wm)=D_F(W),\qquad H(Wmm)=C^H_2(W),\qquad T(Wmm)=D_T(W).
+\end{equation}
+The last tortoise root split must come just after the first $m$.
+The hare rule places all maximal letters at the end of every output.
+For $A,B$ strictly below $v$, the tortoise rule gives
+\begin{equation}\label{sep}
+ T(AvBv)=T(Av)T(B),\qquad G^T_{AvBv}=G^T_{Av}G^T_B .
+\end{equation}
+For the first identity only the cut after the first $v$ can contribute.
+For the second, first observe that
+\begin{equation}\label{lift}
+ G^F_{Wm}=z(G^F_W-F(W))/u .
+\end{equation}
+Removing the fresh maximum from the last nonempty factor gives an
+extra cut by~\eqref{root}. Trailing empty factors give $z$. Now in
+$AvBv$, if both copies of $v$ are in one factor, its weight splits
+by the first identity of~\eqref{sep}. This contributes $G^T_{Av}T(B)$.
+If they are apart, the first must end its factor. Cut just there,
+disallowing trailing empties on the left, to obtain
+$(u/z)G^T_{Av}G^T_{Bv}$. Adding gives~\eqref{sep}, even for empty $B$.
+
+Call a nonempty word \emph{positive} for $F$ if its count is positive.
+When no positive interval in $AB$ crosses the boundary of nonempty
+$A,B$, the same choice of a cut after the last nonempty left factor gives
+\begin{equation}\label{product}
+ G^F_{AB}=(u/z)G^F_A G^F_B,\qquad G^F_{ABm}=G^F_A G^F_B.
+\end{equation}
+Here $m$ is fresh and the second formula follows from~\eqref{lift}.
+The condition holds when $A$ ends above all letters of $B$.
+
+\begin{lemma}\label{canonical}
+For either map, overlapping positive intervals have positive union.
+The maximal positive intervals of a word partition it into blocks.
+Every positive factorization refines this partition, and consecutive
+blocks meet at a strict descent.
+\end{lemma}
+\begin{proof}
+Suppose $XY,YZ$ are positive with $Y$ nonempty. Induct on $|Z|$,
+the empty case being immediate. Let $m=\max(YZ)$. Since $XY$ ends
+in its maximum, its letters are at most $m$. If $Y$ ends in $m$ and
+$Z$ is nonempty, then $Z=m$ for hare and $Z=Bm$ with $T(B)>0$ for
+tortoise. The hare rule allows another terminal maximum by adding an
+empty slot, and~\eqref{sep} applies for tortoise.
+
+Otherwise $XY$ lies strictly below $m$, and $Y$ precedes the first $m$
+in $YZ$. The positive decomposition of the part before that $m$ has
+two slots for one maximum, three for two hare maxima and two for two
+tortoise maxima, by~\eqref{cuts} and~\eqref{sep}. The slot containing
+the last letter of $Y$ is $Y'Z'$ for a nonempty suffix $Y'$ of $Y$
+and a strictly shorter prefix $Z'$ of $Z$. By induction $XYZ'$ is
+positive. Replace that slot by $XYZ'$ and empty all earlier slots.
+This certifies positivity of $XYZ$.
+
+Singletons are positive, so overlap closure gives the partition and
+refinement assertions. Two positive words $A,B$ concatenate positively
+if the last letter of $A$ is at most the first of $B$. To see this,
+take an inverse tree for $B$ from~\eqref{root}. The first postorder
+vertex is a leaf. Attach an inverse tree for $A$ there as a left
+child for tortoise or a right child for hare. These are the two sides
+allowing equality. Ancestor inequalities persist, since every new
+label is at most the old leaf label. The postorder is $AB$. Thus
+adjacent maximal blocks must descend.
+\end{proof}
+
+\section{Balance and quantitative cut bounds}
+
+Let $\delta(W)$ count strict ascents minus strict descents, with
+$\delta(\eps)=0$. Call an $H$-positive word of count one a \emph{unit}.
+For nonempty $H$-positive $W$, put
+\[
+ b(W)=D_H(W)-2H(W),\qquad R(W)=|W|-1-\delta(W)/2.
+\]
+
+\begin{lemma}\label{hare}
+For every such $W$,
+\[
+ H(W)\ge2^{\delta(W)},\qquad b(W)\ge 2^{\delta(W)}R(W).
+\]
+Every nonempty prefix of a unit has balance at most zero.
+\end{lemma}
+\begin{proof}
+Induct on length. Constant words satisfy the assertions directly.
+Otherwise write $W=Zm^a$, with $Z$ nonempty below $m$ and $a=1,2$.
+Let $B_1,\ldots,B_r$ be the hare blocks of $Z$, $h_i=H(B_i)$,
+$P=\prod h_i$, $\Delta=\sum\delta(B_i)$ and $S=\sum R(B_i)$.
+We have $r\le a+1$, $\delta(W)=\Delta+2-r$, and
+$R(W)=S+a+1-3(2-r)/2$. Placing the blocks into the root slots gives
+\[
+ H(W)\ge\binom{a+1}{r}P\ge\binom{a+1}{r}2^\Delta\ge2^{\delta(W)} .
+\]
+For a unit, all slots are occupied by units. Their boundaries descend,
+so each prefix up to the final run has nonpositive balance by induction.
+The final run adds just one ascent, already offset by a descent.
+
+Let $N_i$ denote the weighted number of cuts of $Z$ into $i$ nonempty
+pieces, with weight the product of their hare counts. By refinement,
+\[
+ N_r=P,\qquad N_{r+1}=\sum_i b(B_i)P/h_i\ge 2^\Delta S .
+\]
+Directly $C^H_j(Z)=\sum_i\binom{j+1}{i}N_i$. Splitting before the
+terminal run or inside it gives
+$D_H(W)=C^H_{a+1}(Z)+\sum_{j=1}^a C^H_j(Z)$.
+Indeed a cut at or before the end of $Z$ supplies one factor preceding
+the $a+1$ slots of the suffix. A cut after $j$ copies of $m$ contributes
+$C^H_j(Z)$. Subtracting $2H(W)$ gives
+\[
+ b(Zm)=N_1+2N_2+N_3,\qquad
+ b(Zmm)=3N_1+4N_2+3N_3+N_4.
+\]
+Keeping $N_r,N_{r+1}$ suffices, as $S\ge0$ and the table shows.
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$a$ & $r$ & lower bound on $2^{-\Delta}b(W)$ & $2^{2-r}R(W)$\\
+\midrule
+1&1&$1+2S$&$1+2S$\\
+1&2&$2+S$&$2+S$\\
+2&1&$3+4S$&$3+2S$\\
+2&2&$4+3S$&$3+S$\\
+2&3&$3+S$&$(9/2+S)/2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{proof}
+
+\begin{lemma}\label{tort}
+If $T(W)>0$, $n=|W|\ge1$ and $d=\delta(W)$, then each prefix $P$
+satisfies $\delta(P)\le d$. Moreover $0\le d\le n-1$ and
+\[
+ T(W)\le \binom{n+d}{d}-\binom{n+d}{d-1}\le n^d
+\]
+with a negative lower binomial index interpreted as zero. The first
+bound is attained at every allowed $n,d$ under the multiplicity cap.
+\end{lemma}
+\begin{proof}
+In a positive binary split $W=ABm$ from~\eqref{root}, if both children
+are present we have $d=\delta(A)+\delta(B)+e+1$, where $e$ is the
+comparison at their boundary. Since $e\ge-1$, induction gives $d\ge0$.
+A prefix ending in $B$ has balance at most $\delta(A)+e+\delta(B)$,
+and a prefix in $A$ has balance at most $\delta(A)$. With one child
+the final comparison is nonnegative. This proves the prefix assertion
+including the singleton base case.
+
+Consider the tortoise series as a polynomial in $z$. For a positive
+word, it is built from $z,z^2$ for the empty word and singleton, by
+multiplication and the linear operation
+$\lw z^i=z^2+\cdots+z^{i+1}$ for $i\ge1$.
+Indeed a repeated maximum gives the product~\eqref{sep}. For a unique
+maximum $W=Ym$, positive nonempty $Y$ gives $\lw$ by~\eqref{lift}.
+If $Y$ is nonempty and has zero count, the positive cut has two
+nonempty blocks by Lemma~\ref{canonical}. Equation~\eqref{product}
+applies. In either product the lengths sum to $n-1$ and the balances
+add. In the latter case the block descent cancels the final ascent.
+Each $\lw$ adds one to balance and length.
+
+All coefficients in $z$ are nonnegative. For polynomials with positive
+exponents and nonnegative coefficients,
+$(\lw P)Q\ord\lw(PQ)$ coefficientwise, as is seen on monomials.
+Moving the $d$ lifts above the products gives
+$G^T_W\ord\lw^d z^{n-d+1}$. At $z=1$ the right side is
+$A(d,n-d+1)$, where
+\[
+ A(0,r)=1,\qquad A(d,r)=\sum_{i=2}^{r+1} A(d-1,i)
+ =\binom{r+2d-1}{d}-\binom{r+2d-1}{d-1}.
+\]
+The last identity follows by induction and summing Pascal's identity.
+Each lift multiplies the value at one by at most the previous degree,
+which is at most $n$. To attain equality start with a word of length
+$n-d$ having series $z^{n-d+1}$. Use a singleton or an equal pair
+and repeatedly surround the word by $x,y$ with $y>x$ above it, using
+\eqref{product}. Append $d$ successive fresh maxima.
+\end{proof}
+
+\section{Passing a prime count through a boundary}
+
+A unit $F$ has $T(F)\le1$ by Lemmas~\ref{hare} and~\ref{tort}.
+Write $P\downarrow F$ when the last letter of $P$ exceeds the first
+letter of $F$, with both words nonempty. For any nonempty prefix $F'$
+of a unit $F$,
+\begin{equation}\label{unit}
+ P\downarrow F\quad\Longrightarrow\quad T(PF')=0 .
+\end{equation}
+Indeed $\delta(PF')<\delta(P)$ contradicts the prefix inequality.
+Hence the only possible positive binary tortoise cut of $PF$ is
+$P\mid F$. Earlier cuts leave a forbidden suffix and later cuts a
+forbidden prefix.
+
+\begin{lemma}\label{cross}
+Let $F$ be a unit and $H(Q)=p$ prime, with $H(FQ)=0$.
+\begin{enumerate}
+\item If $P\downarrow F$, then $T(PFR)=0$ for every nonempty prefix
+$R$ of $Q$.
+\item If $T(FQ)=t>1$, some nonempty $U$ satisfies $H(U)>0$,
+$D_H(U)=p$ and $T(U)=t$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Prove the two statements simultaneously by strong induction on $|Q|$.
+Write $Q=Xm^a$ with $X$ nonempty below $m$. Let $B_1,\ldots,B_r$
+be the hare blocks of $X$. There are at most $a+1$ of them.
+
+\paragraph{A spare slot.}
+Suppose $r\le a$. If $\max F<m$, the slots $F,B_1,\ldots,B_r$ with
+empties as needed give $H(FQ)>0$. Hence $\max F\ge m$. A larger
+maximum makes every relevant tortoise count zero. In case of equality,
+$F$ ends in $m$, $a=1$ and $r=1$ by the multiplicity cap. Proper
+nonempty prefixes of $Q$ end below $m$. For $W=F$ or $PF$, positivity
+of $T(WQ)$ requires that $W$ contain no larger letter. Its sole $m$
+is then terminal, so~\eqref{sep} gives $T(WQ)=T(W)T(X)$.
+Equation~\eqref{unit} excludes $W=PF$. If $T(FQ)=t>1$, then
+$T(F)=1$, and $U=X$ works by~\eqref{cuts}.
+
+\paragraph{All slots occupied.}
+Suppose $r=a+1$. Then $p=\prod_i H(B_i)$, so exactly one child $S$
+has count $p$ and the others are units. In the list $F,B_1,\ldots,B_r$
+every adjacent concatenation has zero hare count. Indeed positivity
+of $FB_1$ would merge it with $Q$ by overlap. Thus every boundary
+in this list descends.
+
+First consider a prefix of $PFX$ extending past $PF$. If it ends in
+a unit child, use~\eqref{unit}. If it ends in $S$, the child immediately
+before $S$ in the list is a unit $G$, possibly $F$. The nonempty part
+before $G$ descends into $G$. Apply assertion 1 to $G,S$, since
+$|S|<|Q|$. Thus every such prefix has zero tortoise count.
+
+It remains to evaluate $T(WXm^j)$ for $W=F$ or $PF$ and $1\le j\le a$.
+When $j=1$, the allowed cuts are a subset of those in $D_T(WX)$,
+since $W$ may contain $m$. A larger letter in $W$ gives zero.
+For $j=2$ there is no previous $m$ and~\eqref{cuts} applies.
+In particular each surviving cut contributes its usual product.
+
+If $X$ ends in a unit $L$, only the cut before $L$ can contribute
+by~\eqref{unit}. For $W=PF$ the left factor is impossible by the
+prefix argument above. For $W=F$, a penultimate unit forces the
+left factor to have zero count. If the penultimate child is $S$
+and a unit child precedes $S$, assertion 1 for that shorter crossing
+again kills the left factor. This leaves $FS\mid L$. A positive
+product equals $T(FS)$, so assertion 2 for $F,S$ preserves $t$.
+
+If $X$ ends in $S$, write $WX=YGS$ with $G$ the preceding unit.
+Here $Y\downarrow G$. The only possible positive cut is $Y\mid GS$.
+An earlier cut leaves a suffix excluded by assertion 1 for $G,S$.
+A later cut leaves a prefix excluded by~\eqref{unit} or the same
+assertion. For $W=PF$, $Y$ ends in a unit after a descent and has
+zero count. For $W=F$, either $Y=F$ or the same exclusion applies.
+A positive product therefore equals $T(GS)$ and assertion 2 for
+$G,S$ finishes the induction.
+\end{proof}
+
+\begin{proposition}\label{reduce}
+Suppose $H(w)=p$ is prime, $T(w)=t>1$, and $w$ is double-occurrence.
+One of the following holds.
+\begin{enumerate}
+\item There is a nonempty word $U$ with multiplicities at most two
+such that $H(U)>0$, $D_H(U)=p$ and $T(U)=t$.
+\item We have $w=Xmm$ with $X$ nonempty, double-occurrence, strictly
+below $m$, and with at most two hare blocks.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+The hare rule forces $w=Xmm$ with at most three hare blocks in $X$.
+With three blocks the hare count is their product. Write $S$ for
+the prime child and $F,L$ for the units. By~\eqref{cuts}, $t=D_T(X)$.
+In order $S,F,L$ the only possible cut $SF\mid L$ has $T(SF)=0$.
+In order $F,S,L$ the only cut $FS\mid L$ forces $T(FS)=t$.
+In order $F,L,S$ only $F\mid LS$ can contribute by~\eqref{unit}
+and Lemma~\ref{cross}(1), so $T(LS)=t$. Apply Lemma~\ref{cross}(2)
+in either surviving case.
+\end{proof}
+
+\section{Proof of the row classification}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+First consider a prime $p$ and $t>1$ in $\J_p$. Use
+Proposition~\ref{reduce}. Let $W$ be $U$ in case 1 and $Xmm$ in
+case 2. Put $n=|W|$ and $d=\delta(W)$. We have $d\ge1$ by
+Lemma~\ref{tort}. We claim
+\begin{equation}\label{length}
+ p\ge 2^{d-1} n .
+\end{equation}
+
+In case 1, Lemma~\ref{hare} gives
+$p=2H(U)+b(U)\ge2^d(n+1-d/2)$, as required.
+In case 2 with blocks $A,B$ of $X$, we have
+$d=\delta(A)+\delta(B)$ and
+\[
+ p=3H(A)H(B)+b(A)H(B)+H(A)b(B)
+ \ge 2^d(n-1-d/2).
+\]
+Indeed the three slots permit a single empty slot or one refinement
+of a block. Here $d\le n-2$, which gives~\eqref{length}.
+With just one block the three-slot sum gives
+\[
+ p\ge3H(X)+3b(X)\ge3\cdot2^{d-1}\big(n-2-(d-1)/2\big).
+\]
+Since $n\ge4$ and $d\le n-2$, this is at least $2^{d-1}n$.
+
+In particular $n\le p$. Lemma~\ref{tort} gives
+\[
+ \log_2 t\le d\log_2 n\le d(\log_2(2p)-d)
+ \le \tfrac14(\log_2(2p))^2 .
+\]
+This proves the asserted upper bound, also immediate for $t=0,1$.
+
+For the composite case we recall the construction of~\cite{Joint}.
+A \emph{tight} word of length $j-1$ has both series $z^j$. For each
+$j\ge2$ take a singleton or an equal pair and use the surrounding
+operation of Lemma~\ref{tort}. Given an ordered list of singletons,
+we can use precisely its letters, adding a fresh doubled minimum if
+the size is even. Start at the bottom and use the next two larger
+letters in each step.
+
+For $AB$ of multiplicities at most two, $B$ nonempty, let $C$ be
+such a tight word on the letters occurring once in $AB$. Add fresh
+maxima $v<y$ above everything. The word $AvBvCyy$ is double-occurrence
+and has counts
+\begin{equation}\label{complete}
+ \big(D_H(A)D_H(B),\,D_T(A)T(B)\big).
+\end{equation}
+For hare the only possible three pieces are $Av\mid Bv\mid C$.
+For tortoise the only possible cut is $AvBv\mid C$. Now use
+\eqref{cuts} and~\eqref{sep}. Taking $A$ empty also shows that every
+$U$ of case 1 gives a double-occurrence witness by setting $B=U$.
+
+Let $n=rs$ with $r,s\ge2$ and $t\ge r+4$. Choose tight words
+$R,X,B$ with parameters $t-r-2,r,s$, respectively, and letters
+ordered $R<z_0<X<m<B$. Put $Y=z_0R$ and $A=YmXm$.
+Then $D_H(Y)=D_T(Y)=1$. In $D_H(A)$ only $Ym\mid Xm$ contributes,
+giving $r$. In $D_T(A)$ the two endpoints contribute one each,
+the cut after $z_0$ contributes $t-r-2$, and $Ym\mid Xm$ contributes
+$r$. All other proper prefixes end below their maximum. Thus
+$D_T(A)=t$, and~\eqref{complete} realizes $(rs,t)$.
+\end{proof}
+
+\section{How large can a finite row be?}
+
+We now construct many different entries in a single row. The proof
+of Theorem~\ref{growth} is independent of the prime-row upper bound.
+
+\begin{lemma}\label{factors}
+Let $a_1,\ldots,a_r$ be distinct primes congruent to $1$ modulo $4$.
+Set
+\[
+ A=\prod_i a_i,\qquad D_a=(a^2+6a+1)/4,\qquad
+ D=\sum_i (A/a_i)D_{a_i}.
+\]
+For integers $k_i\ge0$ and $c\ge2$ there is a double-occurrence target
+with counts
+\[
+ \left(D+A\Big(2\sum_i k_i+c\Big),\ \prod_i(a_i+4k_i)\right).
+\]
+\end{lemma}
+\begin{proof}
+For $a=a_i$ put $d=(a+1)/2$. Start with $12$, of series $z^2+z^3$
+for both maps. Surround it $(d-3)/2$ times by fresh letters $x<y$
+above it to get series $z^{d-1}+z^d$. Append a fresh maximum. By
+\eqref{lift} both counts are $2d-1=a$ and both binary sums equal
+$a+d^2=D_a$. Before the final letter the tortoise count is two.
+
+If $W$ ends in a unique maximum $v$ and has length at least two,
+replace it by $vWm$ with $m$ fresh. No hare-positive interval crosses
+$v\mid W$, since it would end below its maximum or have separated
+maxima. Thus~\eqref{product} multiplies its hare series by $z^2$.
+By~\eqref{sep} the same multiplier applies to the tortoise series
+after deleting the terminal letter in both words. The next hare
+binary sum increases by $2a$ and the next tortoise count by four.
+This operation keeps every multiplicity at most two. Repeating it
+$k_i$ times gives data $(H,D_H,T)=(a_i,D_{a_i}+2a_i k_i,a_i+4k_i)$.
+
+Join the resulting words by placing the left alphabet above the
+right and appending a fresh maximum at every join. Include a final
+tight word of parameter $c$. Equation~\eqref{product} multiplies
+the series for each map. Reading the linear hare coefficient and the
+constant tortoise coefficient gives the displayed pair after applying
+\eqref{complete} with the empty first word.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{growth}]
+For a fixed tuple of Lemma~\ref{factors} take a sufficiently large
+prime $p\equiv D\bmod A$. Put $Y=p/(8Ar)$. Choose the $q_i=a_i+4k_i$
+independently among primes congruent to one modulo four in $[Y,2Y]$.
+For large $p$ we have $Y>\max a_i$ and $2\sum k_i\le rY=p/(8A)$.
+Thus $c=(p-D)/A-2\sum k_i$ is an integer at least two.
+By the prime number theorem in fixed progressions~\cite{PNT}
+there are $M\gg Y/\log Y$ choices per factor. Unique factorization
+gives $\binom{M+r-1}{r}\ge M^r/r!$ different entries. This yields a
+lower bound of order $(p/\log p)^r$ with a tuple-dependent constant.
+
+It remains to cover almost all primes by suitable tuples. The class
+is reduced since $4D\equiv A/a_i\bmod a_i$. Start with the empty
+tuple, $A=1,D=0$. Given a tuple, adjoin a prime $a\equiv1\bmod 4A$.
+Then $A'=aA$ and $D'=aD+AD_a$. The old condition modulo $A$ persists,
+and the new one is $4p\equiv A\bmod a$. It is a nonzero residue.
+Among primes in the old class, the relative density missing all
+children from a finite set $E$ of such primes $a$ is
+\[
+ \prod_{a\in E}\left(1-\frac1{a-1}\right)
+\]
+by the Chinese remainder theorem and the same prime number theorem.
+The sum of reciprocals of eligible primes diverges by partial
+summation, so the product can be arbitrarily small.
+
+Fix an integer $r>C$ and $\epsilon>0$. Build a finite tree to depth
+$r$. At each level allow a total loss $\epsilon/r$ of the density
+among all primes, splitting this budget among the finitely many
+parents. Choose finitely many children at each parent as above.
+The union bound allows overlaps. The final list covers lower relative
+density at least $1-\epsilon$. Beyond the largest of the finitely
+many thresholds, each covered prime has at least $p^C$ entries.
+Let $\epsilon$ tend to zero.
+\end{proof}
+
+\section{An indicator series that detects primality}
+
+Count each attainable pair once, regardless of how many targets
+realize it. Define
+\[
+ F(x,y)=\sum_{n\ge2}\sum_{t\in\J_n}x^ny^t .
+\]
+The behavior of the rows gives a way to extract primality from this
+series without finding a word for each attainable pair.
+
+\begin{corollary}\label{series}
+Over $\mathbb Q$, $F$ satisfies no nontrivial homogeneous linear
+differential equation in $x$ with coefficients in $\mathbb Q[x,y]$.
+In particular it is not D-finite. Over every finite field $K$ its
+coefficientwise reduction is transcendental over $K(x,y)$.
+\end{corollary}
+\begin{proof}
+Put $B=(1-y)F$. By Theorem~\ref{main}, $B_n(y)=[x^n]B$ is a
+polynomial for every $n$. Indeed a finite row gives a polynomial
+times $1-y$, whereas a cofinite row gives one minus such a product.
+Consequently, in any of these fields,
+\begin{equation}\label{indicator}
+ B_n(1)=
+ \begin{cases}
+ 1&\text{if }n\text{ is composite},\\
+ 0&\text{otherwise}.
+ \end{cases}
+\end{equation}
+We specialize only after multiplication, in the ring $K[y][[x]]$
+or its rational counterpart.
+
+Over $\mathbb Q$ an equation for $F$ in $x$ would also hold for $B$.
+Divide its coefficients by their largest common power of $1-y$.
+Evaluating at one gives a nontrivial differential equation for
+$B(x,1)$. Comparing coefficients yields, for all sufficiently large
+$n$, a recurrence
+\[
+ \sum_{i=0}^d P_i(n)B_{n+i}(1)=0,\qquad P_d\ne0,
+\]
+with polynomial coefficients. To see nontriviality, each monomial
+operator $x^i\partial_x^j$ contributes a shift $j-i$ with a falling
+factorial of degree $j$. Terms of a given shift have distinct degrees.
+
+The blocks $k!+2,\ldots,k!+k$ are composite. Thus $\sum_i P_i(n)$
+vanishes at infinitely many $n$ and is identically zero. The prime
+indicator therefore satisfies the same recurrence eventually.
+Beyond the roots of $P_d$, a run of $d$ zeros forces all subsequent
+entries to vanish. For $d=0$ this is immediate. Arbitrarily long
+composite blocks and infinitely many primes contradict the conclusion.
+
+Now let $|K|=q$. If $F$ were algebraic, so would be $B$. Clear the
+denominators in a polynomial relation for $B$ and remove the common
+power of $1-y$ from its coefficients. Specializing gives a nonzero
+polynomial relation for $B(x,1)$. By Christol's theorem
+\cite[Theorem~1.1]{Bridy}, its coefficient sequence is $q$-automatic.
+By~\eqref{indicator} a finite automaton would then recognize the
+canonical base-$q$ expansions of primes, after changing the treatment
+of zero and one. We may read most significant digit first since
+regular languages are closed under reversal.
+
+Choose a sufficiently long accepted expansion of a prime $p\nmid q$.
+Two states after the initial digit coincide. Hence the expansion
+has the form $uvw$ with $u,v$ nonempty and $uv^jw$ accepted for
+all $j\ge1$. Appending $v$ acts on residues modulo $p$ by the
+permutation $x\mapsto q^{|v|}x+[v]_q$, where $[v]_q$ is the
+value of that digit string. If its order is $e$, the word
+$uv^{1+e}w$ represents an integer congruent to $p$ modulo $p$
+and strictly larger than $p$. This contradicts acceptance.
+\end{proof}
+
+\section{Examples and verification}
+
+For $p=17$ the bounds in the proof of Theorem~\ref{main} give a
+small finite calculation. The three lower bounds increase with $d$
+in the indicated ranges. At $d=1$ they give $p\ge2n+1$ for $U$,
+$p\ge2n-3$ for a two-block root and $p\ge3(n-2)$ for a one-block
+root. Thus $|U|\le8$ and the full double-occurrence root length is
+at most ten. The following table records the result of the two tests
+of Proposition~\ref{reduce} for $t>1$.
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Test & Values of $t$ found\\
+\midrule
+$H(U)>0$, $D_H(U)=17$, $|U|\le8$ & $2,4,6,8$\\
+Double-occurrence $w$, $H(w)=17$, $|w|\le10$ & $2,4,9$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the second test the block restriction may be dropped, since each
+hit is a witness. The first test uses~\eqref{complete}. We enumerate
+all ordered multiplicity profiles with entries one or two through length
+eight, then all $113400$ double-occurrence inputs of length ten.
+Forward images give the two histograms. For the first test compute
+$D_H$ by splitting each positive target and looking up the two factors
+after increasing relabeling. There are also witnesses for zero and one,
+giving the computer-assisted conclusion
+$\J_{17}=\{0,1,2,4,6,8,9\}$.
+
+\paragraph{Scope and disclosure.}
+The accompanying \href{https://github.com/RudiksChess/mathematical-research/tree/a9aa3c2f57f781d432b58b6ca696529bc5f43781/research-notes/fertility-frontiers/round5}{verification packet}
+contains the forward check and Lean~4 certificates for all seven
+inclusions. The exclusions use the written reduction and finite
+enumeration. The general theorems and Corollary~\ref{series} are
+written proofs awaiting independent review. Neither theorem depends
+on the numerical table. OpenAI Codex and its agents contributed to
+the arguments, drafting, formal proofs and computational checks.
+
+\paragraph{Questions.}
+How fast can the size of a prime row grow? Does every sufficiently
+large prime $p$ belong to its own row? The first question asks for
+many distinct values, whereas the second prescribes a specific value.
+
+\begin{thebibliography}{9}\small
+\bibitem{Bridy} A. Bridy, \emph{Automatic sequences and curves over
+finite fields}, \href{https://arxiv.org/abs/1604.08241}{arXiv:1604.08241}.
+\bibitem{DK} C. Defant and N. Kravitz, \emph{Stack-sorting for words},
+\href{https://ajc.maths.uq.edu.au/pdf/77/ajc_v77_p051.pdf}{Australas.
+J. Combin. \textbf{77} (2020), 51--68}.
+\bibitem{He} Z. He, \emph{Fertility and two-pass sorting of repeated-letter
+words}, \href{https://doi.org/10.5281/zenodo.24665846}{Zenodo preprint (2026)}.
+\bibitem{Joint} R. Rompich, \emph{Joint stack-sorting fertilities of
+double-occurrence words}, \href{https://doi.org/10.5281/zenodo.25224601}{Zenodo preprint (2026)}.
+\bibitem{PNT} R. C. Vaughan, \emph{Primes in arithmetic progressions II},
+\href{https://personal.science.psu.edu/rcv4/568s20/568chapter11.pdf}{Math 568 lecture notes, Chapter 11}.
+\end{thebibliography}
+\end{document}

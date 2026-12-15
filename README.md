@@ -21,6 +21,8 @@ I work on combinatorics, mathematical logic and verified algorithms. This reposi
 
 ## Research workspace
 
+[Prime and composite rows in the joint stack-sorting spectrum](publications/prime-rows/) is a working draft for review. It studies which hare counts allow only finitely many tortoise counts on double-occurrence targets.
+
 The [stack-sorting review packet](research-notes/fertility-frontiers/round5/) includes a Lean proof of the full diagonal progression $283+130j$. The proposed classification of prime and composite rows, large products of attainable counts and witness length bounds await independent review.
 
 - [Open questions](open-problems/) and [conjectures](conjectures/) separate questions under investigation from precise proposed statements.
