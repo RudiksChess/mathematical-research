@@ -35,3 +35,7 @@ for some fixed $\delta>0$ and all sufficiently large $y$, with $N>0$. Cauchy the
 ## Reproduction
 
 Run `bash verify.sh` from this directory with Python 3.9 or newer to compare the four finite checks to the saved outputs. Use `bash verify.sh --lean` to include the clean Lean build and 13 axiom audits, with the two local Git dependencies described in [the guide](lean.md). The [polynomial certificate](polynomials.txt) and [entropy certificate](entropy.txt) use directed rational bounds. The [analytic checks](analytic.txt) sample the formulas on a rational mesh and do not replace the continuous estimates.
+
+## Extended collision experiment
+
+The [follow-up note](testable.md) isolates two conjectures in a smaller family. The [interactive plot](growth.html) and [data](growth.csv) cover cutoffs through 131,072. Open the HTML locally. Run `bash verify-growth.sh` with Clang and Python 3 to reproduce the path enumeration and rational bound.
