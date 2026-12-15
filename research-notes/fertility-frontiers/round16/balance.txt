@@ -1,0 +1,4 @@
+cut inequalities 54800
+long zero tails 25
+minor normalizations 333
+two-sided moment identities 46086

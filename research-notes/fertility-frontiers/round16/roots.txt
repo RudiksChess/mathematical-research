@@ -1,0 +1,4 @@
+formal inputs 1020
+planted common roots 126
+product common roots 0
+product pairs 630

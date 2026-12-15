@@ -1,0 +1,4 @@
+Classical fourth-moment tolerance 1/5
+CGL moment 4 full, lower, upper 11/35 11/35 70/221
+CGL moment 6 full, lower, upper 30/221 2/9 30/221
+Orthogonality checks 9

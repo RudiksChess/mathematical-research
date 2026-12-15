@@ -1,0 +1,6 @@
+Fourth-moment upper bounds checked: 2247
+Long parents by depth: [(2, 1324), (3, 823), (4, 98), (5, 2)]
+c <= 25. Maximum (A/c, c): (Fraction(1604338, 2033647), 7)
+26 <= c <= 199. Maximum (27A/c^2, c): (Fraction(573820, 700569), 27)
+Equal-count pairs tested with c <= 25: 36078
+Equal variances in that test: 0
