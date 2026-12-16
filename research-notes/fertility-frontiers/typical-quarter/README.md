@@ -20,29 +20,46 @@ $$
 
 The [transfer proof](transfer.md) together with the [inverse argument](../round10/abundance.md) reduces the question to **whether $U(y)=y^{1-o(1)}$ at all large scales**. A lower bound of order $y/\log^{100}y$ would suffice. A fixed power saving on any unbounded sequence would refute the conjecture. A positive answer does not require every prime to have every residue.
 
-| Draft result | Main dependence |
-|---|---|
-| [Power saving in the number of failures](transfer.md) for every coefficient below one quarter of the lower growth exponent of $U$ | Earlier word construction, second moment and uniform estimate on primes in progressions |
-| [Dichotomy and frequency on the best intervals](frequency.md) | Earlier inverse theorem and the same progression bound |
-| [Typical lower coefficient $3.7\cdot10^{-6}$](shifts.md), previously [$1.36\cdot10^{-6}$](../round18/rows.md) | Counting recoverable shifts, earlier arithmetic entropy estimates, simultaneous inversion and prime transfer |
-| [Finite upper and lower sets and a packing criterion](inventory.md) | Cut identities, interval lemma and a two-state record of which letters can be used again |
+## Current results for review
 
-The numerical coefficient is the most dependent on earlier unreviewed arguments. The transfer and the finite study can be reviewed separately without the entropy argument. The auxiliary prime randomizes shared residue constraints while keeping coincidences rare.
+**Lower bound.** The [new projection argument](lower-new.md#7-using-every-pair-of-coordinates) proposes
+$$
+ U(2y)-U(y)\ \ge\ y^{0.04445}
+$$
+for every sufficiently large $y$. By the [transfer](transfer.md) this would give at least $\exp(0.0111R(X))$ distinct entries, each at least that large, in all but $O(X^{1-\kappa})$ integer rows in $(X,2X]$, for some $\kappa>0$. This includes a relative density one set of primes. The coefficient is 3,000 times the [earlier proposal](shifts.md) of $0.0000037$. It is an asymptotic lower bound in a draft, with no useful numerical cutoff. It does not estimate the true limiting value.
 
-## Finite results and next test
+The key change is to keep the same ambiguous digit across different levels of a random residue and test every pair of coordinates. A [discrete argument](discrete.md) avoids the smoothing step. For the shortest review route read Sections 1 and 3 of [the lower note](lower-new.md) for sampling and word recovery, the discrete proof for the projection, then Sections 6 and 7 for the budget and final passage to primes. Both arguments depend on the same starting records, on the stopping argument and on previous arithmetic work.
 
-The program obtains the same sets from above and below on all 97 primes through 512, with 2,180 prime-residue pairs. Here are partial sums rounded to eight places.
+**Upper bound for restricted trees.** Retain spare vertices whose hare count exceeds 1,024. The [path estimate](upper-new.md) gives a proposed power saving for offsets admitting a witness with few disjoint large subtrees. The [branching argument](branching.md) extends this to arbitrarily many branches at any fixed branching depth. More precisely, for every fixed $r$, even after deleting $r$ successive terminal layers of branch vertices, offsets admitting a witness with at most $c_r\log p$ remaining branch vertices contribute $O_r(y^{1-\delta})$ for some $c_r,\delta>0$. This depends on a [finite certificate](upper_new.txt) and an analytic argument passing from individual paths to trees.
 
-| $y$ | $U(y)$ |
-|---:|---:|
-| 32 | 1.77312034 |
-| 64 | 2.56636940 |
-| 128 | 3.98532160 |
-| 256 | 6.34558638 |
-| 512 | 10.38070144 |
+**Structure.** The [new packing rule](structure.md) proposes the exact least tortoise defect when full joins may be reordered while preserving the hare series. It allows atoms of positive defect. It does not determine the defect of an arbitrarily fixed word. The [old bounds](inventory.md) first separate at prime 701. The [explicit witnesses](structure_check.txt) at 1,583, 2,011 and 2,039 show why the previous construction missed some offsets.
 
-[Per-prime bounds](inventory.txt) · [Actual residues](offsets.csv) · [Arithmetic checks](checks.txt). Run **bash verify.sh** in this directory with Python 3. The tests include a direct comparison on normalized words through length eight and a negative control showing that order one cannot always recover the shift.
+## Computation and its limitations
 
-These scales do not distinguish $y^{1-o(1)}$ from $y^{1-\delta}$ with a small fixed $\delta>0$. The immediate combinatorial target is to count the two-state upper records **after identifying equal residues**. Try to prove $U(y)\ll y^{1-\delta}$ along a sequence, or construct enough distinct residues to force exponent one. [The packing rule](inventory.md#5-an-exact-packing-rule-for-a-restricted-family) identifies a family where the constraint on repeated letters can be imposed exactly. Extending it to atoms of positive defect would make a general counting approach more tractable.
+The two updated algorithms agree on all 75,371 prime–residue pairs through 4,096. The larger run uses the packing rule alone. Its interpretation as the complete inventory depends on the structural proof and the implementation. The exponent in the last column is $\log_2(U(y)/U(y/2))$.
 
-OpenAI Codex assisted with the arguments, computation and writing. These notes have no independent review or Lean verification. No priority claim is made.
+| $y$ | Primes | Pairs | $U(y)$ | Local exponent |
+|---:|---:|---:|---:|---:|
+| 512 | 97 | 2,180 | 10.3807 | 0.7101 |
+| 1,024 | 172 | 6,932 | 16.6100 | 0.6781 |
+| 2,048 | 309 | 22,638 | 26.9588 | 0.6987 |
+| 4,096 | 564 | 75,371 | 44.2762 | 0.7158 |
+| 8,192 | 1,028 | 249,554 | 72.8871 | 0.7191 |
+| 16,384 | 1,900 | 852,773 | 122.3866 | 0.7477 |
+| 32,768 | 3,512 | 2,915,955 | 207.0167 | 0.7583 |
+| 65,536 | 6,542 | 10,122,108 | 354.9013 | 0.7777 |
+| 131,072 | 12,251 | 35,522,683 | 615.1186 | 0.7934 |
+
+After seeing the five dyadic cutoffs from 4,096 to 65,536 we chose the descriptive fit $1.744y/(\log y)^{2.4}$. Before reading the next result this predicted $613.7590$ at 131,072. The prediction is 0.221% low. Extrapolating the last local exponent as a fixed power gave $608.4289$. The [intermediate checkpoints](distribution.txt) are cumulative and correlated. No significance is assigned to the decimal exponent or the small prediction error.
+
+There is a structural reason for caution. **No prime below 4,202,500 can even have two disjoint large spare subtrees** at our threshold. The entire table lies in a family for which we have a proposed asymptotic power saving. A [directly verified example](branching.txt) at prime 9,144,323 has two large branches, but we have yet to show that its residue requires branching.
+
+[How to reproduce](experiments.md) · [Per-prime counts](counts.csv) · [Set comparison](comparison.txt) · [Actual residues through 512](offsets.csv) · [Frequency on the best intervals](frequency.md)
+
+## Verification and next target
+
+Run `bash verify.sh --lean` for the Python tests and Lean checks, `bash census.sh` for the short C++ comparison, or `bash verify.sh --full` for the complete replay. [Loss.lean](Loss.lean) and [Pairs.lean](Pairs.lean) check eight lemmas on interval losses, packing feasibility and the weighted inequality with constant $k(k+1)/4$. The [first](loss.txt) and [second](pairs.txt) axiom reports contain only standard Lean axioms. The eight checks cover parts of the arguments. The new asymptotic theorems and the full enumeration remain unformalized.
+
+The decisive task is to count distinct residues from repeated branching. A constructive approach needs enough genuinely different residues at every large scale, surviving collisions after reduction modulo the prime. An upper-bound approach needs a weighted sum uniform in branching depth or a direct bound after identifying coincident offsets. The current multiset recursion loses uniformity with depth. An independent audit of the lower projection and inherited inputs is the first priority before quoting the numerical improvement as established.
+
+OpenAI Codex and its agents assisted with arguments, computation and writing. These notes have no independent review. No priority claim is made.

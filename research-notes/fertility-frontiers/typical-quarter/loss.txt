@@ -1,0 +1,6 @@
+'Quarter.Interval.loss_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Interval.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Interval.two_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Upper.actual_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Typical.Packing.packing_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Typical.Packing.more_singles' depends on axioms: [propext, Classical.choice, Quot.sound]

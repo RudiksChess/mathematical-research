@@ -1,0 +1,15 @@
+cutoff, cumulative number of codes
+2 1
+4 5
+8 19
+16 84
+32 349
+64 1558
+128 7025
+256 32439
+512 150349
+1024 703981
+bins 3577
+undamped first moment upper bound 451518177030839/125000000000000
+intervals 129
+maximum upper bound rounded up to 0.001 909

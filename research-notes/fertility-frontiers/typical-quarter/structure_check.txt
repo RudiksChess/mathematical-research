@@ -1,0 +1,9 @@
+H-positive words through length 8: 18355 tight: 17195 positive lower bounds: 268
+postorder profiles through 14 atoms: 7140 requiring bootstrap correction: 13
+constructed forests through five atoms: 1050 with positive defect atoms and excess matches: 237
+prime 1583, residue 278, prefix (11, 10, 11, 7, 7, 6, 5, 8, 8, 4, 9, 9, 12, 2, 1, 2, 3, 12, 13, 13)
+prefix H, D, E, T: 126 1583 11359 4
+prime 2011, residue 885, prefix (12, 11, 12, 8, 8, 7, 6, 9, 9, 5, 10, 10, 13, 3, 3, 1, 2, 4, 13, 14, 14)
+prefix H, D, E, T: 154 2011 14962 2
+prime 2039, residue 1145, prefix (11, 10, 11, 7, 7, 6, 5, 8, 8, 4, 9, 9, 12, 2, 1, 2, 1, 3, 3, 12, 13, 13)
+prefix H, D, E, T: 154 2039 15418 1
