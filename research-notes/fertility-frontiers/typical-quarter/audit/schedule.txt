@@ -1,0 +1,5 @@
+orders governed by the degree margin [3]
+log-count upper coefficient in millionths rounded up 2823950
+prime placement slack 1/500
+dyadic exponent 313/6250 row coefficient 1/80
+centered two-lift mass and variance checks 90

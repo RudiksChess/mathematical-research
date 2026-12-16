@@ -1,0 +1,3 @@
+conditional slope tests with nonconstant lift counts 2400
+stopped conditional information tests 20
+mixed rectangle signs and reindexing tests 2100

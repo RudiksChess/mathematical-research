@@ -67,6 +67,19 @@ void add(const Jet &p,int n,const Data &a){
 }
 void output(int d){
     for(int i=2;i*i<=d;i++) if(d%i==0)return;
+#ifdef PREFIX_CENSUS
+    vector<int> least(d,d);
+    for(auto const &[p,a]:rows[d]){
+        int r=int(p[2]%d);
+        if(first(a.b)>=0)least[r]=min(least[r],int(p[0]));
+    }
+    printf("%d,",d);
+    bool space=false;
+    for(int i=1;i<d;i++)if(least[i]<d){
+        printf("%s%d:%d",space?" ":"",i,least[i]);
+        space=true;
+    }
+#else
     vector<bool> low(d),high(d);
     for(auto const &[p,a]:rows[d]){
         int r=int(p[2]%d);
@@ -82,6 +95,7 @@ void output(int d){
             if((*set)[i]){printf("%s%d",space?" ":"",i);space=true;}
         }
     }
+#endif
     puts("");
 }
 void unary(const U *p,const Data &a,int n){
@@ -135,7 +149,11 @@ int main(int argc,char **argv){
     for(int i=0;i<cap;i++){a[i]=i+1;b[i]=(i+1)*(i+2)/2;}
     add(a,cap,{{-inf,0,-inf,0},emptyM,0,0});
     add(b,cap,{{0,-inf,0,-inf},emptyM,0});
+#ifdef PREFIX_CENSUS
+    puts("prime,residue:minimum_prefix_count");
+#else
     puts("prime,attained,possible");
+#endif
     for(int d=2;d<=N;d++){
         output(d);
         records+=rows[d].size();

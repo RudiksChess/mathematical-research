@@ -1,0 +1,6 @@
+positive losses, order and ceiling in millionths [(6, 8489), (5, 42497)]
+orders governed by position margin [3]
+log-count coefficient upper bound in millionths 2792951
+relative duplicate exponent margin 1/1000
+dyadic exponent 5063/100000 row coefficient 253/20000
+exact sequences of three lifts 180

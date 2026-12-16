@@ -19,6 +19,12 @@ if [[ "${1:-}" == --lean || "${1:-}" == --full ]]; then
   )
   echo 'Lean and declaration checks passed'
 fi
+if [[ "${1:-}" == --lean || "${1:-}" == --full ]]; then
+  bash audit/verify.sh --lean
+else
+  bash audit/verify.sh
+fi
 if [[ "${1:-}" == --full ]]; then
   bash census.sh --full
+  bash audit/prefix.sh
 fi
