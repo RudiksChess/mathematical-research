@@ -1,0 +1,50 @@
+def Quarter.row : ℕ → Set ℕ :=
+fun p => {z | Joint.Realizes p z}
+def Quarter.height : ℕ → ℕ :=
+fun p => sSup (Quarter.row p)
+def Quarter.width : ℕ → ℕ :=
+fun p => (Quarter.row p).ncard
+def Quarter.ratio : (ℕ → ℕ) → ℕ → ℝ :=
+fun f p => Real.log ↑(f p) / Quarter.scale (Real.log ↑p)
+def Quarter.scale : ℝ → ℝ :=
+fun t => t ^ 2 / Real.log t
+def Quarter.primes : Filter ℕ :=
+Filter.atTop ⊓ Filter.principal {p | Nat.Prime p}
+def Quarter.Placement.HasPrime : Prop :=
+∀ᶠ (X : ℝ) in Filter.atTop,
+  ∀ (A D : ℕ), 3 ≤ A → ↑A ≤ √X / Real.log X ^ 4 → D.Coprime A → ∃ p, Nat.Prime p ∧ X < ↑p ∧ ↑p < 2 * X ∧ p ≡ D [MOD A]
+Quarter.both_limsups (ap : Quarter.Placement.HasPrime) :
+  Filter.limsup (Quarter.ratio Quarter.height) Quarter.primes = 1 / 4 ∧
+    Filter.limsup (Quarter.ratio Quarter.width) Quarter.primes = 1 / 4
+Quarter.upper_limsups :
+  Filter.limsup (Quarter.ratio Quarter.height) Quarter.primes ≤ 1 / 4 ∧
+    Filter.limsup (Quarter.ratio Quarter.width) Quarter.primes ≤ 1 / 4
+'Quarter.row_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.height_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.width_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Upper.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Upper.prime_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Tortoise.exists_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Tortoise.Trace.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Interval.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Upper.localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Upper.Context.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Upper.Tree.Marked.located' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Upper.Tree.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Upper.Tree.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Upper.Tree.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.Upper.Tree.located_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.prime_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.upper_limsups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.realized_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.rate_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.abundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.many_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.many_entries_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.sharp_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.sharp_dgm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.both_limsups' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 28 declarations.

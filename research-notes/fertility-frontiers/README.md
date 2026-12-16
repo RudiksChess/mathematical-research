@@ -11,6 +11,16 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## The typical quarter conjecture
+
+The [typical quarter investigation](typical-quarter/README.md) asks whether the two
+prime-row ratios converge to $1/4$ in relative density. The [new lower argument](typical-quarter/lower-new.md)
+proposes a typical coefficient of $0.0111$. The [upper argument](typical-quarter/branching.md)
+identifies repeated branching as the unresolved case. The [offset census](typical-quarter/experiments.md)
+compares two algorithms through 4,096 and extends one through 131,072.
+Eight new Lean lemmas check parts of these arguments. The conjecture remains
+open. The Lean result below covers the extremal limsups.
+
 ## The sharp quarter on prime rows
 
 The [new paper](quarter/main.pdf) and [review notes](quarter/README.md)

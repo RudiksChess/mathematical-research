@@ -1,0 +1,15 @@
+order, ceil(1000 * count budget), ceil(1000 * degree budget)
+513 1901 2
+257 4780 12
+129 12331 59
+65 31666 303
+33 79952 1509
+17 195282 7209
+9 449538 31782
+5 939921 122596
+3 1716370 388225
+2 2676718 960348
+margin above c = 789/26780000000
+finite lift comparisons: 6318 distinct normalized outputs: 4914
+order-one ambiguity: count, residue, two shifts = 36 19 18 12
+CRT compatibility checks: 26244

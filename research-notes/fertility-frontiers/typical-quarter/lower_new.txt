@@ -1,0 +1,20 @@
+mass margin 28311254999/285862087166250
+order, ceilings of 1000000 times log count and log degree budgets
+65 2896514 24657
+33 7131038 132329
+17 17351387 638772
+9 39919791 2821051
+5 83459289 10884875
+3 152401119 34470916
+2 237672407 85271288
+dyadic exponent 561/2000000 row coefficient 7/100000
+row margin 1/8000000
+admissible (pole, pole, shift, valuation) quadruples 3 3 3888
+admissible (pole, pole, shift, valuation) quadruples 5 2 2000
+moment direction evaluations 4212
+upper product rounded up to millionths 4469311
+new exponent 341/10000 new row coefficient 17/2000
+prefix filtration and shell estimates passed
+all pairs product rounded up to millionths 3494708
+all pairs exponent 889/20000 row coefficient 111/10000
+unit power-map multiplicity checks 60
