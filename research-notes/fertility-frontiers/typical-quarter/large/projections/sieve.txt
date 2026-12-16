@@ -1,0 +1,8 @@
+active 1 mean square saving 14973/25000000
+active 2 mean square saving 14973/12500000
+active 3 mean square saving 44919/25000000
+active 4 numerator exponent 3/10 saving before logs 552117/25000000
+active 5 numerator exponent 4/25 saving before logs 152117/20000000
+grouped CRT checks 8 tuples, 400 integers
+label exponent 649/12500 first even moment passing the test 8
+label exponent 93/25000 first even moment passing the test 10

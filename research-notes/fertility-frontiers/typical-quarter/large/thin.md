@@ -2,6 +2,8 @@
 
 **Rudik Rompich · conditional reduction**
 
+**Update.** The [projection argument](projections/README.md) gives a different sufficient route at a smaller exponent using only the prime placement estimate. The determinant route below remains open.
+
 In the [five-factor argument](five.md) one can trade some reciprocal mass for an upper bound on the number of labels at each prime. At the smaller exponent $\gamma=0.0029946$ this leaves **only distances four and five** in both tests. Distance four means a single shared prime. The disjoint pairs have distance five. The bounds required at these two distances remain open.
 
 ## 1. A cap from the prime placement step

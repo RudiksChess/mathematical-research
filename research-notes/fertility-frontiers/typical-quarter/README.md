@@ -22,7 +22,7 @@ The [transfer proof](transfer.md) together with the [inverse argument](../round1
 
 ## Large moduli and distinct branching
 
-The [review packet](large/README.md) proposes a typical coefficient of $0.01298$ and a necessary prefix range $b>p^{4/5}$ to carry exponent one. An [explicit prime witness](large/prime.txt) has $b>p^{0.969}$ and 16 large leaves surviving even deletion by unlabelled tree shape. The [finite minima](large/forks.md) address necessity at smaller branch thresholds. The [five-factor argument](large/five.md) and its [thinner variant](large/thin.md) leave two arithmetic estimates open. Run `bash large/verify.sh` for the new checks.
+The [review packet](large/README.md) proposes a typical coefficient of $0.01298$ and a necessary prefix range $b>p^{4/5}$ to carry exponent one. An [explicit prime witness](large/prime.txt) has $b>p^{0.969}$ and 16 large leaves surviving even deletion by unlabelled tree shape. The [finite minima](large/forks.md) address necessity at smaller branch thresholds. The [five-factor argument](large/five.md) and its [thinner variant](large/thin.md) leave two arithmetic estimates open. The [arithmetic projection approach](large/projections/README.md) bypasses the collision estimate for a smaller target exponent. Its [remaining test](large/projections/sieve.md) concerns prime placement. Run `bash large/verify.sh` for the new checks.
 
 ## Three-round audit
 

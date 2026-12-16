@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 unset PYTHONOPTIMIZE
-for check in review patterns upper review_catalogue arithmetic markers prime five; do
+for check in review patterns upper review_catalogue arithmetic markers prime five projections/check projections/sieve; do
     python3 -B "$check.py" | diff -u "$check.txt" -
     echo "$check passed"
 done

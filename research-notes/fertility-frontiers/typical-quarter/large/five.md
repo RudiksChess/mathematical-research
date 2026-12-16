@@ -2,6 +2,8 @@
 
 **Rudik Rompich · conditional reduction**
 
+**Update.** The [projection argument](projections/README.md) gives a different sufficient route at a smaller exponent using only the prime placement estimate. The determinant route below remains open.
+
 This construction addresses the region left by the [new upper estimate](upper.md). It gives a supply of integer hits with $b\asymp X^{0.805}$ and branches that differ even as unlabelled trees. We give two precise sufficient tests to turn them into many **distinct prime offsets**. Neither test is established. Even success would show existence of such witnesses, with a small lower bound on alternative prefix counts. It would leave the typical quarter open.
 
 ## 1. Preventing erasure of the constructed branches
