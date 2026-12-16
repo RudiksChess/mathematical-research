@@ -11,6 +11,15 @@ distinct input words giving target $w$ under each rule. A $k$-uniform word
 uses every letter present exactly $k$ times. Unless indicated, $N$ is the
 word length, $n$ the number of distinct letters and $K$ the largest multiplicity.
 
+## The typical quarter conjecture
+
+The [new investigation](typical-quarter/README.md) asks whether the two prime-row
+ratios converge to $1/4$ in relative density. It proposes a transfer with a
+power saving in the exceptional set and a typical lower coefficient of
+$3.7\cdot10^{-6}$. The [finite study](typical-quarter/inventory.md) compares
+upper and lower offset sets for all primes through 512. The conjecture remains
+open. The Lean result below covers the extremal limsups.
+
 ## The sharp quarter on prime rows
 
 The [new paper](quarter/main.pdf) and [review notes](quarter/README.md)
