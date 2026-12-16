@@ -1,0 +1,5 @@
+finite contribution, upper millionths 1484168
+padding tail, upper millionths 10167
+arity tail, upper millionths 5
+full majorant, upper millionths 1494340
+threshold for prefix count 4/7

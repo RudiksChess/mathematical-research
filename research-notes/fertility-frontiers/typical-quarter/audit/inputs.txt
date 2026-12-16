@@ -1,0 +1,7 @@
+direct initial descent, K=2^240, count budget per L below 639353/200000
+mass budget per L above 11929/40000
+prime placement margin 3/20
+relative duplicate margin 1/500
+unit words through length seven 1207 normalized classes 53
+common prime and residue 59 30 parent data (5, 4, 64) (6, 5, 65) determinant 59
+prime hits 154 distinct offsets 153 colliding pairs 1

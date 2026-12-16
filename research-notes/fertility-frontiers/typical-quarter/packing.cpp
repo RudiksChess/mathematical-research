@@ -5,6 +5,7 @@
 #include <array>
 #include <cassert>
 #include <cstdio>
+#include <cstdint>
 #include <cstdlib>
 #include <set>
 #include <vector>
@@ -25,7 +26,12 @@ int N;
 long long products=0, evaluations=0;
 vector<set<Atom>> future;
 vector<const Atom*> ready;
+#ifdef PREFIX_CENSUS
+// Zero marks absence. At a hit H <= D/2, so 16 bits suffice through 65536.
+vector<vector<uint16_t>> residues;
+#else
 vector<vector<bool>> residues;
+#endif
 vector<bool> prime;
 
 int levels(int d){assert(d>0 && d<=N); return 31-__builtin_clz(N/d);}
@@ -84,7 +90,15 @@ void region(const Series &a,int m,int debt,int singles,int donors){
                 int cost=max(0,debt+roots-1+j-wins);
                 if(cost>slack+1)continue;
                 const bool hit=roots==1 && !cost && prime[D];
-                if(hit && second%D)residues[D][int(second%D)]=true;
+                if(hit && second%D){
+                    int x=int(second%D);
+#ifdef PREFIX_CENSUS
+                    auto &best=residues[D][x];
+                    if(best==0 || H<best)best=uint16_t(H);
+#else
+                    residues[D][x]=true;
+#endif
+                }
                 if(2*D>N || second>Z(N))continue;
                 if(p.empty()){
                     ++evaluations;
@@ -123,6 +137,9 @@ void visit(const Series &a,int m,int debt,int singles,int donors,int last) {
 }
 int main(int argc,char **argv){
     if(argc!=2 || (N=atoi(argv[1]))<2 || N>131072)return 2;
+#ifdef PREFIX_CENSUS
+    if(N>65536)return 2;
+#endif
     future.resize(N+1);
     residues.resize(N+1);
     prime.assign(N+1,true);
@@ -143,12 +160,19 @@ int main(int argc,char **argv){
     }
     fprintf(stderr,"%zu retained atoms, %lld products, %lld evaluations\n",
             ready.size(),products,evaluations);
+#ifdef PREFIX_CENSUS
+    puts("prime,residue:minimum_prefix_count");
+#else
     puts("prime,attained");
+#endif
     for(int p=2;p<=N;p++)if(prime[p]){
         printf("%d,",p);
         bool space=false;
         for(int x=1;x<p;x++)if(residues[p][x]){
             printf("%s%d",space?" ":"",x);
+#ifdef PREFIX_CENSUS
+            printf(":%d",int(residues[p][x]));
+#endif
             space=true;
         }
         puts("");

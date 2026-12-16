@@ -1,0 +1,4 @@
+finite part upper, millionths 783392
+tail upper, millionths 2997
+aggregate repeated-group factor upper 168549/155237
+pressure at two upper 1516941/1537000

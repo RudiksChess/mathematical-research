@@ -1,0 +1,3 @@
+'Typical.Ratios.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Typical.Ratios.two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Typical.Ratios.padding' depends on axioms: [propext, Classical.choice, Quot.sound]

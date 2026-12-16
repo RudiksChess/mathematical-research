@@ -20,7 +20,11 @@ $$
 
 The [transfer proof](transfer.md) together with the [inverse argument](../round10/abundance.md) reduces the question to **whether $U(y)=y^{1-o(1)}$ at all large scales**. A lower bound of order $y/\log^{100}y$ would suffice. A fixed power saving on any unbounded sequence would refute the conjecture. A positive answer does not require every prime to have every residue.
 
-## Current results for review
+## Three-round audit
+
+The [audit and new results](audit/README.md) give a proposed typical coefficient of $0.01265$ by [conditioning on three previous lifts](audit/three.md). The $0.0111$ proof below survived internal review. A [separate counting argument](audit/sharp.md) shows that offsets admitting a witness with $H(Y)\le p^{3/5}$ cannot carry exponent one, even for trees of unrestricted branching depth. This puts the remaining problem beyond the square-root range used by the current placement step. The [minimum prefix counts](audit/prefix.txt) test this restriction through 65,536. Two algorithms agree on all 75,371 minimum counts through 4,096.
+
+## Starting results for the audit
 
 **Lower bound.** The [new projection argument](lower-new.md#7-using-every-pair-of-coordinates) proposes
 $$
@@ -58,8 +62,8 @@ There is a structural reason for caution. **No prime below 4,202,500 can even ha
 
 ## Verification and next target
 
-Run `bash verify.sh --lean` for the Python tests and Lean checks, `bash census.sh` for the short C++ comparison, or `bash verify.sh --full` for the complete replay. [Loss.lean](Loss.lean) and [Pairs.lean](Pairs.lean) check eight lemmas on interval losses, packing feasibility and the weighted inequality with constant $k(k+1)/4$. The [first](loss.txt) and [second](pairs.txt) axiom reports contain only standard Lean axioms. The eight checks cover parts of the arguments. The new asymptotic theorems and the full enumeration remain unformalized.
+Run `bash verify.sh --lean` for the Python tests and Lean checks, `bash census.sh` for the short C++ comparison, or `bash verify.sh --full` for the complete replay. [Loss.lean](Loss.lean) and [Pairs.lean](Pairs.lean) check eight lemmas on interval losses, packing feasibility and the weighted inequality with constant $k(k+1)/4$. The [first](loss.txt) and [second](pairs.txt) axiom reports contain only standard Lean axioms. The [three-round audit](audit/README.md) adds eight more Lean lemmas. All sixteen checks cover parts of the arguments. The new asymptotic theorems and the full enumeration remain unformalized.
 
-The decisive task is to count distinct residues from repeated branching. A constructive approach needs enough genuinely different residues at every large scale, surviving collisions after reduction modulo the prime. An upper-bound approach needs a weighted sum uniform in branching depth or a direct bound after identifying coincident offsets. The current multiset recursion loses uniformity with depth. An independent audit of the lower projection and inherited inputs is the first priority before quoting the numerical improvement as established.
+The decisive task is to count distinct residues from repeated branching. A constructive approach needs enough genuinely different residues at every large scale, surviving collisions after reduction modulo the prime. An upper-bound approach needs a weighted sum uniform in branching depth or a direct bound after identifying coincident offsets. The [weighted catalogue](audit/pressure.md) diverges at exponent two even without repeated large siblings, so a uniform estimate would have to exploit additional constraints or coincidences. An independent audit of the lower projection and inherited inputs is the first priority before quoting the numerical improvement as established.
 
 OpenAI Codex and its agents assisted with arguments, computation and writing. These notes have no independent review. No priority claim is made.

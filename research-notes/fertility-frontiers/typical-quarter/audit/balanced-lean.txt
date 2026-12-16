@@ -1,0 +1,5 @@
+'Typical.Balanced.identity' depends on axioms: [propext, Quot.sound]
+'Typical.Balanced.shift' depends on axioms: [propext, Quot.sound]
+'Typical.Balanced.unit_twin' depends on axioms: [propext, Quot.sound]
+'Typical.Balanced.attach' depends on axioms: [propext, Quot.sound]
+'Typical.Balanced.final_residue' depends on axioms: [propext, Quot.sound]
