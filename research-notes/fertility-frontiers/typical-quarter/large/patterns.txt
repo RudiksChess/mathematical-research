@@ -1,0 +1,4 @@
+finite upper in millionths 730718
+padding tail upper in millionths 5711
+arity tail upper in millionths 41
+pressure upper 1293507/1303000

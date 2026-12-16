@@ -14,9 +14,9 @@ word length, $n$ the number of distinct letters and $K$ the largest multiplicity
 ## The typical quarter conjecture
 
 The [typical quarter investigation](typical-quarter/README.md) asks whether the two
-prime-row ratios converge to $1/4$ in relative density. The [three-round audit](typical-quarter/audit/README.md)
-proposes a typical coefficient of $0.01265$. The [prefix restriction](typical-quarter/audit/sharp.md)
-and [branching bound](typical-quarter/audit/twins.md) isolate the remaining witnesses. The [offset census](typical-quarter/experiments.md)
+prime-row ratios converge to $1/4$ in relative density. The [large-modulus review](typical-quarter/large/README.md)
+proposes a typical coefficient of $0.01298$. The [prefix restriction](typical-quarter/large/upper.md)
+and [branching bound](typical-quarter/large/patterns.md) isolate the remaining witnesses. The [offset census](typical-quarter/experiments.md)
 compares two algorithms through 4,096 and extends one through 131,072.
 Sixteen Lean lemmas check parts of these arguments. The conjecture remains
 open. The Lean result below covers the extremal limsups.

@@ -1,0 +1,20 @@
+X 5684880955599
+word labels pool sizes [2, 3, 2, 3, 3] products 108
+  certified prime hits 704 distinct nonzero prime offsets 704
+  ordered common hits by distance [19868, 0, 0, 0, 0, 0]
+  centered sum for distances 2 through 5 -1498962226212714383189811180/28162669767531045373455414825101
+synthetic k=1 pool sizes [2, 2, 2, 2, 2] products 32
+  ordered common hits by distance [6134, 4, 0, 0, 0, 0]
+  centered sum for distances 2 through 5 0
+synthetic k=2 pool sizes [2, 2, 2, 2, 2] products 32
+  ordered common hits by distance [6026, 0, 2, 0, 0, 0]
+  centered sum for distances 2 through 5 150908771951207270/75454446157951027
+synthetic k=3 pool sizes [2, 2, 2, 2, 2] products 32
+  ordered common hits by distance [5933, 0, 0, 2, 0, 0]
+  centered sum for distances 2 through 5 2683560550199943196103147938/1341782351113966619346105809
+synthetic k=4 pool sizes [2, 2, 2, 2, 2] products 32
+  ordered common hits by distance [5893, 0, 0, 0, 2, 0]
+  centered sum for distances 2 through 5 373014711276552965550514373302/186507746804841360089108707451
+synthetic k=5 pool sizes [2, 2, 2, 2, 2] products 32
+  ordered common hits by distance [5852, 0, 0, 0, 0, 2]
+  centered sum for distances 2 through 5 56325201752068804115253015536602/28162669767531045373455414825101
