@@ -1,10 +1,10 @@
 # The sharp quarter for prime rows of joint stack-sorting fertility
 
-Rudik Rompich · 15 December 2026 · Research draft for independent review
+Rudik Rompich · 15 December 2026 · [Zenodo preprint](https://doi.org/10.5281/zenodo.25266600)
 
 [Paper](main.pdf) · [LaTeX](main.tex) · [Standalone source archive](arxiv-source.zip) · [Checks](verify.sh)
 
-Fix $H(W)=p$ prime among target words with every letter occurring exactly twice. Let $\mathcal J_p$ be the set of tortoise preimage counts of such targets, and $M(p)$ its largest element. With $R(p)=(\log p)^2/\log\log p$, the draft proves
+Fix $H(W)=p$ prime among target words with every letter occurring exactly twice. Let $\mathcal J_p$ be the set of tortoise preimage counts of such targets, and $M(p)$ its largest element. With $R(p)=(\log p)^2/\log\log p$, the paper proves
 $$
  \limsup_{p\to\infty,\ p\ \mathrm{prime}}\frac{\log|\mathcal J_p|}{R(p)}
  =\limsup_{p\to\infty,\ p\ \mathrm{prime}}\frac{\log M(p)}{R(p)}=\frac14.
@@ -27,7 +27,7 @@ The [earlier conditional observation](../round8/extremes.md#what-is-still-missin
 * **Sections 5–6.** All tortoise lifts lie in the first spare hare node of count $p$. Below this node the sum of the shifts controls both prime repetition and available length. The [direct upper proof](upper-audit.md) works on the original word and uses only the ordinary prime number theorem as analytic input.
 * **Section 7.** The [integer certificate](witness.py) verifies the primality and construction parameters for one 256-bit prime with at least $2^{2575}$ distinct values, each at least $2^{2820}$. This example is independent of the Dirichlet zero theorem. It illustrates the result at a single prime.
 
-No asymptotic collision estimate, sieve parity conjecture, or recent inventory lower bound is needed. The short paper contains the word arguments and the full deduction from the cited analytic results. The draft has not undergone independent mathematical review. OpenAI Codex and its agents assisted with the proofs, writing and checks. No priority, submission or acceptance is claimed.
+No asymptotic collision estimate, sieve parity conjecture, or recent inventory lower bound is needed. The short paper contains the word arguments and the full deduction from the cited analytic results. The preprint awaits independent mathematical review. OpenAI Codex and its agents assisted with the proofs, writing and checks. No priority, journal submission or acceptance is claimed.
 
 ## Reproduction
 

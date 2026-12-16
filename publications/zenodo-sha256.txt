@@ -1,0 +1,4 @@
+40bac2c37bc1eccffdca8a5af88205b897353d5aca8bb76a9cbd52a1fe0557e5  Rudik-Rompich-prime-and-composite-rows.pdf
+640f1bad4ec9d725fc4ab1903e3f90f4d18ec00b5e3bbd61b4183dcfdb0a3225  Rudik-Rompich-prime-and-composite-rows-sources.zip
+f471dddb7b64ba10d2b487297243f2f089a1c1f9516d89fab4b503cd97301358  Rudik-Rompich-sharp-quarter.pdf
+79a9101173e01c881cebdaa0e1716b4279aca135e90d4e41cb409935a996ada7  Rudik-Rompich-sharp-quarter-sources.zip

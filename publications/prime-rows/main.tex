@@ -27,7 +27,7 @@ pdfauthor={Rudik Rompich},pdfkeywords={stack-sorting, fertility, words, generati
 \small Applied Mathematics, Universidad del Valle de Guatemala\\
 \small Guatemala City, Guatemala\\
 \small\href{mailto:rom19857@uvg.edu.gt}{\texttt{rom19857@uvg.edu.gt}}}
-\date{\small Research draft for review, December 2026}
+\date{\small Preprint, December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -611,11 +611,15 @@ $\J_{17}=\{0,1,2,4,6,8,9\}$.
 \paragraph{Scope and disclosure.}
 The accompanying \href{https://github.com/RudiksChess/mathematical-research/tree/a9aa3c2f57f781d432b58b6ca696529bc5f43781/research-notes/fertility-frontiers/round5}{verification packet}
 contains the forward check and Lean~4 certificates for all seven
-inclusions. The exclusions use the written reduction and finite
-enumeration. The general theorems and Corollary~\ref{series} are
-written proofs awaiting independent review. Neither theorem depends
-on the numerical table. OpenAI Codex and its agents contributed to
-the arguments, drafting, formal proofs and computational checks.
+inclusions. The exclusions use the written reduction and enumeration.
+A separate Lean proof, \texttt{row\_classification} in \texttt{Rows.lean},
+verifies finiteness exactly at primes and cofiniteness at composites
+for $n\ge2$. It combines prime localization with the composite
+construction of~\cite{Joint}. The explicit bound in Theorem~\ref{main},
+Theorem~\ref{growth} and Corollary~\ref{series} remain written arguments.
+Neither theorem depends on the table. This preprint awaits independent
+review. OpenAI Codex and its agents assisted with proofs, drafting,
+formalization and computational checks.
 
 \paragraph{Questions.}
 How fast can the size of a prime row grow? Does every sufficiently

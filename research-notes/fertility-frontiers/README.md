@@ -23,7 +23,7 @@ open. The Lean result below covers the extremal limsups.
 
 ## The sharp quarter on prime rows
 
-The [new paper](quarter/main.pdf) and [review notes](quarter/README.md)
+The [Zenodo preprint](https://doi.org/10.5281/zenodo.25266600) ([PDF](quarter/main.pdf)) and [review notes](quarter/README.md)
 give the simultaneous $1/4$ limsup and a matching second term.
 The proof uses a direct upper bound on the original word and the
 recent machine-checked Dirichlet zero theorem for the lower bound.

@@ -23,7 +23,7 @@ pdfauthor={Rudik Rompich}]{hyperref}
 \author{Rudik Rompich\\[3pt]
 \small Universidad del Valle de Guatemala\\
 \small\href{mailto:rom19857@uvg.edu.gt}{\texttt{rom19857@uvg.edu.gt}}}
-\date{\small Research draft for independent review, December 2026}
+\date{\small Preprint, December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -680,11 +680,15 @@ and kernel replays are reported in~\cite{check}.
 Only Lemma~\ref{ap} invokes this external result. The upper bound uses
 only the ordinary prime number theorem as analytic input.
 
-This draft has not had independent mathematical review.
-The word arguments and the deduction here are written proofs.
-The external Lean project was not rebuilt locally for this draft.
-OpenAI Codex and its agents contributed to the proofs, drafting and
-finite checks. Theorem~\ref{thm} does not use the finite instance.
+The \href{https://github.com/RudiksChess/mathematical-research/tree/c44ffefd2ab6932572a27eef69f17b7e73996409/formalizations/prime-quarter/full}{unified Lean~4 development}
+proves both boxed upper limits in Theorem~\ref{thm}. Its local build
+uses the compact nonvanishing theorem and
+\href{https://github.com/anotb/grh-bridge-lean/blob/ab0e8163e21bc233c03754a61094256d8d1bb962/ErdosGRH/Bridge/PsiAP.lean}{Banthia's progression estimate}.
+The second term and the simultaneous lower bound for at least
+$\sqrt X$ primes remain written proofs. Theorem~\ref{thm} is independent
+of the finite example. This preprint awaits independent review.
+OpenAI Codex and its agents assisted with proofs, drafting,
+formalization and finite checks.
 
 \begin{thebibliography}{9}\small\setlength{\itemsep}{1pt}
 \bibitem{DK} C. Defant and N. Kravitz, \emph{Stack-sorting for words},

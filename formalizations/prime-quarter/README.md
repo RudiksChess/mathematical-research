@@ -16,6 +16,7 @@ $$
 
 ## What the core checks
 
+* [Rows](Rows.lean) combines prime finiteness with an explicit tail in composite rows. The expanded statement `row_classification` uses both forward maps on the same word. See the [axiom report](rows.txt).
 * [Finite](Quarter/Finite.lean) proves $1\in J_p$ and $M(p)\le (2p-1)^{\lfloor\log_2 p\rfloor}$ for **every** prime. In particular, finiteness and existence of the maximum follow before taking either limit.
 * [Main](Quarter/Main.lean) proves `Quarter.extraction` and `Quarter.prime_upper` without any extra hypothesis. [Quarter.lean](Quarter.lean) gives the two unconditional upper limsups and the equalities under an explicit prime-in-progression hypothesis.
 * [Abundance](Quarter/Abundance.lean) gives `Quarter.many_entries_six`. One prime in $(X,2X)$ for each reduced class of modulus $3\le A\le\sqrt X/(\log X)^6$, for all sufficiently large $X$, suffices for both lower bounds. This statement is an argument to a theorem in the core. Auditing a theorem's axioms alone does not remove its arguments.
@@ -51,7 +52,7 @@ lake exe cache get Mathlib.NumberTheory.Chebyshev Mathlib.Tactic.FieldSimp Mathl
 bash verify.sh --replay
 ```
 
-The script builds the library, checks [28 declarations](Audit.lean) against the standard axiom list, compares the forward search to its saved output and, with `--replay`, runs Lean's replay checker on the Quarter modules. The replay uses the imported environments. It is separate from an independent external check of all transitive dependencies.
+The script builds the library, checks [28 core declarations](Audit.lean) and [four classification declarations](Rows.lean) against the standard axiom list, compares the forward search to its saved output and, with `--replay`, runs Lean's replay checker on the Quarter modules. The replay uses the imported environments. It is separate from an independent external check of all transitive dependencies.
 
 ### Unified build
 

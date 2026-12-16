@@ -2,6 +2,7 @@
 
 | Result | Lean source | Scope |
 | --- | --- | --- |
+| Prime and composite rows | [Classification](prime-quarter/Rows.lean), [axioms](prime-quarter/rows.txt) | For indices at least two, a row is finite exactly at primes and cofinite at composites |
 | Prime-row quarter | [Formalization](prime-quarter/README.md), [axiom checks](prime-quarter/Audit.lean) | Both prime-row limsups equal 1/4 in the unified Lean build. The core also proves finiteness for every prime |
 | Joint fertility | [Construction](https://github.com/RudiksChess/joint-fertility/blob/main/Joint.lean), [optimality](https://github.com/RudiksChess/joint-fertility/blob/main/Joint/Optimal.lean), [density](https://github.com/RudiksChess/joint-fertility/blob/main/density/Density.lean) | Joint counts, minimal universal scale and density one |
 | Uniform fertility spectra | [Function.lean](https://github.com/RudiksChess/stack-sorting-fertility/blob/main/Fertility/Function.lean) | Totality, functionality and the main theorem for each map |

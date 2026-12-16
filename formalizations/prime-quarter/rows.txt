@@ -1,0 +1,5 @@
+'row_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.row_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.row_cofinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.row_finite_iff_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 4 declarations.
