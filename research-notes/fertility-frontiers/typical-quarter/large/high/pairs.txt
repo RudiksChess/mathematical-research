@@ -1,0 +1,10 @@
+rational union margins, units of 1e-8 11685 28252 18360 1368360 9460 20477
+four-prime overlap margin 618337/20000000
+overlap masks 4096 minimum relative saving 14973/12500000
+shared 0 primitive pairs 34 max lifts 1
+shared 1 primitive pairs 26 max lifts 1
+shared 2 primitive pairs 70 max lifts 2
+shared 3 primitive pairs 318 max lifts 8
+shared 4 primitive pairs 1986 max lifts 40
+shared 5 primitive pairs 20934 max lifts 480
+two-mask CRT checks 250

@@ -18,7 +18,7 @@ prime-row ratios converge to $1/4$ in relative density. The [large-modulus revie
 proposes a typical coefficient of $0.01298$. The [prefix restriction](typical-quarter/large/upper.md)
 and [branching bound](typical-quarter/large/patterns.md) isolate the remaining witnesses. The [offset census](typical-quarter/experiments.md)
 compares two algorithms through 4,096 and extends one through 131,072.
-Sixteen Lean lemmas check parts of these arguments. The conjecture remains
+Sixteen Lean lemmas check parts of these arguments. The [high-frequency investigation](typical-quarter/large/high/README.md) adds a [Lean proof of the projection bound](typical-quarter/large/high/Projection.lean) and isolates three classes of close frequencies. The conjecture remains
 open. The Lean result below covers the extremal limsups.
 
 ## The sharp quarter on prime rows

@@ -11,6 +11,8 @@ $$
 $$
 We remove some Fourier terms from (1) using [Montgomery and Vaughan, The large sieve, Theorem 1](https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf#page=1). This leaves a specific estimate on the remaining terms. The classification here counts primes in a reduced denominator. It differs from the classification by the number of primes changed between two tuples in [the original test](../five.md).
 
+The [subsequent estimates](../high/spectral.md) improve the numerator cutoffs in this note and lead to a [signed sum over nearby fractions](../high/pairs.md).
+
 ## 1. Exact separation of the phases
 
 Write $e(x)=\exp(2\pi i x)$. For each nonempty subset $J$ of the five positions, take the active primes $h_i$ at $i\in J$ and let $q=\prod_{i\in J} h_i$. The other positions give $r$ with $qr=b$. Define

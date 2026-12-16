@@ -4,6 +4,8 @@
 
 The [five-pool construction](../five.md) asked for a prime placement estimate and a determinant collision estimate. For a positive exponent we can drop the second requirement, at a cost in the exponent. The argument below uses the method of [Katz and Tao, Sections 2–3](https://arxiv.org/pdf/math/0102135#page=3), specialized to five consecutive projections. It does **not** bound the original collision count. The remaining problem is to produce sufficiently many prime rows with enough hits.
 
+The [later audit](../high/README.md) checks the finite inequality in Lean with just four slopes and proposes a separate improvement with six.
+
 ## 1. A local change of word
 
 Write $G_W=\sum_{i\ge0}c_i u^i$ for the hare weak cut series, so $c_i$ sums the products of hare counts over decompositions into $i+1$ consecutive pieces allowing empties. Write $H,D,E$ for the first three coefficients. Set

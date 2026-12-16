@@ -1,0 +1,3 @@
+'Typical.Projection.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Typical.Projection.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Typical.Projection.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

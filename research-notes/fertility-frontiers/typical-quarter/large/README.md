@@ -4,6 +4,8 @@
 
 The [typical quarter conjecture](../README.md) is open. The proposed obstruction moved from $p^{3/5}$ to $p^{4/5}$, and a new construction crosses that threshold. It is still unknown how frequently this happens with enough distinct offsets. All asymptotic results here are drafts.
 
+The [high-frequency investigation](high/README.md) adds a Lean proof of the finite four-slope inequality, a separate six-slope draft and a [signed sum over three classes of nearby fractions](high/pairs.md) that would suffice for placement. The cancellation needed in that sum remains open.
+
 ## The target and what changed
 
 For a word $Y$ with multiplicities at most two, let $H,T$ count preimages under hare and tortoise. Require $H(Y)T(Y)>0$. Write $b=H(Y)$ and let $D,E$ sum products of hare counts over cuts into two and three ordered pieces respectively, allowing empty pieces. For prime $p=D(Y)$ keep each distinct nonzero $a=E(Y)\bmod p$ once, with weight $1/p$. Call this sum through $y$ the quantity $U(y)$. A witness is $V=Yv$ with $v$ a fresh maximum. Its spare tree keeps the vertices where the terminal maximum run has spare capacity, as defined in the [structural note](../structure.md). The [transfer](../transfer.md) and [inverse argument](../../round10/abundance.md) explain the target $U(y)=y^{1-o(1)}$ at every large scale.
@@ -36,6 +38,6 @@ Existing large-modulus results need care here. For example, [Pascadi's distribut
 
 ## Reproduction and review scope
 
-From this folder run `bash verify.sh` for ten standard-library Python checks, or `bash verify.sh --full` to also build the sanitized C++ census through 65,536. The latter checks the old prefix digest as well as the new output. For inherited tests run `bash ../verify.sh --lean` and `bash ../census.sh`. Lean needs the repository's pinned dependencies. The new estimates are not formalized. The [uniform prime bound](../../../../formalizations/prime-quarter/PrimeSupply.lean) used in the lower line is instantiated via [an external nonvanishing result](../../../../formalizations/prime-quarter/full/Complete.lean). The regression checks do not independently rebuild that external development.
+From this folder run `bash verify.sh` for fifteen standard-library Python checks, `bash verify.sh --lean` to include the [finite projection proof](high/Projection.lean), or `bash verify.sh --full` to also build the sanitized C++ census through 65,536. The latter checks the old prefix digest as well as the new output. For inherited tests run `bash ../verify.sh --lean` and `bash ../census.sh`. Lean needs the repository's pinned dependencies. The asymptotic estimates remain unformalized. The [uniform prime bound](../../../../formalizations/prime-quarter/PrimeSupply.lean) used in the lower line is instantiated via [an external nonvanishing result](../../../../formalizations/prime-quarter/full/Complete.lean). The regression checks do not independently rebuild that external development.
 
 OpenAI Codex and its agents assisted with arguments, computation and writing. No independent referee report or priority claim is implied.
