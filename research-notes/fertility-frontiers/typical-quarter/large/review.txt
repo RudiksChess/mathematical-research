@@ -1,0 +1,6 @@
+orders governed by position [3]
+positive third-bin exponents in millionths (rounded up) [(4, 22666)]
+smallest earliest-lift margin in billionths (rounded down) 1030
+count budget in millionths (rounded up) 2721784
+relative duplicate exponent margin 1/5000
+dyadic exponent 5193/100000 typical coefficient 649/50000

@@ -1,0 +1,5 @@
+pool sizes 6 5 product labels 30
+X 9000 hits 682 overlap 22 disjoint 26 R 4130879458/2078638133 C 0 distinct large-prefix prime offsets 68
+X 12500 hits 945 overlap 30 disjoint 24 R -19437284808/2078638133 C 0 distinct large-prefix prime offsets 60
+X 20000 hits 1515 overlap 46 disjoint 46 R -15302005882/2078638133 C 0 distinct large-prefix prime offsets 39
+X 35000 hits 2651 overlap 88 disjoint 78 R -31975105626/2078638133 C 0 distinct large-prefix prime offsets 9

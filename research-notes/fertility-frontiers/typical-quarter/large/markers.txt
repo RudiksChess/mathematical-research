@@ -1,0 +1,21 @@
+prefix (4, 5, 1, 2, 3, 3, 6) H,D,E,T 18 101 345 10 offset 42
+prefix (7, 8, 6, 9, 10, 11, 11, 2, 2, 3, 3, 1, 4, 5, 5, 12) H,D,E,T 8811 65203 295228 612 offset 34416
+side unit (1, 2) 2 5
+side unit (1, 2, 3) 5 14
+side unit (1, 1, 2, 2, 3) 19 62
+side unit (3, 3, 1, 2, 4, 5) 11 47
+side unit (2, 1, 2, 1, 3, 4, 5) 13 62
+seed shapes ((((((),),),),),) (((((),),),),)
+1 shifts 4 2 bits 24 25 retained (3, 3)
+2 shifts 3 3 bits 53 54 retained (7, 7)
+3 shifts 3 2 bits 112 113 retained (15, 15)
+4 shifts 4 2 bits 230 231 retained -
+5 shifts 2 2 bits 465 466 retained -
+6 shifts 3 3 bits 937 938 retained -
+7 shifts 5 5 bits 1882 1883 retained -
+8 shifts 7 2 bits 3771 3772 retained -
+9 shifts 7 2 bits 7549 7550 retained -
+10 shifts 3 3 bits 15107 15108 retained -
+11 shifts 3 2 bits 30222 30223 retained -
+12 shifts 2 5 bits 60453 60454 retained -
+five-pool mass exponent 104489/2500000

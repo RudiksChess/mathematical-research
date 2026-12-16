@@ -20,6 +20,10 @@ $$
 
 The [transfer proof](transfer.md) together with the [inverse argument](../round10/abundance.md) reduces the question to **whether $U(y)=y^{1-o(1)}$ at all large scales**. A lower bound of order $y/\log^{100}y$ would suffice. A fixed power saving on any unbounded sequence would refute the conjecture. A positive answer does not require every prime to have every residue.
 
+## Large moduli and distinct branching
+
+The [review packet](large/README.md) proposes a typical coefficient of $0.01298$ and a necessary prefix range $b>p^{4/5}$ to carry exponent one. An [explicit prime witness](large/prime.txt) has $b>p^{0.969}$ and 16 large leaves surviving even deletion by unlabelled tree shape. The [finite minima](large/forks.md) address necessity at smaller branch thresholds. The [five-factor argument](large/five.md) and its [thinner variant](large/thin.md) leave two arithmetic estimates open. Run `bash large/verify.sh` for the new checks.
+
 ## Three-round audit
 
 The [audit and new results](audit/README.md) give a proposed typical coefficient of $0.01265$ by [conditioning on three previous lifts](audit/three.md). The $0.0111$ proof below survived internal review. A [separate counting argument](audit/sharp.md) shows that offsets admitting a witness with $H(Y)\le p^{3/5}$ cannot carry exponent one, even for trees of unrestricted branching depth. This puts the remaining problem beyond the square-root range used by the current placement step. The [minimum prefix counts](audit/prefix.txt) test this restriction through 65,536. Two algorithms agree on all 75,371 minimum counts through 4,096.

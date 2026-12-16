@@ -16,6 +16,10 @@ using Series = vector<Z>;
 struct Atom {
     Series series;
     int deficit, single, donor;
+#ifdef FORK_CENSUS
+    // Not part of the key. All updates precede use of this count bucket.
+    mutable int fork_min=0;
+#endif
     bool operator<(const Atom &o) const {
         if(series!=o.series) return series<o.series;
         return array<int,3>{deficit,single,donor} <
@@ -26,7 +30,32 @@ int N;
 long long products=0, evaluations=0;
 vector<set<Atom>> future;
 vector<const Atom*> ready;
-#ifdef PREFIX_CENSUS
+#ifdef FORK_CENSUS
+// Independent minima over all representatives of each residue.
+struct Minima {
+    uint16_t prefix=0, fork=0, root=0;
+    explicit operator bool() const { return prefix!=0; }
+};
+vector<vector<Minima>> residues;
+vector<const Atom*> children;
+int forkScore=0, rootScore=0;
+void score(){
+    // Drop every sibling group of equal counts, even if its codes differ.
+    // Count is series[0], not the bucket index (series[1]).
+    forkScore=rootScore=0;
+    int largest=0;
+    for(auto *a:children){
+        auto h=int(a->series[0]);
+        int n=0;
+        for(auto *b:children)n+=int(b->series[0])==h;
+        if(n!=1)continue;
+        forkScore=max(forkScore,a->fork_min);
+        rootScore=max(rootScore,min(largest,h));
+        largest=max(largest,h);
+    }
+    forkScore=max(forkScore,rootScore);
+}
+#elif defined(PREFIX_CENSUS)
 // Zero marks absence. At a hit H <= D/2, so 16 bits suffice through 65536.
 vector<vector<uint16_t>> residues;
 #else
@@ -58,9 +87,19 @@ void emit(Series a,int d,int defect,int unique){
     assert(h>=2*a[0] && h>=2*d && int(a.size())>=length(h));
     if(defect>levels(h)+1)return;
     a.resize(length(h));
-    future[h].insert({std::move(a),max(0,defect-1),unique,unique && !defect});
+    Atom candidate{std::move(a),max(0,defect-1),unique,unique && !defect};
+#ifdef FORK_CENSUS
+    candidate.fork_min=forkScore;
+    auto pos=future[h].insert(std::move(candidate)).first;
+    pos->fork_min=min(pos->fork_min,forkScore);
+#else
+    future[h].insert(std::move(candidate));
+#endif
 }
 void region(const Series &a,int m,int debt,int singles,int donors){
+#ifdef FORK_CENSUS
+    score();
+#endif
     ++products;
     const int D0=int(a[1]), H=int(a[0]);
     // s = 2*(number of singleton leaves) + 3*(number of doubled leaves).
@@ -92,7 +131,13 @@ void region(const Series &a,int m,int debt,int singles,int donors){
                 const bool hit=roots==1 && !cost && prime[D];
                 if(hit && second%D){
                     int x=int(second%D);
-#ifdef PREFIX_CENSUS
+#ifdef FORK_CENSUS
+                    auto &best=residues[D][x];
+                    if(!best)best={uint16_t(H),uint16_t(forkScore),uint16_t(rootScore)};
+                    best.prefix=min(best.prefix,uint16_t(H));
+                    best.fork=min(best.fork,uint16_t(forkScore));
+                    best.root=min(best.root,uint16_t(rootScore));
+#elif defined(PREFIX_CENSUS)
                     auto &best=residues[D][x];
                     if(best==0 || H<best)best=uint16_t(H);
 #else
@@ -132,7 +177,13 @@ void visit(const Series &a,int m,int debt,int singles,int donors,int last) {
         if(3*(a[0]*p[1]+2*a[1])>4*Z(N))break;
         if(3*(a[0]*p[1]+a[1]*p[0])>4*Z(N))continue;
         auto next=multiply(a,p,int(a.size()));
+#ifdef FORK_CENSUS
+        children.push_back(&atom);
+#endif
         visit(next,m+1,debt+atom.deficit,singles+atom.single,donors+atom.donor,i);
+#ifdef FORK_CENSUS
+        children.pop_back();
+#endif
     }
 }
 int main(int argc,char **argv){
@@ -154,13 +205,18 @@ int main(int argc,char **argv){
         if(h%16384==0)fprintf(stderr,"score %d, %zu atoms so far\n",h,ready.size());
         for(const auto &a:future[h]){
             if(h<=N/2) ready.push_back(&a);
+#ifdef FORK_CENSUS
+            children={&a};
+#endif
             visit(a.series,1,a.deficit,a.single,a.donor,int(ready.size())-1);
         }
         if(h>N/2) future[h].clear();
     }
     fprintf(stderr,"%zu retained atoms, %lld products, %lld evaluations\n",
             ready.size(),products,evaluations);
-#ifdef PREFIX_CENSUS
+#ifdef FORK_CENSUS
+    puts("prime,residue:min_prefix:min_fork:min_root");
+#elif defined(PREFIX_CENSUS)
     puts("prime,residue:minimum_prefix_count");
 #else
     puts("prime,attained");
@@ -170,7 +226,10 @@ int main(int argc,char **argv){
         bool space=false;
         for(int x=1;x<p;x++)if(residues[p][x]){
             printf("%s%d",space?" ":"",x);
-#ifdef PREFIX_CENSUS
+#ifdef FORK_CENSUS
+            auto best=residues[p][x];
+            printf(":%d:%d:%d",best.prefix,best.fork,best.root);
+#elif defined(PREFIX_CENSUS)
             printf(":%d",int(residues[p][x]));
 #endif
             space=true;

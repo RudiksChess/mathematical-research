@@ -1,0 +1,7 @@
+scale 10000000000000000
+sum of targets 28731030000000000
+finite codes 150349
+min initial slack 4149120110641
+arity tail bound 26390543
+minimum final slack 397763500720 in bin 33
+last bin slack 10182496329883

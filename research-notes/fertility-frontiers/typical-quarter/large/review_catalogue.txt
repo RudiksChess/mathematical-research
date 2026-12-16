@@ -1,0 +1,9 @@
+cutoff 2 codes 1 distinct charges and data 1
+cutoff 4 codes 5 distinct charges and data 5
+cutoff 8 codes 19 distinct charges and data 19
+cutoff 16 codes 84 distinct charges and data 84
+cutoff 32 codes 349 distinct charges and data 349
+cutoff 64 codes 1558 distinct charges and data 1516
+cutoff 128 codes 7025 distinct charges and data 6073
+cutoff 256 codes 32439 distinct charges and data 24857
+cutoff 512 codes 150349 distinct charges and data 104988
