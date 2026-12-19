@@ -1,0 +1,7 @@
+period 9704539845 units 3065610240 moduli 88 quadruples 20138
+covered 3046462063 uncovered 19148177 first missed unit 8923714801
+auxiliary 31 quadruples 44857 remain 97839
+auxiliary 37 quadruples 40716 remain 5230
+auxiliary 41 quadruples 40716 remain 437
+auxiliary 43 quadruples 40716 remain 28
+auxiliary 47 quadruples 36728 remain 0

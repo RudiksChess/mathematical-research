@@ -1,0 +1,35 @@
+X 65536 B 16384
+counts [('all', 333875), ('forks', 79864), ('trials', 2439)]
+keys 2429 trials after reduction 2431
+distinct normalized records 2429
+hits 389 pairs 389 rows 372 second moment 389
+offsets per occupied row [(1, 355), (2, 17)]
+largest row 67493
+12005 1345 length 17
+11070 24645 length 18
+X 131072 B 32768
+counts [('all', 899098), ('forks', 278455), ('trials', 24549)]
+keys 23610 trials after reduction 24463
+distinct normalized records 23610
+hits 3859 pairs 3859 rows 3168 second moment 3859
+offsets per occupied row [(1, 2563), (2, 530), (3, 67), (4, 5), (5, 3)]
+largest row 161879
+23874 57632 length 18
+24507 100433 length 19
+24657 121037 length 21
+23376 135741 length 19
+23069 136470 length 18
+X 262144 B 65536
+counts [('all', 2425085), ('forks', 926588), ('trials', 159385)]
+keys 139486 trials after reduction 158745
+distinct normalized records 139486
+hits 22675 pairs 22675 rows 13652 second moment 22675
+offsets per occupied row [(1, 7438), (2, 4111), (3, 1571), (4, 393), (5, 109), (6, 25), (7, 5)]
+largest row 345329
+48126 42717 length 22
+47206 60849 length 22
+46482 79660 length 22
+44702 131724 length 21
+43726 205598 length 24
+42375 266683 length 26
+41703 283316 length 24
