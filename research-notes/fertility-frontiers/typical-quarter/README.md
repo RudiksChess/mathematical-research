@@ -20,6 +20,10 @@ $$
 
 The [transfer proof](transfer.md) together with the [inverse argument](../round10/abundance.md) reduces the question to **whether $U(y)=y^{1-o(1)}$ at all large scales**. A lower bound of order $y/\log^{100}y$ would suffice. A fixed power saving on any unbounded sequence would refute the conjecture. A positive answer does not require every prime to have every residue.
 
+## Latest branching and typical-row drafts
+
+The [new research packet](frontiers/) proposes a necessary prefix threshold of $5/6$ and a typical coefficient of $0.01426$. The [mixed-tree experiment](frontiers/mixed.md) finds seven offsets at one prime above the threshold and gives an upper bound for that entire construction. The [every-prime draft](frontiers/cover.md) raises the polynomial degree to five. These are working arguments with separate computational checks.
+
 ## Large moduli and distinct branching
 
 The [review packet](large/README.md) proposes a typical coefficient of $0.01298$ and a necessary prefix range $b>p^{4/5}$ to carry exponent one. An [explicit prime witness](large/prime.txt) has $b>p^{0.969}$ and 16 large leaves surviving even deletion by unlabelled tree shape. The [finite minima](large/forks.md) address necessity at smaller branch thresholds. The [five-factor argument](large/five.md) and its [thinner variant](large/thin.md) leave two arithmetic estimates open. The [arithmetic projection approach](large/projections/README.md) bypasses the collision estimate for a smaller target exponent. Its [remaining test](large/projections/sieve.md) concerns prime placement.

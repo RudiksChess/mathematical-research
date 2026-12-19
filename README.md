@@ -23,6 +23,8 @@ I work on combinatorics, mathematical logic and verified algorithms. This reposi
 
 ## Research workspace
 
+The [latest branching and typical-row drafts](research-notes/fertility-frontiers/typical-quarter/frontiers/) include a proposed five-sixths obstruction, a mixed-tree census and a finite degree-five cover for every sufficiently large prime. The typical quarter remains open.
+
 The [multiplicity and growth draft](research-notes/fertility-frontiers/typical-quarter/next/) studies the effect of growing multiplicity. The [literature review](literature/where-to-go-next.md) gives proposed improvements and a new [intermediate-capacity question](literature/capacity-fibers.md).
 
 The [typical quarter conjecture](research-notes/fertility-frontiers/typical-quarter/) remains open. The sharp-quarter preprint establishes the extremal limits over the primes. The [high-frequency investigation](research-notes/fertility-frontiers/typical-quarter/large/high/) concerns a possible route to typical behavior.

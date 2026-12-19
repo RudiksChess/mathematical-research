@@ -1,0 +1,42 @@
+Running letters
+sigma 46/31 Z bounds in trillionths 821587085475 821587105403
+Largest order bounds in millionths [(2, 996051), (3, 994888), (5, 751072), (7, 537911), (11, 344536)]
+Thousandth lower bounds at 2,3 996 994
+Entropy ratio lower bound in thousandths 215884
+All conditional shift means exceed three
+Running schedule
+orders governed by position [3]
+positive third-bin exponents in millionths (rounded up) [(4, 22666)]
+smallest earliest-lift margin in billionths (rounded down) 1030
+count budget in millionths (rounded up) 2693943
+relative duplicate exponent margin 7/50000
+dyadic exponent 2853/50000 typical coefficient 713/50000
+Running wordcheck
+Distinct one-step polynomials with four direct coefficients 270
+All twelve positive modes checked at minimum padding
+Four successive steps, length 56 H 1853302824 T 2346
+Removing the side exclusion produces the predicted collision
+Running sieve
+Lower bound on L in millionths 1684105
+Upper bound on J in millionths 1125030
+Lower bound on margin in millionths 277
+Running middle
+1 2 2
+2 4 4
+3 8 8
+4 16 16
+5 32 32
+6 64 64
+7 128 128
+8 256 256
+Probe primes 23 distinct scalar outputs 4
+Running six
+prefix 423/500 mean 1269/1000000
+5 band 59/200 start slack 288683/2000000 end slack 423/400000
+6 band 31/200 start slack 947/400000 end slack 269/1000000
+CRT tests 4096
+Branching certificates and samples reproduced
+All five-factor residue checks passed
+First missed class checked directly, all 30 auxiliary lifts covered
+Directly verified offsets: 3420 longest prefix: 495
+All frontier checks passed

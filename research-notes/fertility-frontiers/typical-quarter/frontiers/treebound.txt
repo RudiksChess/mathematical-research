@@ -1,0 +1,6 @@
+scale 10000000000000000
+sum targets 39324497720000000
+finite codes 150349
+min initial slack 10673286402289
+arity tail per bin 20835132533
+minimum induction slack 467022455595
