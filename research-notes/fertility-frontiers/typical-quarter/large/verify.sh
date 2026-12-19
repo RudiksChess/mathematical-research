@@ -6,6 +6,7 @@ for check in review patterns upper review_catalogue arithmetic markers prime fiv
     python3 -B "$check.py" | diff -u "$check.txt" -
     echo "$check passed"
 done
+bash high/verify.sh "${1:-}"
 if [[ "${1:-}" == --full ]]; then
     tmp=$(mktemp -d)
     trap 'rm -rf "$tmp"' EXIT

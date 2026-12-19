@@ -1,0 +1,8 @@
+floor for 5 19078983 in units of 1e-8
+cutoff for 5 19799460 in units of 1e-8
+cutoff for 4 51391685 in units of 1e-8
+extra saving for 4 1328252 in units of 1e-8
+box cutoff for 5 17488144 in units of 1e-8
+exceptional saving for 5 660585 in units of 1e-8
+factored phase checks including passive off-diagonal 160
+primitive packing cases 64

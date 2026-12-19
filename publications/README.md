@@ -1,12 +1,20 @@
 # Preprints and publications
 
-The two archived preprints are by Rudik Rompich and were released on 14 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [BibTeX for both papers](../docs/rompich.bib) · [arXiv checklist](arxiv.md)
+Rudik Rompich · Universidad del Valle de Guatemala · [ORCID](https://orcid.org/0009-0000-0506-5493)
 
-## Working draft for review
+Four open preprints on Zenodo under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [BibTeX](../docs/rompich.bib) · [Verification guide](verification.md) · [Release hashes](zenodo-sha256.txt) · [arXiv checklist](arxiv.md)
 
-[Prime and composite rows in the joint stack-sorting spectrum](prime-rows/) · [PDF, 9 pages](prime-rows/main.pdf) · [LaTeX](prime-rows/main.tex)
+## The sharp quarter for prime rows of joint stack-sorting fertility
 
-The draft studies how fixing the hare count restricts the tortoise count. The main argument and the generating-function consequences await external review.
+[Zenodo](https://doi.org/10.5281/zenodo.25266600) · [PDF, 10 pages](../research-notes/fertility-frontiers/quarter/main.pdf) · [LaTeX](../research-notes/fertility-frontiers/quarter/main.tex) · [Lean](../formalizations/prime-quarter/full/RESULTS.md)
+
+Both normalized prime-row limsups equal $1/4$. The matching second term and simultaneous dyadic lower bound have written proofs. The density-one question remains open.
+
+## Prime and composite rows in the joint stack-sorting spectrum
+
+[Zenodo](https://doi.org/10.5281/zenodo.25266561) · [PDF, 9 pages](prime-rows/main.pdf) · [LaTeX](prime-rows/main.tex) · [Lean](../formalizations/prime-quarter/Rows.lean)
+
+For indices at least two, the row of attainable tortoise counts is finite exactly at primes. A composite row contains all sufficiently large counts. The growth and generating function arguments are written proofs.
 
 ## Joint stack-sorting fertilities of double-occurrence words
 

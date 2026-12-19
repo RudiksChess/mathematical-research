@@ -1,0 +1,5 @@
+normalized prefixes through length four 82
+donors tested with complete strict polynomials 21
+T-prefix negative control (3, 2, 1, 4, 4)
+H,T on prefix, donor, twist (1, 0) (5, 1) (5, 0)
+forward histogram profiles 79

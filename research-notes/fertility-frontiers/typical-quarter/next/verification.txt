@@ -1,0 +1,30 @@
+Inverse counting and common prime OK
+7 positive words, 49 ordered pairs, six wrap depths
+All direct checks passed.
+Directly verified offsets: 2127 longest prefix: 487
+Odd residue cover OK
+Finite trees by state [36191, 24542, 17323, 14255, 11796, 9873, 8353, 7119, 6107, 5242, 4488, 3850, 3326, 2901, 2535, 2227]
+Total finite trees 160128
+Lower rebates, millionths [973337, 653881, 221514, 126728, 79607, 52717, 36142, 25391, 18171, 13171, 9639, 7119, 5312, 4006, 3042, 2325]
+Iteration 5 donor mass floor in millionths 1156554
+Iteration 10 donor mass floor in millionths 1174174
+Iteration 15 donor mass floor in millionths 1180177
+Iteration 20 donor mass floor in millionths 1184337
+Iteration 25 donor mass floor in millionths 1188519
+Iteration 30 donor mass floor in millionths 1194134
+Iteration 35 donor mass floor in millionths 1204734
+Iteration 40 donor mass floor in millionths 1242393
+Iteration 45 donor mass floor in millionths 92252928
+Iteration 46 donor mass floor in millionths 3251591091293412304756902
+Independent direct word checks 568
+quiet = False weight sum 1.3636663290869764 paths checked 16
+quiet = True weight sum 1.2584806487943498 paths checked 16
+H 3919 T 3919 length 90 k,i,j 35 25 4
+H 4139 T 3919 length 98 k,i,j 35 25 8
+H 4909 T 3919 length 126 k,i,j 35 25 22
+H 3919 T 4139 length 86 k,i,j 36 26 2
+H 4139 T 4139 length 94 k,i,j 36 26 6
+H 4909 T 4139 length 122 k,i,j 36 26 20
+H 3919 T 4909 length 86 k,i,j 50 12 2
+H 4139 T 4909 length 94 k,i,j 50 12 6
+H 4909 T 4909 length 122 k,i,j 50 12 20

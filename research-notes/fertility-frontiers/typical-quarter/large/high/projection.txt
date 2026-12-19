@@ -1,0 +1,8 @@
+mixed inequality fails in characteristic 2 with intercepts (0, 0)
+mixed inequality fails in characteristic 3 with intercepts (0, 0, 0)
+prime 5 graphs checked 3125 undilated failures 0
+prime 7 graphs checked 16807 undilated failures 2737
+six-slope exponent 82/143
+conditional mass exponent for alpha 0.05192 389459/16250000
+conditional mass exponent for alpha 0.0298 983549/71500000
+conditional mass exponent for alpha 0.00372 613893/357500000
