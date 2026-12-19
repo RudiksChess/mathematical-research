@@ -1,0 +1,7 @@
+prime 1 quartets 20138 minimum and maximum number of lifts covered 0 0
+prime 31 quartets 44857 minimum and maximum number of lifts covered 29 29
+prime 37 quartets 40716 minimum and maximum number of lifts covered 34 35
+prime 41 quartets 40716 minimum and maximum number of lifts covered 38 39
+prime 43 quartets 40716 minimum and maximum number of lifts covered 40 41
+prime 47 quartets 36728 minimum and maximum number of lifts covered 46 46
+All 1288 final extensions verified by individual inversions
