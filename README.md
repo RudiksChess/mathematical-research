@@ -23,6 +23,8 @@ I work on combinatorics, mathematical logic and verified algorithms. This reposi
 
 ## Research workspace
 
+The [multiplicity and growth draft](research-notes/fertility-frontiers/typical-quarter/next/) studies the effect of growing multiplicity. The [literature review](literature/where-to-go-next.md) gives proposed improvements and a new [intermediate-capacity question](literature/capacity-fibers.md).
+
 The [typical quarter conjecture](research-notes/fertility-frontiers/typical-quarter/) remains open. The sharp-quarter preprint establishes the extremal limits over the primes. The [high-frequency investigation](research-notes/fertility-frontiers/typical-quarter/large/high/) concerns a possible route to typical behavior.
 
 The [stack-sorting review packet](research-notes/fertility-frontiers/round5/) includes a Lean proof of the full diagonal progression $283+130j$. The classification is now checked in [Rows.lean](formalizations/prime-quarter/Rows.lean). The arguments about large products and witness length await independent review.

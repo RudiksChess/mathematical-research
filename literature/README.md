@@ -5,3 +5,7 @@
 - Olivia Chen, Michael Luo and Jerry Zhang, [A Disproof of Two Conjectures on Stack-Sorting Maps for Words](https://link.springer.com/article/10.1007/s00026-025-00791-w). The conjectures concern the number of iterations needed to sort a word. Fertility counts inputs giving a particular output after one pass.
 
 [Detailed literature screen and limits](https://github.com/RudiksChess/stack-sorting-fertility/blob/main/RESEARCH.md)
+
+## Research directions
+
+The [frontier review](where-to-go-next.md) compares the latest drafts with the literature. The [intermediate-capacity argument](capacity-fibers.md) has a [finite verification script](check_frontiers.py). Both notes are drafts.
