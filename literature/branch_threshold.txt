@@ -1,0 +1,18 @@
+r 7 p 5 missing regular targets [(1, 0), (1, 4), (2, 1), (2, 2), (3, 1), (3, 2), (4, 0), (4, 4)]
+r 7 p 7 missing regular targets [(3, 6), (4, 6)]
+r 8 p 5 missing regular targets [(1, 0), (1, 4), (2, 2), (3, 2), (4, 0), (4, 4)]
+r 8 p 7 missing regular targets []
+r 11 p 5 missing regular targets []
+r 11 p 7 missing regular targets []
+r 7 full regular coverage at 27 primes from 11 to 127
+Independent first-pair check, counts by sufficient length [(4, 11), (5, 14), (6, 1), (7, 1)]
+r 7 budget 3 minimum shared choices 1
+r 8 budget 1 minimum shared choices 1
+r 11 budget 0 minimum shared choices 1
+r 10 mod 25 target (1, 10) possible j [1, 2, 3, 4, 5, 6, 7, 8, 9]
+r 7 mod 25 target (2, 11) possible j [1, 3, 4, 5, 6]
+r 7 mod 7 target (3, 1) possible j [0, 2, 3, 4, 5, 6, 7]
+r 6 mod 25 target (1, 1) possible j [0, 2, 5]
+r 6 mod 7 target (1, 5) possible j [1, 2, 3, 4, 5, 6]
+r 6 mod 169 target (1, 17) possible j [0, 1, 3, 4, 6]
+Direct word checks passed for all 8 switch settings

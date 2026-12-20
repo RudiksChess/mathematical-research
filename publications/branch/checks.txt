@@ -1,0 +1,18 @@
+r 10 m 25 target (1, 10) corrections [1, 2, 3, 4, 5, 6, 7, 8, 9]
+r 7 m 25 target (2, 11) corrections [1, 3, 4, 5, 6]
+r 7 m 7 target (3, 1) corrections [0, 2, 3, 4, 5, 6, 7]
+r 6 m 25 target (1, 1) corrections [0, 2, 5]
+r 6 m 7 target (1, 5) corrections [1, 2, 3, 4, 5, 6]
+r 6 m 169 target (1, 17) corrections [0, 1, 3, 4, 6]
+Missing regular pairs 7 5 [(1, 0), (1, 4), (2, 1), (2, 2), (3, 1), (3, 2), (4, 0), (4, 4)]
+Missing regular pairs 7 7 [(3, 6), (4, 6)]
+r 7 c 3 worst surviving choice count 1
+Missing regular pairs 8 5 [(1, 0), (1, 4), (2, 2), (3, 2), (4, 0), (4, 4)]
+Missing regular pairs 8 7 []
+r 8 c 1 worst surviving choice count 1
+Missing regular pairs 11 5 []
+Missing regular pairs 11 7 []
+r 11 c 0 worst surviving choice count 1
+six factors with product 2 cover all sums mod 11
+six factors with product 2 cover all sums mod 13
+product-one regular triples, primes tested 91 smallest 2|A|-p 5

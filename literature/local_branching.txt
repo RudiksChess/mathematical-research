@@ -1,0 +1,19 @@
+Direct inverse recursion: 12 donors, orders 0 through 6
+Pole coefficients by exact interpolation: orders 2 through 8
+Joined and padded word: length 16 h 99 p 1193 offset 839
+11 donors, prime 5 full-rank targets 20
+11 donors, prime 7 full-rank targets 42
+11 donors, prime 11 full-rank targets 110
+11 donors, prime 13 full-rank targets 156
+mod 25, 10 donors, targets 468 / 500
+mod 25, 11 donors, targets 500 / 500
+Five inverse pairs including one regular pair: 89 primes 17 through 500
+Two free columns lift every next digit at 5, 7, 11, 13
+11-branch witness by joins and direct inverse recursion, length 448 h 113929939008990351 p 36782753232731927851 E 5995848244954836912481
+mod 25 triple (1, 1, 6) offset 259468019532672768 order certificate base 11
+p k r 7 2 5 targets 30 / 42 min 0 max 480
+p k r 11 2 5 targets 98 / 110 min 0 max 3536
+p k r 11 3 7 targets 1192 / 1210 min 0 max 33397
+p k r 31 2 5 targets 930 / 930 min 19760 max 32320
+p k r 17 3 7 targets 4624 / 4624 min 26040 max 109242
+Composite donor pairs with shared factors 158256 compatible 13340

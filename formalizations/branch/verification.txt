@@ -1,0 +1,88 @@
+Lean (version 4.29.0, arm64-apple-darwin24.6.0, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)
+Checking Core
+Checking Lift
+Checking Global
+Checking Normalization
+Checking Padding
+Checking Graph
+Checking Energy
+Checking Moment
+Checking Amplify
+Checking Count
+Checking Margin
+Checking Represent
+Checking Lower
+Checking Finite
+Checking Threshold
+Checking MainBranch
+Checking Higher
+Checking Fiber
+Branch.expanded (r c : ℕ) :
+  (∀ (m : ℕ),
+      1 < m →
+        m.Coprime 6 →
+          ∀ (H v : ZMod m),
+            IsUnit H →
+              ∃ j ≤ c,
+                j ≤ r ∧
+                  ∃ xs,
+                    xs.length = r ∧
+                      ↑xs.prod = H ∧ (List.map (fun x => (↑x ^ 2 + 2 - 3 * ↑x⁻¹ ^ 2) * 48⁻¹) xs).sum + 2 * ↑j = v) ↔
+    (if c = 0 then 11 else if c ≤ 2 then 8 else 7) ≤ r
+def Branch.RawUniversal : ℕ → ℕ → Prop :=
+fun r c =>
+  ∀ (m : ℕ),
+    1 < m →
+      m.Coprime 6 →
+        ∀ (H d e : ZMod m),
+          IsUnit H →
+            ∃ j s,
+              j ≤ c ∧
+                j ≤ r ∧
+                  2 ≤ s ∧
+                    ∃ xs,
+                      xs.length = r ∧
+                        (∀ x ∈ xs, ∃ q, 9 ≤ q ∧ Odd q ∧ ↑q = ↑x) ∧
+                          (Branch.Padding.padded xs j s).h = H ∧
+                            (Branch.Padding.padded xs j s).d = d ∧ (Branch.Padding.padded xs j s).e = e
+Branch.raw_classification (r c : ℕ) : Branch.RawUniversal r c ↔ (if c = 0 then 11 else if c ≤ 2 then 8 else 7) ≤ r
+Branch.Higher.no_order_five : ¬Branch.Higher.Generated Branch.Higher.forbidden
+Branch.Higher.fiber (a b c d e f g : Branch.Higher.R) (ha : IsUnit a)
+  (hf : Branch.Higher.Generated { a := a, b := b, c := c, d := d, e := e, f := f })
+  (hg : Branch.Higher.Generated { a := a, b := b, c := c, d := d, e := e, f := g }) : 5 * f = 5 * g
+'Branch.large_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Branch.universal_iff_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Branch.expanded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Branch.goodEight._native.native_decide.ax_1_1,
+ Branch.goodEleven._native.native_decide.ax_1_1,
+ Branch.goodSeven._native.native_decide.ax_1_1,
+ Branch.noSeven._native.native_decide.ax_1_1,
+ Branch.noSix._native.native_decide.ax_1_1,
+ Branch.noTen._native.native_decide.ax_1_2,
+ Branch.FiniteCheck.checked._native.native_decide.ax_1_1]
+'Branch.rompich_branch_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Branch.goodEight._native.native_decide.ax_1_1,
+ Branch.goodEleven._native.native_decide.ax_1_1,
+ Branch.goodSeven._native.native_decide.ax_1_1,
+ Branch.noSeven._native.native_decide.ax_1_1,
+ Branch.noSix._native.native_decide.ax_1_1,
+ Branch.noTen._native.native_decide.ax_1_2,
+ Branch.FiniteCheck.checked._native.native_decide.ax_1_1]
+'Branch.raw_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Branch.goodEight._native.native_decide.ax_1_1,
+ Branch.goodEleven._native.native_decide.ax_1_1,
+ Branch.goodSeven._native.native_decide.ax_1_1,
+ Branch.noSeven._native.native_decide.ax_1_1,
+ Branch.noSix._native.native_decide.ax_1_1,
+ Branch.noTen._native.native_decide.ax_1_2,
+ Branch.FiniteCheck.checked._native.native_decide.ax_1_1]
+'Branch.Higher.no_order_five' depends on axioms: [propext, Quot.sound]
+'Branch.Higher.fiber' depends on axioms: [propext, Quot.sound]
+Axiom audit passed for all seven declarations.
+All three Python transcripts match.
