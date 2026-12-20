@@ -1,0 +1,10 @@
+relative collision slack 119/500000 mass slack 39747/10000000000
+digits 1 recovered records 22
+digits 2 recovered records 40
+digits 3 recovered records 72
+digits 4 recovered records 128
+digits 5 recovered records 224
+digits 6 recovered records 384
+digits 7 recovered records 640
+digits 8 recovered records 1024
+digits 9 recovered records 1536

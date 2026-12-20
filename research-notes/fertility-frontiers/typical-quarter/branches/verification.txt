@@ -1,0 +1,10 @@
+cube passed
+depth passed
+plant passed
+frequencies passed
+middle passed
+sieve passed
+inventory_audit passed
+inventory passed
+typical passed
+Lean arithmetic and axiom checks passed

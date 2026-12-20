@@ -1,0 +1,10 @@
+period 9704539845 units 3065610240 moduli 88 quadruples 20138
+covered 3046462063 uncovered 19148177 first missed unit 8923714801
+auxiliary 31 quadruples 44857 remain 97839
+Start 97839
+base 9704539845 auxiliary 1 patterns 63640 left 13715
+base 9704539845 auxiliary 31 patterns 335475 left 39
+base 29113619535 auxiliary 1 patterns 92983 left 51
+base 29113619535 auxiliary 31 patterns 460815 left 1
+base 145568097675 auxiliary 1 patterns 168056 left 0
+Directly verified offsets: 3584 longest prefix: 487

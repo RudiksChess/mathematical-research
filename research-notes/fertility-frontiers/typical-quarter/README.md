@@ -20,7 +20,11 @@ $$
 
 The [transfer proof](transfer.md) together with the [inverse argument](../round10/abundance.md) reduces the question to **whether $U(y)=y^{1-o(1)}$ at all large scales**. A lower bound of order $y/\log^{100}y$ would suffice. A fixed power saving on any unbounded sequence would refute the conjecture. A positive answer does not require every prime to have every residue.
 
-## Latest branching and typical-row drafts
+## Large side branches and arithmetic records
+
+The [latest research drafts](branches/) raise the proposed prefix threshold to $11/13$ and the proposed typical coefficient to $0.01577$. The [independent choices construction](branches/cube.md) gives 53,248 distinct offsets at one certified prime. The [new counting argument](branches/inventory.md) limits the contribution of large subtrees with few distinct series, even inside unrestricted trees.
+
+## Earlier branching and typical-row drafts
 
 The [new research packet](frontiers/) proposes a necessary prefix threshold of $5/6$ and a typical coefficient of $0.01426$. The [mixed-tree experiment](frontiers/mixed.md) finds seven offsets at one prime above the threshold and gives an upper bound for that entire construction. The [every-prime draft](frontiers/cover.md) raises the polynomial degree to five. These are working arguments with separate computational checks.
 

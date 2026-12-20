@@ -1,0 +1,7 @@
+prefix 2121/2500 mean 14847/12500000
+5 band 293/1000 start slack 3582849/25000000 end slack 4949/5000000
+6 band 19/125 start slack 15429/25000000 end slack 9847/12500000
+shared cutoff 5 1 .133 margin 4529/5000000
+shared cutoff 6 1 .132 margin 5087/12500000
+shared cutoff 6 2 .273 margin 10087/12500000
+local phase checks 5936
