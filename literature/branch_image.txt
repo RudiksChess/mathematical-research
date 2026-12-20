@@ -1,0 +1,26 @@
+Donors [253, 257, 9] rows [[3, 21, 21], [23, 5, 2], [15, 15, 17]] det mod 5 4
+Distinct ordinary records 62500 max length 147
+Padding by 25 gives exactly five distinct lifts per attainable prefix.
+Budget 0 attainable 7812500 out of 195312500
+Budget 1 attainable 15625000 out of 195312500
+Budget 2 attainable 23437500 out of 195312500
+Budget 3 attainable 31250000 out of 195312500
+Budget 4 attainable 39062500 out of 195312500
+Translation for five matched choices [10, 10, 10]
+r 1 coset sizes for 1 to 4 translates [100, 200, 300, 400]
+r 2 coset sizes for 1 to 4 translates [725, 1450, 2175, 2900]
+r 3 coset sizes for 1 to 4 translates [2600, 3950, 5300, 6650]
+r 4 coset sizes for 1 to 4 translates [5725, 7700, 9675, 11650]
+r 5 coset sizes for 1 to 4 translates [10100, 12700, 15300, 17900]
+r 6 coset sizes for 1 to 4 translates [15675, 18750, 21725, 24600]
+r 7 coset sizes for 1 to 4 translates [22050, 25250, 28350, 31350]
+r 8 coset sizes for 1 to 4 translates [28425, 31750, 34975, 38100]
+r 9 coset sizes for 1 to 4 translates [34800, 38250, 41600, 44850]
+r 10 coset sizes for 1 to 4 translates [41165, 44715, 48155, 51485]
+r 11 coset sizes for 1 to 4 translates [47350, 50650, 53650, 56350]
+r 12 coset sizes for 1 to 4 translates [52850, 55400, 57650, 59600]
+r 13 coset sizes for 1 to 4 translates [57100, 58900, 60400, 61600]
+r 14 coset sizes for 1 to 4 translates [60100, 61150, 61900, 62350]
+r 15 coset sizes for 1 to 4 translates [61860, 62230, 62420, 62490]
+Missing records in A=0 at length 15 [(3, 15, 15, 1), (3, 15, 15, 6), (3, 15, 15, 11), (3, 15, 15, 16), (3, 15, 15, 21), (22, 15, 15, 1), (22, 15, 15, 6), (22, 15, 15, 11), (22, 15, 15, 16), (22, 15, 15, 21)]
+r 16 coset sizes for 1 to 4 translates [62500, 62500, 62500, 62500]

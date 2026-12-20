@@ -1,0 +1,3 @@
+CRT and second-coefficient switches 49 targets, D 33426748355
+Direct closure length 60 T 1 middle 182752950 linear 2330729226
+Distinct scalars from 16 test histories 16

@@ -9,3 +9,11 @@
 ## Research directions
 
 The [frontier review](where-to-go-next.md) compares the latest drafts with the literature. The [intermediate-capacity argument](capacity-fibers.md) has a [finite verification script](check_frontiers.py). Both notes are drafts.
+
+The [class spread test](typical-class-spread.md) gives a sufficient large-sieve estimate for prime hits and a [reproducible census](class_spread.py) for mixed trees. The typical quarter remains open.
+
+[Prescribing cut coefficients on almost every prime row](local-branching.md) gives an eleven-donor threshold for the standard family, a fixed-order character sum argument, and two prime-row transfers. See the [exact finite checks](local_branching.txt).
+
+[Sharp branch thresholds](branch-threshold.md) gives the [Lean-verified arithmetic classification](../formalizations/branch/README.md) of 11, 8 and 7 branches by the number of available matched operations. The [finite certificate](branch_threshold.py) includes a counterexample to six branches at modulus 29,575.
+
+The [falsification report](branch-referee.md) gives a second proof strategy and a squarefree variant. See the [prior work comparison](branch-priority.md) for limits on novelty. The [higher-order study](branch-higher.md) includes candidate results for four and five coefficients and a [Lean proof of the algebraic obstruction](../formalizations/branch/Higher.lean) at six coefficients. The [exact image modulo 25](branch-image.md) describes which six-coefficient tuples occur and gives the sharp local threshold of sixteen branches.

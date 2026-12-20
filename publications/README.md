@@ -2,7 +2,13 @@
 
 Rudik Rompich · Universidad del Valle de Guatemala · [ORCID](https://orcid.org/0009-0000-0506-5493)
 
-Four open preprints on Zenodo under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [BibTeX](../docs/rompich.bib) · [Verification guide](verification.md) · [Release hashes](zenodo-sha256.txt) · [arXiv checklist](arxiv.md)
+Five open preprints on Zenodo under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [BibTeX](../docs/rompich.bib) · [Verification guide](verification.md) · [Release hashes](zenodo-sha256.txt) · [arXiv checklist](arxiv.md)
+
+## Sharp thresholds for a product and a Laurent sum modulo m
+
+[Zenodo v1.0](https://doi.org/10.5281/zenodo.25434745) · [PDF, 4 pages](branch/main.pdf) · [LaTeX](branch/main.tex) · [Lean](../formalizations/branch/) · [Archive](branch/sources.zip)
+
+How many units can prescribe both a product and a Laurent sum? The sharp length falls from eleven to eight and then to seven as the correction budget grows. One correction count must work across all prime powers.
 
 ## The sharp quarter for prime rows of joint stack-sorting fertility
 

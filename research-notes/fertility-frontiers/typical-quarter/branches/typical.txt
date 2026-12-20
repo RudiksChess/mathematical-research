@@ -1,0 +1,15 @@
+Donor types 5212
+sigma 53/34 Z bounds in trillionths 760599091089 760599118070
+Largest order bounds in millionths [(2, 994792), (3, 994754), (5, 940073), (7, 657950), (11, 417489)]
+Thousandth lower bounds at 2,3 994 994
+Entropy ratio lower bound in thousandths 144126
+All conditional shift means exceed three
+orders governed by position [3]
+positive third-bin exponents in millionths (rounded up) [(4, 22666)]
+smallest earliest-lift margin in billionths (rounded down) 1030
+count budget in millionths (rounded up) 2661539
+relative duplicate exponent margin 3/12500
+dyadic exponent 63087/1000000 typical coefficient 1577/100000
+Decoded 5212 branches, modular order checks 182420 joined words 57
+Excluded roots reproduced
+Coprime branch pairs 100

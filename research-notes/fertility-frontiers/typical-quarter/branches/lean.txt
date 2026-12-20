@@ -1,0 +1,3 @@
+'Typical.Cube.difference' depends on axioms: [propext, Quot.sound]
+'Typical.Cube.two_changes' depends on axioms: [propext, Quot.sound]
+'Typical.Cube.recover' depends on axioms: [propext, Classical.choice, Quot.sound]

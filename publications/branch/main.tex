@@ -1,0 +1,164 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1.08in,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{143B56}
+\usepackage[colorlinks=true,allcolors=ink,pdftitle={Sharp thresholds for a product and a Laurent sum modulo m},pdfauthor={Rudik Rompich}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Rudik Rompich}
+\fancyhead[R]{\small\color{ink}Sharp thresholds for a product and a Laurent sum}
+\fancyfoot[C]{\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\U}{U_m}
+\newcommand{\ep}{\mathrm e_p}
+\setlength{\parskip}{3pt}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\textsc{\color{ink}Research draft for review}}\\[12pt]
+{\LARGE\bfseries\color{ink} Sharp thresholds for a product\\[3pt] and a Laurent sum modulo \(m\)}\\[11pt]
+{\large Rudik Rompich}\\[3pt]
+\href{mailto:rom19857@uvg.edu.gt}{\small\texttt{rom19857@uvg.edu.gt}}
+\end{center}
+\begin{abstract}
+We determine how many units are needed to prescribe their product and the sum of a fixed Laurent polynomial over every residue ring of modulus coprime to six. Allowing a bounded correction to the sum reduces the sharp length from eleven to eight and then to seven. The obstruction at six factors comes from three locally solvable problems whose correction counts are incompatible. The proof uses two fourth moments, lifting and finite enumeration. We give an equivalent formulation for three coefficients of a family of formal series.
+\end{abstract}
+
+\section{The covering problem}
+Let \(m>1\), \(\gcd(m,6)=1\), \(D_m=\Z/m\Z\) and \(\U=D_m^\times\). Define
+\[
+ V(x)=\frac{x^2+2-3x^{-2}}{48}\qquad(x\in\U).
+\]
+For a nonnegative integer \(c\), let \(R(c)\) be the least length \(r\) for which every such \(m\) and every \((H,v)\in\U\times D_m\) admit a solution to
+\begin{equation}\label{goal}
+ \prod_{i=1}^r x_i=H,\qquad \sum_{i=1}^r V(x_i)+2j=v,
+ \qquad 0\le j\le\min(c,r).
+\end{equation}
+The \(x_i\) are units and may repeat. The same integer \(j\) applies at every prime power dividing \(m\). As \(V(1)=0\), a solution extends to any greater length.
+\begin{theorem}\label{main}
+The sharp lengths are
+\[
+ R(0)=11,\qquad R(1)=R(2)=8,\qquad R(c)=7\quad(c\ge3).
+\]
+\end{theorem}
+
+Balanced factorisations \cite{kv} and simultaneous prescriptions of a sum and a product \cite{zs} concern ordinary sums over fields. Here a Laurent sum arises from multiplying truncated series. Section~\ref{series} explains this origin and the correction \(2j\).
+
+The difficulty with combining local solutions already appears for \(m=29\,575\). At length six the target \((1,14\,551)\) is attainable separately modulo \(25\), \(7\) and \(169\). Each local problem admits several correction counts. No count works for all three.
+
+\newpage
+\section{Local calculations and lower bounds}
+For a target \((H,v)\), list all \(0\le j\le r\) satisfying \eqref{goal} before the budget cap. Start with \(T_0=\{(1,0)\}\) and iterate
+\[
+ T_{i+1}=\{(hx,s+V(x)):(h,s)\in T_i,\ x\in\U\}.
+\]
+By induction, \(j\) occurs precisely when \((H,v-2j)\in T_r\). The complete lists below include singular solutions.
+\begin{center}
+\begin{tabular}{rrcl}
+\toprule
+$r$ & $m$ & $(H,v)$ & Admissible $j$\\
+\midrule
+10&25&$(1,10)$&$1,\ldots,9$\\
+7&25&$(2,11)$&$1,3,4,5,6$\\
+7&7&$(3,1)$&$0,2,3,4,5,6,7$\\
+6&25&$(1,1)$&$0,2,5$\\
+6&7&$(1,5)$&$1,2,3,4,5,6$\\
+6&169&$(1,17)$&$0,1,3,4,6$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first row rules out ten factors at budget zero. The next two are the reductions of \((52,36)\) modulo the factors of \(175\). Their intersection starts at three. The last three give the obstruction on page one. Monotonicity in length proves all lower bounds.
+
+\paragraph{Lifting.}
+Set \(w(x)=x^2+3x^{-2}\). Call a tuple regular modulo \(p\) if two entries have distinct \(w\)-values. Multiplying column \(i\) of the product and sum Jacobian by \(x_i\) and dividing the product row by \(H\) gives \((1,w(x_i)/24)^t\). Thus regularity gives rank two. For fixed \(j\), replacing \(x_i\) by \(x_i+p^t b_i\) changes the output modulo \(p^{t+1}\) by \(p^t\) times the Jacobian applied to \(b\), for \(t\ge1\). Two independent columns therefore solve for any two next digits. Induction lifts to every target above the given pair.
+
+This also gives a short way to verify the table. Enumerate multisets of absolute representatives \(1,\ldots,(p-1)/2\), choosing the sign of the product \(P\) to match \(H\bmod p\) whenever possible. Both \(V\) and \(w\) are even. For a singular tuple with common slope parameter \(w_0\), each lift \(x_i(1+pb_i)\) multiplies the product by \(1+p\sum b_i\) and adds \(p w_0\sum b_i/24\) to the sum modulo \(p^2\). Hence fixing \(H\) forces the change in the sum to be \((H/P-1)w_0/24\). Any prescribed sum of the \(b_i\) is possible. This checks singular lifts as well as the regular ones.
+
+\paragraph{Small primes.}
+The same multiset enumeration, retaining only regular tuples, gives the following missing uncorrected pairs. Write \(A=\{1,4\}\) and \(B=\{2,3\}\).
+\begin{center}
+\begin{tabular}{rll}
+\toprule
+$r$ & $p=5$ & $p=7$\\
+\midrule
+7 & $(A\times\{0,4\})\cup(B\times\{1,2\})$ & $\{3,4\}\times\{6\}$\\
+8 & $(A\times\{0,4\})\cup(B\times\{2\})$ & $\varnothing$\\
+11& $\varnothing$ & $\varnothing$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\newpage
+\section{Seven factors over the remaining fields}
+\begin{lemma}
+For every prime \(p\ge11\), every pair in \(\F_p^\times\times\F_p\) has a regular representation by seven factors with \(j=0\).
+\end{lemma}
+\begin{proof}
+For \(p=11,13\), enumeration as on page two gives every sum with six regular factors of product \(2\). Append \(H/2\), first subtracting its contribution to the sum. For \(17\le p<512\), form the set \(C_p\) of sums on regular triples \((x,y,(xy)^{-1})\) by looping over \(1\le x\le y<p\). The minimum of \(2|C_p|-p\) over these 91 primes is 5. Thus \(C_p\) meets \(t-C_p\) for every \(t\). Use two such triples with \(t=v-V(H)\) and append \(H\).
+
+Suppose \(p\ge512\) and put \(n=p-1\), \(\ep(t)=\exp(2\pi i t/p)\). For a multiplicative character \(\chi\) and \(a\in\F_p\), set
+\[
+ S(\chi,a)=\sum_{x\ne0}\chi(x)\ep(aV(x)),\qquad
+ T(b,d)=\sum_{x\ne0}\chi(x)\ep(bx^2+dx^{-2}).
+\]
+We first bound each nonprincipal \(S\). If \(a=0\), orthogonality gives zero. Otherwise put \(b=a/48\), \(d=-3b\). Then \(|S|=|T(b,d)|\). By additive orthogonality, expanding the fourth powers gives
+\[
+ \sum_{b',d'\in\F_p}|T(b',d')|^4\le p^2 E_1,
+\]
+where \(E_1\) counts ordered quadruples with equal pair sums of \((x^2,x^{-2})\). Indeed each surviving character weight has modulus one. If \(u=x^2,\ v'=y^2\) and \(u+v'\ne0\), the sum of reciprocals determines \(uv'\) given the sum. There are at most two orderings and four sign choices for the second pair. At most \(2n\) ordered pairs have zero sum of squares. Thus \(E_1\le8n^2+(2n)^2\). Substitution by a unit \(t\) preserves the modulus of \(T\) along the \(n/2\) distinct points \((bt^2,dt^{-2})\). Consequently
+\[
+ |S|^4\le24p^2 n,\qquad |S|\le p/2,
+\]
+the latter since \(p\ge384\).
+
+For a second fourth moment, let \(E_2\) count equal pair products in the graph of \(V\), using multiplication in the first component and addition in the second. For fixed product \(h\),
+\[
+ 48(V(x)+V(h/x))=4+(1-3/h^2)(x^2+h^2/x^2).
+\]
+Unless \(h^2=3\), fixing the sum gives at most four choices of \(x\). Each of at most two exceptional products contributes at most \(n^2\). Thus \(E_2\le6n^2\). Orthogonality gives \(\sum_{\chi,a}|S|^4=pnE_2\). By Fourier inversion the number \(N\) of ordered representations of any target satisfies
+\[
+ \left|N-\frac{n^6}{p}\right|\le (p/2)^3 E_2\le\tfrac34p^5.
+\]
+The main term exceeds \(0.98p^5\). Every singular tuple has entries among the roots of \(x^4-w_0x^2+3=0\) for a common \(w_0\), so there are at most \(p\,4^7<0.001p^5\) across all targets. A regular tuple remains.
+\end{proof}
+
+\newpage
+\section{A common correction count}
+\begin{proof}[Proof of Theorem~\ref{main}]
+For eleven factors take \(j=0\). The lemma applies after adjoining ones, and the two small primes have no omissions. For eight factors try \(j=0,1\). Modulo five the two candidates \(v,v-2\) cannot both be missing for the same product, since the only two-element omission set is \(\{0,4\}\). Every other prime accepts both choices.
+
+For seven factors try \(j=0,1,2,3\). The four values \(v-2j\) are distinct modulo five and also modulo seven. At most two choices fail at five and at most one at seven. The lemma handles every larger prime, so at least one common integer \(j\) survives. In each case keep this integer fixed, lift the regular solutions at all prime powers dividing \(m\), and combine the entries coordinate by coordinate by the Chinese remainder theorem. The lower bounds on page two give equality.
+\end{proof}
+
+\section{Three coefficients of a branch product}\label{series}
+Motivated by stack-sorting on words \cite{dk}, consider the following algebraic family. Put \(z=(1-u)^{-1}\), \(K=1+u^2z\), and for odd \(q\ge9\) define
+\[
+ P_q=z^2\left(\sum_{i=0}^{(q-3)/2}z^i+\sum_{i=0}^{(q-1)/2}z^i\right),
+ \qquad G=z^{3r+s}K^j\prod_{i=1}^{r}P_{q_i},
+\]
+where \(s\ge2\) is integral and \(0\le j\le\min(c,r)\).
+\begin{corollary}
+The least length allowing every triple \(G=h+du+eu^2+O(u^3)\) modulo every admissible \(m\), with \(h\) a unit, is \(R(c)\).
+\end{corollary}
+\begin{proof}
+The quantity \(I(G)=(2he-d(d+h))/h^2\) adds under multiplication by direct expansion. We have \(I(z)=0\) and \(I(K)=2\). Summing \(1,k,k(k+1)/2\) over the powers \(z^k\) in \(P_q\) gives the triple
+\[
+ \left(q,\frac{q^2+6q+1}{4},\frac{q^3+12q^2+47q+12}{24}\right).
+\]
+Substitution gives \(I(P_q)=V(q)\) for unit \(q\). Each unit admits an odd representative at least nine. Hence prescribing \((h,I(G))\) is exactly \eqref{goal}. Increasing \(s\) by one adds \(h\) to \(d\), so all \(d\) are available. Finally \(2he=h^2 I(G)+d(d+h)\) determines \(e\). Conversely every invariant value arises from a triple with the given unit \(h\).
+\end{proof}
+
+\small
+\paragraph{Verification and disclosure.}
+The accompanying \texttt{check.py} reproduces the finite tables. Lean 4.29 verifies the modular theorem and the polynomial triple formulation, with seven finite decisions trusting the native compiler. The claim concerns the displayed family only. OpenAI Codex proposed the classification and developed the proof, code, formalization and draft as part of Rudik Rompich's research project.
+\begin{thebibliography}{9}\setlength{\itemsep}{1pt}
+\bibitem{dk} C. Defant and N. Kravitz, \href{https://arxiv.org/abs/1809.09158}{Stack-sorting for words}, \emph{Australas. J. Combin.} \textbf{77} (2020), 51--68.
+\bibitem{kv} A. A. Klyachko and A. N. Vassilyev, \href{https://arxiv.org/abs/1506.01571}{Balanced factorisations}, arXiv:1506.01571.
+\bibitem{zs} G.-L. Zhou and Z.-W. Sun, \href{https://arxiv.org/abs/1807.01181}{On sums and products in a field}, arXiv:1807.01181.
+\end{thebibliography}
+\end{document}

@@ -1,4 +1,4 @@
-"""Build two distinct Zenodo preprint packages from an explicit source list."""
+"""Build the row packages and copy the exact archived threshold preprint."""
 from hashlib import sha256
 from pathlib import Path
 from shutil import copyfile
@@ -81,5 +81,15 @@ The additional kernel replay covers the listed local and imported modules and
 uses their imported environments. It does not separately replay all of Mathlib
 or the internals of the compact nonvanishing proof.
 """)
-(out/'SHA256SUMS').write_text(''.join(f'{sha256(f.read_bytes()).hexdigest()}  {f.name}\n' for f in r+q))
+# Keep the original timestamps and compression of the deposited source archive.
+branch = root / 'publications/branch'
+b = (out / 'Rudik-Rompich-sharp-branch-thresholds.pdf',
+     out / 'Rudik-Rompich-sharp-branch-thresholds-sources.zip')
+with ZipFile(branch / 'sources.zip') as z:
+    if z.testzip() or any(z.read(k) != (branch / k).read_bytes()
+                          for k in ('main.tex', 'main.pdf', 'check.py', 'checks.txt')):
+        raise ValueError('Branch release differs from the deposited files')
+copyfile(branch / 'main.pdf', b[0])
+copyfile(branch / 'sources.zip', b[1])
+(out/'SHA256SUMS').write_text(''.join(f'{sha256(f.read_bytes()).hexdigest()}  {f.name}\n' for f in r+q+b))
 print((out/'SHA256SUMS').read_text())
