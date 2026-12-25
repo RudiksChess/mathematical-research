@@ -1,0 +1,13 @@
+Positive hare words with proper-cut bound 204
+Block parameters checked 81
+K 28 H 9 lists 8 distinct M 8 range 54 215
+K 29 H 9 lists 3 distinct M 3 range 54 99
+K 30 H 18 lists 3 distinct M 3 range 108 198
+K 42 H 27 lists 32 distinct M 20 range 972 9245
+K 43 H 27 lists 3 distinct M 3 range 972 1782
+K 44 H 54 lists 3 distinct M 3 range 1944 3564
+K 56 H 81 lists 7 distinct M 7 range 17496 221880
+K 57 H 81 lists 3 distinct M 3 range 17496 78408
+K 58 H 162 lists 3 distinct M 3 range 34992 156816
+Arithmetic r 2 lists 1331 distinct 1114 largest multiplicity 4
+Arithmetic r 3 lists 161051 distinct 49232 largest multiplicity 32

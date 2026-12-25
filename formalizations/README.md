@@ -1,5 +1,7 @@
 # Formal proof index
 
+[Modular cuts and middle spectra](modular-cuts/README.md) lists the algebraic and arithmetic parts of the current stack-sorting draft checked in Lean.
+
 | Result | Lean source | Scope |
 | --- | --- | --- |
 | Branch coefficients | [Proof guide](branch/README.md), [statements](branch/MainBranch.lean), [audit](branch/verification.txt) | Exact 11, 8 and 7 thresholds for the modular family, plus a six-coefficient obstruction. The threshold proof uses seven native decisions. |

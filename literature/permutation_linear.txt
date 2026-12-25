@@ -1,0 +1,11 @@
+Reflection checked directly on 240 polynomial inputs
+Modulus 2 component 2 power isolation and block degrees 0, 3, 13 checked
+Modulus 3 component 3 power isolation and block degrees 0, 3, 13 checked
+Modulus 4 component 4 power isolation and block degrees 0, 3, 13 checked
+Modulus 6 component 2 power isolation and block degrees 0, 3, 13 checked
+Modulus 6 component 3 power isolation and block degrees 0, 3, 13 checked
+Modulus 12 component 4 power isolation and block degrees 0, 3, 13 checked
+Modulus 12 component 3 power isolation and block degrees 0, 3, 13 checked
+Modulus 24 component 8 power isolation and block degrees 0, 3, 13 checked
+Modulus 30 component 5 power isolation and block degrees 0, 3, 13 checked
+Modulus 45 component 9 power isolation and block degrees 0, 3, 13 checked

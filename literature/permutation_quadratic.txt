@@ -1,0 +1,20 @@
+All units generated at every modulus from 2 through 150
+Modulus 2 degree 5 choices 2 initial weight 226 unit jets checked 12
+Modulus 3 degree 5 choices 5 initial weight 1226 unit jets checked 12
+Modulus 4 degree 5 choices 8 initial weight 1400 unit jets checked 12
+Modulus 5 degree 5 choices 5 initial weight 2072 unit jets checked 12
+Modulus 6 degree 5 choices 7 initial weight 28454 unit jets checked 12
+Modulus 7 degree 5 choices 5 initial weight 6472 unit jets checked 12
+Modulus 8 degree 5 choices 14 initial weight 2864 unit jets checked 12
+Modulus 9 degree 5 choices 11 initial weight 4012 unit jets checked 12
+Modulus 10 degree 5 choices 7 initial weight 117950 unit jets checked 12
+Modulus 11 degree 5 choices 5 initial weight 24852 unit jets checked 12
+Modulus 12 degree 5 choices 13 initial weight 79600 unit jets checked 12
+Modulus 13 degree 5 choices 5 initial weight 42230 unit jets checked 12
+Modulus 18 degree 5 choices 13 initial weight 303994 unit jets checked 12
+Modulus 24 degree 5 choices 19 initial weight 198992 unit jets checked 12
+Modulus 25 degree 5 choices 11 initial weight 47348 unit jets checked 12
+Modulus 27 degree 5 choices 17 initial weight 31874 unit jets checked 12
+Modulus 30 degree 5 choices 12 initial weight 6422348 unit jets checked 12
+Modulus 42 degree 5 choices 12 initial weight 16760044 unit jets checked 12
+Modulus 60 degree 5 choices 18 initial weight 9419572 unit jets checked 12

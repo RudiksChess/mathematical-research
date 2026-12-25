@@ -1,0 +1,4 @@
+inverse checks of (1), (2): 153 918
+one-double parity checks at lengths 2..7: 17203
+exhaustive jet checks at (m,k)=(2,2),(3,1),(4,1),(6,0): 955
+seeded checks, degrees 0..15: 633

@@ -1,0 +1,31 @@
+Three Laurent identities verified at nine inputs and K checked.
+donor 1 row 0 0 0 (1, 6, 5) 6
+donor -1 row 0 0 0 (1, 6, 5) 6
+donor 2 row 7 30 37 (1, 1, 2) 0
+donor -2 row 7 47 37 (1, 1, 2) 0
+donor 3 row 22 36 39 (1, 0, 2) 1
+donor -3 row 22 45 39 (1, 0, 5) 1
+Three-column independence and four-variable nonsingular lifts checked.
+Distinct good projected seeds 21
+upper r 54 m 10 ordinary 9226 corrected 14406
+upper r 56 m 9 ordinary 9618 corrected 14406
+upper r 59 m 8 ordinary 10206 corrected 14406
+upper r 62 m 7 ordinary 10794 corrected 14406
+upper r 65 m 6 ordinary 11382 corrected 14406
+upper r 68 m 5 ordinary 11970 corrected 14406
+upper r 71 m 4 ordinary 12558 corrected 14406
+upper r 74 m 3 ordinary 13146 corrected 14406
+upper r 77 m 2 ordinary 13734 corrected 14406
+upper r 80 m 1 ordinary 14216 corrected 14406
+upper r 84 m 0 ordinary 14406 corrected 14406
+lower r 83 m 0 distinct base fibers 5 miss (3, 0, 14, 28)
+lower r 79 m 1 distinct base fibers 1 miss (1, 0, 7, 26)
+lower r 76 m 2 distinct base fibers 1 miss (1, 0, 7, 26)
+lower r 73 m 3 distinct base fibers 1 miss (1, 0, 7, 26)
+lower r 70 m 4 distinct base fibers 1 miss (1, 0, 7, 26)
+lower r 67 m 5 distinct base fibers 1 miss (1, 0, 7, 26)
+lower r 64 m 6 distinct base fibers 1 miss (1, 0, 7, 26)
+lower r 61 m 7 distinct base fibers 1 miss (1, 0, 7, 26)
+lower r 58 m 8 distinct base fibers 1 miss (1, 0, 7, 26)
+lower r 55 m 9 distinct base fibers 1 miss (1, 0, 7, 26)
+lower r 53 m 9 distinct base fibers 1 miss (1, 0, 7, 26)

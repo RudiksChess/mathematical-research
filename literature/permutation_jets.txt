@@ -1,0 +1,21 @@
+Two seed polynomials and 700 tangent identities checked
+Odd-side binomial cancellations checked for 119 parameter choices
+Direct length 1 positive jets 1 constructed 1
+Direct length 2 positive jets 1 constructed 1
+Direct length 3 positive jets 2 constructed 2
+Direct length 4 positive jets 3 constructed 3
+Direct length 5 positive jets 6 constructed 6
+Direct length 6 positive jets 10 constructed 10
+Direct length 7 positive jets 19 constructed 19
+Modulus 2 degree 8 length 14 all allowed jets 16
+Modulus 2 degree 8 length 19 all allowed jets 32
+Modulus 3 degree 3 length 12 all allowed jets 81
+Modulus 3 degree 3 length 13 all allowed jets 81
+Modulus 4 degree 4 length 16 all allowed jets 128
+Modulus 4 degree 4 length 21 all allowed jets 256
+Modulus 6 degree 2 length 12 all allowed jets 54
+Modulus 6 degree 2 length 15 all allowed jets 108
+Modulus 8 degree 2 length 14 all allowed jets 128
+Modulus 8 degree 2 length 17 all allowed jets 256
+Modulus 12 degree 2 length 16 all allowed jets 432
+Modulus 12 degree 2 length 19 all allowed jets 864

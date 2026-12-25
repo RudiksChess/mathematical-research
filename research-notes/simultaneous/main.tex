@@ -1,0 +1,677 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathpazo,microtype,booktabs,fancyhdr,xcolor,titling,graphicx}
+\definecolor{ink}{HTML}{14585A}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+pdftitle={Simultaneous preimage counts for stack sorting with bounded repetition},
+pdfauthor={Rudik Rompich},pdfkeywords={stack sorting, words, fertility, preimages, congruences}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Simultaneous preimage counts for stack sorting}
+\fancyhead[R]{\small Rudik Rompich}
+\fancyfoot[L]{\footnotesize\color{ink}Research draft \enspace / \enspace December 2026}
+\fancyfoot[R]{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\W}{\mathbf W}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\J}{\mathcal J}
+\newcommand{\sm}{\smallskip}
+\newcommand{\sect}[1]{\section{\texorpdfstring{\color{ink}#1}{#1}}}
+\newcommand{\page}{\clearpage}
+\setlength{\parindent}{1.2em}
+\setlength{\droptitle}{-2.6em}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\title{\bfseries\LARGE Simultaneous preimage counts for stack sorting\\[2pt]with bounded repetition}
+\author{Rudik Rompich\\[3pt]
+\small Applied Mathematics, Universidad del Valle de Guatemala\\
+\small\href{mailto:rom19857@uvg.edu.gt}{\texttt{rom19857@uvg.edu.gt}}}
+\date{\small\color{ink}Research draft for independent review \enspace / \enspace 25 December 2026}
+\begin{document}
+\maketitle
+\vspace{-1.8em}
+\begin{abstract}
+A word with $b$ copies of each symbol has $b$ natural stack-sorting preimage counts, one for each bound on the number of equal letters allowed together on the stack. For every $b\ge2$ we give a construction prescribing all these counts simultaneously modulo an arbitrary integer, on every sufficiently large alphabet. For fixed modulus and multiplicity, the alphabet size needed to prescribe the first $k$ weighted cut coefficients grows linearly in $k$. Over the integers the situation is different. With three copies per symbol we keep the first and last counts equal to $1$ and $9$ and realize every middle count at least $9$. We determine the possible middle counts when the first count is one and the last is at most nine. The first infinite set occurs at six. For each fixed last count greater than one, a finite test determines whether the middle count is unbounded and gives the growth exponent.
+\end{abstract}
+
+\sect{One word, several inverse images}
+
+Suppose a stack can hold a run of at most $a$ equal letters. Push the next letter if the stack is empty or the letter is smaller than the top. If it is larger, pop and retry. On equality push unless the run at the top already has length $a$, in which case pop once and retry. Drain at the end. This is Khan's map $s_a$~\cite{Khan}. For an output word $V$ let $F_a(V)=|s_a^{-1}(V)|$ be its \emph{fertility}.
+
+A word on $[N]=\{1,\ldots,N\}$ is $b$-uniform if it contains each letter $b$ times. Then $s_1$ and $s_b$ agree with the tortoise and hare maps of Defant and Kravitz~\cite{DK}, respectively. Increasing capacity beyond $b$ has no further effect. We ask how much information about the intermediate counts can be recovered from the endpoints.
+
+\begin{center}
+\includegraphics[width=\linewidth]{example.pdf}\\[-2pt]
+\begin{minipage}{.97\linewidth}\small
+\textbf{Figure 1.} Two words read from left to right, each with three copies of $1,\ldots,15$. Bold entries change. Both have $(F_1,F_3)=(1,9)$, yet the middle counts differ. The displayed blocks come from the construction in Section~\ref{sec:finish}.
+\end{minipage}
+\end{center}
+At both endpoints these examples share an entire sequence of counts. Cut each word into a prescribed number of pieces, multiply the fertilities of the pieces, and sum over the cuts. The resulting sums agree for every number of pieces.
+
+\page
+\fontsize{11.6}{15.2}\selectfont
+\sect{Two questions and a cut calculus}\label{sec:cuts}
+Set $F_a(\varnothing)=1$. A \emph{weak cut} may have empty pieces. Its weight is the product of the fertilities of its pieces. Put
+\[
+ G_a(V)=\sum_{i\ge0}u^i\sum_{V=V_0\cdots V_i}\prod_{j=0}^i F_a(V_j),
+ \qquad R_{m,k}=(\Z/m\Z)[u]/(u^{k+1}).
+\]
+We call the truncation through $u^k$ a jet of order $k$. For a nonempty word let $C_a(V)$ be the polynomial that weights a cut into $j$ \emph{nonempty} pieces by $X^{j-1}$ times the same product. Write $z=(1-u)^{-1}$ and $X=uz=z-1$. Inserting $j$ pieces into $i+1$ slots in $\binom{i+1}{j}$ ways gives $G_a=z^2 C_a$ under this substitution.
+
+\begin{theorem}[Simultaneous residues]\label{thm:main}
+Fix $b\ge2$, $m\ge2$, $k\ge0$. For all sufficiently large $N$, the vector $(G_a(V))_{a=1}^b$ on $b$-uniform words on $[N]$ assumes every value of $R_{m,k}^b$. We may require $F_a(V)>0$ as integers for all $a$. Each fiber then has logarithmic cardinality $bN\log N+O_{b,m,k}(N)$.
+\end{theorem}
+
+\begin{theorem}[Fixed endpoints]\label{thm:exact}
+For every odd $N\ge15$ there is a family of $3$-uniform words on $[N]$ sharing both polynomials $C_1,C_3$, with $F_1=1$, $F_3=9$, whose $F_2$ values include every integer in $[9,N-5]$.
+\end{theorem}
+
+Theorem~\ref{thm:small} determines all middle counts when $F_1=1$ and $1\le F_3\le9$. The first infinite set occurs at six. Theorem~\ref{thm:growth} gives a finite test at every fixed endpoint $h>1$. Theorem~\ref{thm:linear} gives matching orders of growth for the alphabet threshold. For permutations there are restrictions even on one exact count~\cite{Defant}. In Theorem~\ref{thm:main} the modulus and precision are fixed before choosing the alphabet size. Theorem~\ref{thm:exact} instead keeps two integer counts fixed as the alphabet grows.
+
+\paragraph{Forced cuts.}
+A nonempty output ends at a largest letter, because one such letter remains at the bottom until the drain. Call a boundary $A|B$ forced if no piece crossing it has positive fertility, at any of the capacities considered. This holds whenever the last letter of $A$ exceeds every letter of $B$. For nonempty $A,B$ with a forced boundary, cutting there gives
+\[
+ C_a(AB)=X C_a(A)C_a(B),\qquad G_a(AB)=uG_a(A)G_a(B)/z .
+\]
+Write $\delta f=(f-f(0))/u$. Appending a fresh maximum $x$ applies $L=z\delta$ to each $G_a$. Indeed in a weak cut, remove $x$ from its slot and split the rest of that slot into two outputs at the position of the input maximum. The slots after the one containing $x$ are empty and supply $z$. Consequently the join $\J(A,B)=ABx$ multiplies the two series. Both operations preserve positive fertility. In a join we may use overlapping label sets if the boundary is forced.
+
+\page
+\sect{Realizing a common scalar factor}\label{sec:scalar}
+
+We first allow multiplicities one and two. A singleton and an equal pair have series $z^2$ and $z^3$, respectively, at every capacity. Call a word obtained by joining such leaves using forced joins \emph{tight}. If its weight is $w=|V|+1$, its common series is $z^w$, since weights add under joins. We can use any weight $2a+3d\ge2$ with $a$ singleton leaves and $d$ equal-pair leaves. The $a+d-1$ internal maxima each occur once.
+
+\begin{lemma}\label{lem:scalar}
+At any fixed precision $q$, every jet with constant one modulo $m$ occurs identically at all capacities on a positive word with multiplicities at most two. Its weight can be prescribed modulo any even $D$, independently of the parity of the number of doubled labels.
+\end{lemma}
+\begin{proof}
+Define $P_m(q)=m\prod_{p\mid m}p^{\lfloor\log_p\max(1,q)\rfloor}$, over primes $p$. For $P_m(q)\mid n$ we have $m\mid\binom ni$ for $1\le i\le q$ by $i\binom ni=n\binom{n-1}{i-1}$ prime by prime. Thus $z^n=1$ in $R_{m,q}$. Represent any integral power $z^e$ by a tight word of weight at least two congruent to $e$ modulo both $P_m(q)$ and $D$. Its doubled-label count has parity $e$. Every occurrence of $L$ requires one extra degree of input precision, so choose these representatives backwards from the output.
+
+The operation
+\[
+ S(f)=z^{-2}L(zf)=f(0)+\delta f
+\]
+leaves weight unchanged modulo $D$ and toggles double-count parity. After $t$ iterations the constant is the sum of the first $t+1$ coefficients and the coefficient at $u^i$ for $i>0$ is the original coefficient at $u^{t+i}$.
+
+Given $j\ge1$, take an even $n>j$ divisible by $D$ and $P_m(j-1)$. Begin with $z^{-n}=(1-u)^n$ through degree $q+n-j$. The last coefficient is one, the preceding $j-1$ coefficients vanish modulo $m$ by symmetry, and the coefficient sum is zero. Thus $S^{n-j}(z^{-n})=-1+u^j$ to the desired precision. The weight is zero modulo $D$, and the number of pairs has parity $j$. For $j=1$ multiplication by $z$ gives the constant $-1$ with weight one modulo $D$ and even pair count. We obtain $1-u^j$ with weight one modulo $D$ and pair parity $j$.
+
+Match coefficients in increasing order. Multiplication by $(1-u^j)^e$ subtracts $e$ from coefficient $j$ and preserves earlier ones. Choose $0\le e<m$ each time. An empty product can be represented by a tight word of period weight divisible by $D$. Finally $j=q+1,q+2$ give identity factors with the same weight residue and opposite pair parities. Joining between one and $D$ of them sets the weight, and the last choice sets the parity.
+\end{proof}
+
+\page
+\sect{Separating every capacity}\label{sec:sep}
+
+Use one copy of the word $E=12^b$, consisting of a single $1$ followed by $b$ copies of $2$. A piece $12^i$ has $1+\min(a,i)$ preimages. In the input, the $1$ must occur before any excess maximum is read. In a cut of $E$, all pieces after the first one are pure runs with one preimage each. Hence
+\[
+ G_1(E)=z^{b+1}(z+1),\qquad
+ G_a(E)-G_{a-1}(E)=z^{b-a+2}\quad(2\le a\le b).
+\]
+Indeed in the second identity the new choice occurs for an initial run of at least $a$ twos. The polynomial for the remaining cut choices, summed over the possible initial runs, is $1+\sum_{i=a}^{b-1}Xz^{b-i-1}=z^{b-a}$. For the first identity a piece consisting of the $1$ alone contributes $Xz^{b-1}$, and all longer first pieces contribute $2z^{b-1}$ in total before multiplication by $z^2$.
+
+By Lemma~\ref{lem:scalar} we may multiply every entry by $z^{-b-2}$, and we may apply $\delta$ by a lift followed by multiplication by $z^{-1}$. Write $\W$ for the vector after these two operations, and $\W_i=\delta^i\W$. Before applying $\delta$, taking the first row followed by consecutive differences gives
+\[
+ 2-u,\ (1-u)^2,\ (1-u)^3,\ \ldots,\ (1-u)^b.
+\]
+After the shift these have degrees $0,\ldots,b-1$ and leading coefficients $\pm1$. Therefore the constant matrix of the columns $\W_0,\ldots,\W_{b-1}$ has determinant $\pm1$. They form a basis over every truncated residue ring. For example, at $b=3$ the transformed rows of $\W$ are $-1,-2+u,-3+3u-u^2$, so no division by $2$ or $3$ is required.
+
+\begin{lemma}\label{lem:mix}
+For $0\le r<b$ we can realize $\sum_{i=0}^r A_i\W_i$ whenever $A_r(0)=1$, using one seed and common scalar factors.
+\end{lemma}
+\begin{proof}
+At $r=0$ use a join. Otherwise put $B_i=A_i/A_r$. Inductively realize
+\[
+ \W_{r-1}+u\sum_{i=0}^{r-1}B_i\W_i .
+\]
+The highest multiplier has constant one. Apply $\delta$ to obtain $\W_r+\sum_{i<r} B_i\W_i$, then multiply by $A_r$. The induction requires one more input degree for each shift.
+\end{proof}
+
+For any desired vector $\Q$, expand $\W_{b-1}(0)+u\Q$ in the basis. Its last coordinate at zero equals one. Apply Lemma~\ref{lem:mix} and shift once more. We have realized $\Q$ on a word $U$ with one distinguished label occurring $b$ times, $A$ singletons and $D$ other doubled labels. Every operation preserves positive integer fertilities.
+
+\page
+\sect{Restoring uniform multiplicity}\label{sec:complete}
+
+The seed distinguishes capacities but leaves most labels short of $b$ occurrences. We will fill those deficits with permutations, and use a triangular recurrence to account for the effect on every coefficient.
+
+\paragraph{A terminal run.}
+For a fresh maximum $x$ and $r\ge1$, let $g_i=[u^i]G_a(U)$ and $c=\min(a,r)$. The weak coefficients after appending $x^r$ are
+\begin{equation}\label{eq:run}
+ [u^i]G_a(Ux^r)=\sum_{j=0}^{i}\sum_{d=1}^r B(r-d,i-j)\,g_{j+\min(a,d)},
+ \qquad
+ B(s,t)=\begin{cases}
+ \binom{s+t-1}{s}& t>0,\\
+ \mathbf1_{s=0}&t=0 .
+ \end{cases}
+\end{equation}
+Indeed the first $x$ lies in slot $j+1$, which contains $d$ copies of $x$. For a piece $Rx^d$ with $R$ below $x$, preimages are in bijection with preimages of $\min(a,d)+1$ consecutive, possibly empty pieces of $R$. Each maximum flushes the preceding smaller letters. Once an excess maximum emits the first $x$, no further smaller letter can occur in the input. The remaining slots of the cut accommodate $r-d$ copies of $x$ in $B(r-d,i-j)$ ways.
+
+Only $j=i,d=r$ contributes $g_{i+c}$, with multiplier one. We may choose the first $c$ input coefficients freely and recover all others successively from the desired output. As a word operation the run preserves positivity.
+
+\paragraph{A completion with overlapping alphabets.}
+Set $K=3b-4$. We aim for $(b-1)A+(b-2)D+K$ odd, with $A$ sufficiently large. Make $b-2$ lists containing the $A+D$ singleton and doubled labels of $U$, and one final list containing just the $A$ singletons. Reserve $K$ distinct labels above $U$. Add one reserved label to each even list, two to each odd list. Set aside $b-2$ more as join maxima. This uses at most $K$ labels. The unused number is even by the parity condition, so add them all to the first list.
+
+Append to $U$, in increasing order, the $K$ runs of these high letters, each of length $b-1$. Call the new word $B$ and let $x$ be its largest letter. On each enlarged list form a tight permutation by joining singletons. Join these permutations from the left to form $C$, using the reserved join maxima in increasing order above the lists. Give earlier lists higher added letters than later lists. This forces every join boundary even where the two operands share labels. The final letter of $C$ is $x$ and $G_a(C)=z^{|C|+1}$. With $b=2$ there is just one list, taken of size at least three.
+
+\page
+\sect{The prescribed alphabet size}\label{sec:size}
+
+Complete the word by $V=BCy^b$, with $y$ a fresh maximum. Each label occurs $b$ times. We first check that $B|C$ is forced. A positive crossing piece must end at the last $x$ of $C$, and it contains the last $x$ of $B$. At capacity at least two, an output with repeated maximum must end in at least two consecutive maxima, by the drain. This fails here. At capacity one split a putative input at its last maximum. The left output contains every earlier maximum, so it ends at the last $x$ of $B$. The right output would be $C$ without its last letter. This ends below its maximum by the final join in $C$, an impossibility.
+
+Thus $G_a(BC)=u z^{|C|}G_a(B)$. By~\eqref{eq:run} the $i$th final coefficient has leading input coefficient $[u^{i+a-1}]G_a(B)$ with multiplier one. It may be solved for once the lower coefficients are chosen. Integer positivity follows by putting $B,C$ into separate slots. For the whole construction the necessary precision on $U$ is at most
+\[
+ q=k+b-1+K(b-1).
+\]
+Take $P$ an even multiple of $P_m(q)$ and plan for $|C|+1\equiv0\pmod P$. Then $z^{|C|}=z^{-1}$ to this precision. Solve backwards for $B$ and then through the $K$ runs for $U$. The desired jets on $U$ now depend only on the original targets and the fixed parameters.
+
+Write $S=N-K-2$, the intended $A+D$. Since $|C|=(b-1)S-D+K$, choose
+\[
+ D_*\equiv(b-1)S+K+1\pmod P,\qquad w_*\equiv S+D_*+b+1\pmod P.
+\]
+Construct $U_0$ by Section~\ref{sec:sep}, appending identity factors from Lemma~\ref{lem:scalar} so $D_0\equiv D_*\pmod2$ and $w(U_0)\equiv w_*\pmod P$. Let $S_0=w(U_0)-D_0-b-1$. Take $d\in[0,P)$ congruent to $D_*-D_0$ and $t=S-S_0+d$. Then $d$ is even, $P\mid t$, and $t\ge3d+4$ once $S-S_0\ge2P+4$. Join $U_0$ to a tight word of weight $t$ with $d$ pair leaves and $(t-3d)/2$ singleton leaves.
+
+This preserves all required jets and adds $t-2d$ singletons and $d$ doubles. Thus $A+D=S$, $D\equiv D_*\pmod P$ and $|C|+1\equiv0\pmod P$. The singleton count grows with $N$. For fixed $b,m,k$ there are finitely many targets and residues of $N$ modulo $P$. Taking a common threshold proves surjectivity for every sufficiently large $N$.
+
+\page
+\sect{How many words realize the same data?}\label{sec:count}
+
+The preceding proof leaves room to permute many of the labels without changing any required coefficient. A quantitative estimate follows from balanced binary joins.
+
+\begin{lemma}\label{lem:factorial}
+On any fixed set of $s$ distinct labels, with $s$ odd, there are at least $s!/C^s$ tight permutations for some absolute constant $C$.
+\end{lemma}
+\begin{proof}
+Here we use the more general forced boundary rule, which requires only the last letter of the left operand to exceed every right label. Put $\ell=(s+1)/2$. If $\ell=1$ take the singleton. Otherwise split the leaves into $\lfloor\ell/2\rfloor$ and $\lceil\ell/2\rceil$ leaves. Let $a,b'$ be the corresponding numbers of vertices, so $a+b'=s-1$. Reserve the largest label for the root and the second largest for the left root. Choose the remaining $a-1$ left labels freely and repeat in each child. The recursion gives distinct readings since the split positions are fixed. If $f(s)$ counts the readings, then
+\[
+ \frac{f(s)}{s!}
+ \ \ge\ \frac{\binom{s-2}{a-1}f(a)f(b')}{s!}
+ \ \ge\ \frac{1}{s(s-1)}\frac{f(a)}{a!}\frac{f(b')}{b'!}.
+\]
+At depth $i$ there are at most $2^i$ subtrees, each with at most $\lceil\ell/2^i\rceil$ leaves. The total logarithmic loss is bounded by
+\[
+ \sum_{0\le i<\lceil\log_2\ell\rceil} 2^{i+1}\log(2\lceil\ell/2^i\rceil)=O(\ell).
+\]
+Indeed, reading the sum in reverse reduces the estimate to convergence of $\sum_{j\ge1}(j+1)2^{-j}$. This proves the claim.
+\end{proof}
+
+\begin{proof}[Completion of Theorem~\ref{thm:main}]
+For fixed $b,m,k$, every parameter of $U_0$ and the number $d$ in Section~\ref{sec:size} are bounded independently of $N$. In the final padding put the $d$ pair leaves, if any, into one separate subtree. Its complementary subtree is a permutation on $N-O_{b,m,k}(1)$ singleton labels. Each of the $b-1$ enlarged lists in $C$ also has $N-O_{b,m,k}(1)$ labels. Choose the label sets once and vary all $b$ permutations independently by Lemma~\ref{lem:factorial}. All the maxima needed at the boundaries are unchanged. The choices are recovered from their fixed positions, so the number of words is at least $(N!)^b/C_{b,m,k}^N$ for some constant $C_{b,m,k}$.
+
+There are only $(bN)!/(b!)^N$ uniform words in total. Taking logarithms and using $\log(n!)=n\log n+O(n)$ proves the stated estimate.
+\end{proof}
+
+\page
+\sect{An integer construction at three capacities}\label{sec:three}
+
+For the rest of the paper write $(T,M,H)=(F_1,F_2,F_3)$, and work with nonempty cut polynomials in $X$, putting $z=1+X$. For a forced boundary and a new maximum $x$ let $\J_d(A,B)=ABx^d$. If $R=C_a(A)C_a(B)$, then
+\begin{equation}\label{eq:join}
+ C_a(\J_d)=\sum_{i=1}^d E_{d-i}
+ \left[X^2(1+X^{-1})^{1+\min(i,a)}R\right]_{\ge0},
+ \quad E_0=1,\quad E_j=Xz^{j-1}\ \ (j>0).
+\end{equation}
+Here the brackets discard negative powers. To verify the formula, condition on the first piece containing $x$ having $i$ maxima. If there are $h$ earlier pieces and $\ell$ nonempty slots inside this piece, the cut of $AB$ has $h+\ell$ pieces, and there are $\binom{1+\min(i,a)}{\ell}$ slot choices. Its weight through the first piece containing $x$ carries the power $X^h$. Since $C_a(AB)=XR$, this gives the bracket. The remaining run contributes $E_{d-i}$.
+
+In particular at capacity one the polynomial is $z^{d+1}R$ and at all capacities $\J_1$ yields $z^2R$. For $d=3$, writing $R_i=[X^i]R$ separately at each capacity, the constants are
+\[
+ M(\J_3)=3R_0+R_1,\qquad H(\J_3)=6R_0+4R_1+R_2.
+\]
+A second operation is $Q(A)=xAx$ for $A$ nonempty. It gives
+\[
+ C_1(Q(A))=z^2 C_1(A),\quad C_a(Q(A))=z^2 C_a(A)-F_a(A)\quad(a=2,3).
+\]
+In a proper cut the first $x$ stands alone, contributing $X C_a(Ax)=z^2 C_a(A)-F_a(A)$ by the single-maximum slot count. The uncut word has zero count for $a\ge2$. At capacity one, splitting at the last input maximum forces the left output to be $x$ and the right output to be $A$.
+
+\paragraph{A movable block.}
+Take $Y=2122$ and $G=3+3X+X^2$. Then
+\[
+ C_1(Y)=C_2(Y)=z^3,\qquad C_3(Y)=XG.
+\]
+The uncut preimages at capacities one and two are respectively $2212$ and $2221$, each unique. At three the separated maxima are impossible. In a proper cut the first $2$ must stand alone or the piece $212$ must be positive. The latter occurs at capacity one, where the count of $122$ is two instead of three. The three proper coefficients are $3,3,1$ in each case.
+
+\page
+\sect{A common endpoint record}\label{sec:finish}
+
+For odd $n$ take a product under $\J_1$ of $(n+1)/2$ leaves. Use $j$ copies of $Y$ and use singletons for the remaining leaves. Choose disjoint descending alphabets for each join. This gives a word $B_{n,j}$ with $n$ singletons and $j$ private triples, and
+\[
+ C_1(B_{n,j})=C_2(B_{n,j})=z^{n-1+3j},\qquad
+ C_3(B_{n,j})=z^{n-1}(XG)^j.
+\]
+For odd $n,k\ge1$ and $j=1$ or $2$ with $n\ge2j-1$, set
+\[
+ A=\J_1\big(Q(B_{n,j}), B_{k,2-j}\big).
+\]
+The argument of $Q$ has zero hare constant. Consequently
+\[
+ C_3(A)=z^{n+k+2}X^2 G^2,\qquad
+ C_2(A)=z^{k+1+3(2-j)}(z^{n+1+3j}-1).
+\]
+The hare polynomial has order two with leading coefficient nine. The middle polynomial has order one with leading coefficient $n+1+3j$. The tortoise polynomial is $z^{|A|-1}$.
+
+Apply $Q$ four more times, obtaining $P$. The two positive orders and leading coefficients persist. There are $L=n+k+1$ singleton labels, five doubled letters $a_1<\cdots<a_5=x$, and two triples. In particular $a_4,x$ exceed every singleton. On the set of singleton labels together with $a_3,a_4$ form a tight permutation $R_1$. Form $R_2$ on those same singletons together with $a_1,a_2$. Both lengths are odd. Then $R=R_1R_2x$ is tight, since the last letter of $R_1$ exceeds every letter of $R_2$. Put $V=PRyyy$ with $y$ a fresh maximum.
+
+The equal-maximum argument of Section~\ref{sec:size} forces $P|R$. The word is $3$-uniform on $N=n+k+9$ labels. Formula~\eqref{eq:join} gives
+\[
+ \boxed{T(V)=1,\qquad M(V)=n+1+3j,\qquad H(V)=9.}
+\]
+At fixed $N$, both endpoint polynomials of $P,R$ are fixed, hence so are both endpoint polynomials of $V$. Figure~1 uses $(n,k,j)=(5,1,1)$ and $(3,3,2)$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:exact}]
+Take $n+k=N-9$. At $j=1$ the odd values of $n$ from $1$ to $N-10$ give all odd counts from $5$ through $N-6$. At $j=2$ the odd $n$ from $3$ to $N-10$ give all even counts from $10$ through $N-3$. Their union contains the stated interval.
+\end{proof}
+
+\page
+\sect{More than linearly many middle counts}\label{sec:divisor}
+
+\begin{corollary}
+For fixed $s\ge0$, at each sufficiently large odd $N$ there is a family with common endpoint cut polynomials, $T=1$ and $H=3^{s+2}$, attaining at least $N^{s+1-o(1)}$ distinct positive middle counts.
+\end{corollary}
+\begin{proof}
+Take the preceding $A$ with $j=1$. For odd $t\ge1$ put $D_t=\J_2(B_{t,1},\text{singleton})$. Equation~\eqref{eq:join} gives
+\[
+ C_1(D_t)=z^{|D_t|-1},\qquad M(D_t)=t+5,\qquad
+ C_3(D_t)=z^{t+1}(1+X+X^2)G .
+\]
+Adjoin $s$ such blocks by single joins with parameters $t_1,\ldots,t_s$. There are now $L=n+k+1+\sum_i(t_i+2)$ singletons, $1+s$ doubles and $2+s$ triples. The hare polynomial depends only on $s,L$ and has order two with leading coefficient $3^{s+2}$. The middle polynomial has order one with leading coefficient $(n+4)\prod_i(t_i+5)$.
+
+Apply $Q$ until there are $d=2s+5$ doubles. As before, use the largest double as the root of $R$. Give $R_2$ the smallest two doubles if $L$ is odd, the smallest one otherwise. Give $R_1$ all remaining nonroot doubles, and put every singleton in both permutations. This makes both lengths odd and both boundaries forced. Completion as in Section~\ref{sec:finish} gives
+\[
+ N=n+k+\sum_i t_i+5s+9,\qquad M=(n+4)\prod_i(t_i+5).
+\]
+Choose $n,t_1,\ldots,t_s$ independently among odd integers in $[1,N/(2s+2)]$. For large odd $N$ the remaining $k$ is odd and positive, giving $\gg_s N^{s+1}$ choices. A product determines the parameters up to at most $\tau(M)^{s+1}$ possibilities, where $\tau$ counts divisors. For each $\epsilon>0$, $\tau(M)\ll_\epsilon M^\epsilon$ by bounding $e+1$ by $p^{e\epsilon}$ for $p\ge2^{1/\epsilon}$ and absorbing a constant for each smaller prime. Since $M\le(N+5)^{s+1}$, each multiplicity is $N^{o(1)}$.
+\end{proof}
+
+\page
+\sect{Exact spectra at small endpoints}\label{sec:spectrum}
+
+Let $\mathcal S(h)$ be the set of $M(V)$ on all $3$-uniform words with $T(V)=1$ and $H(V)=h$, allowing the alphabet size to vary. Write $[j,\infty)_{\Z}$ for all integers at least $j$.
+
+\begin{theorem}\label{thm:small}
+The first infinite spectrum occurs at $h=6$. Through nine the complete list is
+\[
+\begin{array}{c|l}
+ h&\mathcal S(h)\\ \hline
+ 1&\{1\}\\
+ 2,3,5,7&\varnothing\\
+ 4,8&\{0\}\\
+ 6&\{0,2,6,8\}\ \cup\ [10,\infty)_{\Z}\\
+ 9&\{0,3,5\}\ \cup\ [7,\infty)_{\Z}.
+\end{array}
+\]
+For each $N\ge18$, at $h=6$ all listed values through $2N-22$ are realized on $[N]$ with common endpoint polynomials. The analogous statement holds through $N-8$ at $h=9$.
+\end{theorem}
+
+\paragraph{Preparing the positive constructions.}
+Keep the notation of Section~\ref{sec:three}, including $G=3+3X+X^2$, and set $D=2+X$, $Z=212$, $I=22112$. Here $D$ is a polynomial. The following table follows by cutting, using $Q$ for $Z$.
+\[
+ \begin{array}{c|ccc}
+ & C_1 & C_2 & C_3\\\hline
+ Y=2122&z^3&z^3&XG\\
+ Z=212&z^2&XD&XD\\
+ I=22112&z^4&XzG&XzG
+ \end{array}
+\]
+For $I$ the last two capacities force $22|112$. The first capacity follows by the repeated maximum rule proved below. At every join take descending disjoint alphabets unless otherwise specified. Let $U_a$ be tight of length $a\ge1$ with at most one doubled label. Start with a singleton or a pair and add two positions per join with a singleton.
+
+For $h=6,9$ put $r=1,2$ respectively. For each desired middle count $m$ we construct an intermediate word $P_0$ having $r$ private triples, at most three doubles and
+\begin{equation}\label{eq:smallseed}
+ C_1(P_0)=z^{|P_0|-1},\quad C_2(P_0)=mX+O(X^2),\quad
+ C_3(P_0)=X^2G^rD^{2-r}z^{|P_0|-5-r}.
+\end{equation}
+This includes $m=0$. For $h=6$ the choices $m=0,2$ use $\J(Q(Y),Z)$ and $\J(Y,Z)$, respectively.
+
+\page
+\sect{Constructing the listed values}\label{sec:construct}
+
+\paragraph{Hare count six.}
+For even $m\ge6$ put $a=m/2-2$ and $W=U_a c x y x x$, with $c,y$ distinct fresh letters below $U_a$ and $x$ above it. At capacity two, the third input $x$ emits the first output $x$. The gap after this input maximum has output $y$. Thus $M(W)$ equals the three-slot count of $U_a c$, namely $3+(a-1)=a+2$. The hare cut $U_a c x|yxx$ is forced, giving $C_3(W)=Xz^{a+1}G$. The tortoise count polynomial is $z^{|W|-1}$ by the repeated maximum rule. Use $P_0=\J(W,Z)$.
+
+For odd $m\ge11$ let $\ell=(m-11)/2$, and concatenate $Z$ with $U_{\ell+1}$ on lower labels to get $A$. Then $C_1(A)=Xz^{\ell+2}$ and $C_2(A)=C_3(A)=X^2 D z^\ell$. Take $W=Axyxx$ with fresh $y<x$ and $x$ above $A$. We obtain $C_1(W)=z^{|W|-1}$ and $C_3(W)=X^2GDz^{\ell+2}$. At capacity two, cuts separating the first $x$ from the terminal pair contribute $X C_2(Ax)G$, of order two. A piece containing all three maxima uses three slots before the first emitted $x$ and the gap $y$ afterwards. The remaining contribution is $[z^3 C_2(A)/X^2]_{\ge0}$ by the same slot argument as~\eqref{eq:join}. Thus
+\[
+ C_2(W)=Dz^{\ell+3}+O(X^2)=2+(2\ell+7)X+O(X^2).
+\]
+Taking $P_0=Q(W)$ raises the linear coefficient to $2\ell+11$ and kills the constant.
+
+\paragraph{Hare count nine.}
+For $m=0,3,8$ take $\J(Q(Y),Q(Y))$, $\J(I,Y)$ and $\J(Q(\J(Y,11)),Y)$, respectively. In the last case $C_2(\J(Y,11))=z^6$, so the inner $Q$ gives $z^8-1$. For odd $m\ge5$ use Section~\ref{sec:finish} with $j=1,n=m-4,k=1$. For even $m\ge10$ take $j=2,n=m-7,k=1$. These choices give~\eqref{eq:smallseed}.
+
+\paragraph{Common completion.}
+Set $L=N-8-r$. There are at most $L$ singleton labels. At six the two variable constructions use at most $m/2+2$ and $\ell+3$, respectively, and at nine the variable construction uses $n+2$. The exceptional cases use at most four. Raise this number to $L$ by joining with a pair if the shortfall is odd, then joining with singletons. Apply $Q$ until there are seven doubles. These operations preserve~\eqref{eq:smallseed}. The last two doubles exceed every singleton. Complete as in Section~\ref{sec:finish}, giving the second permutation the two smallest doubles if $L$ is odd and the smallest one otherwise, the first all remaining nonroot doubles. The resulting $N$-letter word has the desired counts by~\eqref{eq:join}. Both endpoint polynomials depend only on $N,r$.
+
+\page
+\sect{A prime-factor inequality}\label{sec:bound}
+
+We now prove the exclusions in Theorem~\ref{thm:small}. All intermediate words have multiplicities at most three. For each nonempty word write $v_F,\lambda_F$ for the order and leading coefficient of its nonempty cut polynomial at $F=T,M,H$. Let $\Omega(n)$ count prime factors with multiplicity. We claim
+\begin{equation}\label{eq:e}
+ e=\Omega(\lambda_H)+v_T-v_H\ \ge0 .
+\end{equation}
+We include the argument, in the spirit of the two-map analysis in~\cite{Rows}, to record the equality cases needed here.
+
+\paragraph{Two rules.}
+For $A$ nonempty below $x$, appending $x^a$ reduces a cut order at capacity $i$ by $\min(a,i)$, stopping at zero. When the full decrease is possible, the leading coefficient persists. Indeed the first piece containing $x$ allows at most $1+\min(a,i)$ slots, and only the term containing the full terminal run can give that decrease without any further pieces. If $v_H(A)<a$, the minimal positive pieces can be assigned to $a+1$ slots in at least $a+1$ ways.
+
+If $Y'$ ends in the largest letter $x$ and $B$ is nonempty below $x$, then
+\[
+ C_1(Y'Bx)=z^2 C_1(Y')C_1(B).
+\]
+Cuts with both designated maxima in one piece contribute $C_1(Y')T(B)$ by splitting at the last input maximum. The others must separate just after $Y'$ and contribute $X C_1(Y')C_1(Bx)$. The single lift identity gives the result. A further adjacent maximum multiplies by $z$, since it can remain in the last piece with unchanged count or stand alone.
+
+\paragraph{Induction for~\eqref{eq:e}.}
+Constant words have $e=0$. If a nonempty suffix follows the last maximum, the boundary there is forced, so $e$ adds. If all maxima are terminal, with nonempty lower part $A$, the case $v_H(A)<a$ gives $e>0$. Otherwise $e(Ax^a)=e(A)+a-\min(1,v_T(A))$. Equality requires $a=1$, $v_T(A)\ge1$ and $e(A)=0$.
+
+The remaining case is $Y'Bx^a$, $a\in\{1,2\}$, with $Y',B$ as above. At hare the boundary after $Y'$ is forced by the separated maxima. For $v_H(B)\ge a$ we obtain $e=e(Y')+e(B)+a-1$, with equality only for $a=1$ and equality in both children. For $v_H(B)<a$, put $p=H(Bx^a)\ge a+1$. Then
+\[
+ e=e(Y')+\Omega(p)+v_T(B)-1\ge0,\qquad \lambda_H=\lambda_H(Y')p .
+\]
+Equality requires prime $p$, $v_T(B)=0$ and $e(Y')=0$. In every equality case the recursive hare leading coefficients divide the original.
+
+\page
+\sect{The last three maxima}\label{sec:last}
+
+A positive hare word of length at least two has a positive proper two-piece cut. From length three on, their total weight is at least two. For constant words this is immediate. Otherwise write the word as $Ax^a$ and split $A$ into $q\le a+1$ positive parts. If $q\ge2$, cut after the first part. The other parts fit into the right side in $\binom{a+1}{q-1}\ge2$ ways. For $q=1$ use $A|x^a$. If $|A|\ge2$, induction on $A$ allows the preceding argument with $q=2$. For $|A|=1,a\ge2$ use also $Ax|x^{a-1}$.
+
+Consequently, in the final equality case of Section~\ref{sec:bound}, if $a=1$ and $p\le3$, then $H(B)=1$ and $p=2+[X]C_3(B)$. The gap $B$ is a singleton at $p=2$, an equal pair at $p=3$. For $a=2,p=3$ it is a singleton. Indeed at $v_H(B)=1$ we have $\lambda_H(B)\ge2$ by~\eqref{eq:e}, so the three-slot count is at least six. At order zero only a singleton has count three in three slots.
+
+Let $V$ have $T=1$ and $0<H\le9$. A single label gives $M=H=1$. Otherwise $V=Bxxx$ with $B$ nonempty below $x$. Since the tortoise two-slot count of $B$ is one, $v_T(B)=1$. Write $b_i=[X^i]C_3(B)$. Then
+\[
+ H(V)=4b_0+6b_1+4b_2+b_3 .
+\]
+At order zero or one, a minimal positive split can be refined because $|B|\ge3$, giving at least ten. At order two, $b_2\ge2$ by~\eqref{eq:e}, so $|B|\ge6$ since a split into singletons has weight one and $3\mid |B|$. Refining a three-piece split gives $b_3\ge2$ by the proper-cut bound. Thus $v_H(B)=3$, $\lambda_H(B)=H(V)$ and $\Omega(H(V))\ge2$. This leaves $4,6,8,9$, with $e(B)=0$ except at eight where it is one.
+
+\paragraph{Powers of two.}
+If $\lambda_H$ is a power of two and $e\le1$, then $C_2=C_3$. Induct along Section~\ref{sec:bound}. Forced concatenation preserves the claim. For a terminal run with full decrease, $a\le2$ and both transforms agree. Otherwise the count must be two, forcing a single fresh maximum after a singleton. In the separated case with $v_H(B)\ge a$ both children inherit the hypotheses. When $a=1$ the middle boundary is forced. When $a=2$ a crossing would require $M(B)>0$, impossible since $M(B)=H(B)=0$. The small remaining case is treated next.
+
+\page
+\sect{Two coefficients suffice}\label{sec:two}
+
+For $v_H(B)<a$ in the separated power-of-two case, the identity for $e$ gives $p=2$ or $4$. The former forces a singleton gap and $a=1$. For $p=4$, $v_T(B)=0$. If $a=2$, a gap of hare order one has three-slot count at least six by~\eqref{eq:e}, while a positive gap has three-slot count three or at least six. Thus $a=1$ and $2H(B)+[X]C_3(B)=4$, forcing $H(B)=1$. Both children again satisfy the induction hypotheses. This proves the claim. It gives $M(V)=0$ at $H=4,8$ since three slots cannot accommodate four positive pieces. Direct splitting gives these cases on $212121333$ and $311132322444$ respectively.
+
+For six and nine restrict now to the equality recursion with $\lambda=\lambda_H$ dividing six or nine. Put
+\[
+ j=\Omega(\lambda),\quad t=v_T,\quad d=v_H-v_M,\quad v=v_M=t+j-d,
+\]
+\[
+ R=X^{-v}C_2,\quad a=R(0),\quad b=[X]R,\quad q=2a+b.
+\]
+Use $S=\{3,5\}\cup[7,\infty)_{\Z}$. We claim the following invariants. Unlisted rows impose no additional bound.
+\begin{center}
+\begin{tabular}{ccl}
+\toprule
+$\lambda$&$d$&Restriction\\ \midrule
+1&0&$R=z^n$, $n\ge0$\\
+2&0&$R=Dz^n$, $n\ge0$\\
+3&0&$a\in S$\\
+3&1&$a=1$, $b\ge3$, $t=0\Rightarrow b\ne4$, or $a\ge3$, $q\ge7$\\
+3&2&$a=1$, $b\ge3$\\
+6&1&$a=2$, or $a\ge6$ even, or $a\ge11$\\
+6&2&$a=2$, $b\ge7$\\
+9&1&$a\in S$\\
+9&2&$a=1$, $b\ge6$, or $a\ge3$, $q\ge7$\\
+9&3,4&$q\ge5$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Under forced concatenation, $R$ multiplies, $d$ adds and $t$ adds with an extra one. A fresh lift with $t\ge1$ drops $t$ by one. Its effect on $R$ is
+\[
+ L_v(R)=\begin{cases}z^2R&v\ge1,\\(z^2R-a)/X&v=0.\end{cases}
+\]
+Only the second case decreases $d$ by one, replacing $a$ by $q$. A separated single terminal maximum with positive hare order in the gap applies this rule to the gap and multiplies by the left factor, adding the original $t$ values. A prime gap of the same terminal length contributes factor $D$ or $G$ for prime two or three.
+
+\page
+\normalsize
+\sect{Closing the induction}\label{sec:end}
+The remaining operation is $Axyxx$, $y<x$ with $x$ above $A$. Empty $A$ gives $Y$. Otherwise $Ax$ is an equality lift with $t_A\ge1$. Starting at $A$, multiply $\lambda$ by three, lower $t$ by one and increase $d$ by $\min(v,2)$. As in Section~\ref{sec:construct}, the new normalized polynomial is
+\[
+ \operatorname{drop}_{\max(0,2-v)}(z^3R)+X^{1+\mathbf1_{v\ge2}}G L_v(R),
+\]
+where dropping removes the indicated low coefficients and shifts down. In particular $a'\ge3a+3b$ if $v=0$, $a'=3a+b$ if $v=1$, and $(a',b')=(a,3a+b)$ if $v\ge2$. These rules give $0\le d\le2\operatorname{ord}_3(\lambda)$, since a drop at $v=0$ requires $d=t+j\ge1$ on the lifted child.
+
+The rows for one and two follow directly. For three the seed $Y$ has $d=1,R=z^3$. Applied to $R=z^n$, the last operation gives $d=1,a'=n+3,b'\ge\binom{n+3}2$ if $v=1$, and $d=2,a'=1,b'=n+3$ otherwise. Dropping from $d=2$ gives $a'\ge5$. At $(\lambda,d,a)=(3,1,1)$, $b$ starts at three and cannot decrease. A lift adds at least two. A forced product makes $t$ positive. A separated product without a drop cannot produce $t=0$ here, since the right child would need $t=0,v\ge1$ with $(\lambda,d)=(1,0)$ or $(3,1)$. Thus $t=0$ excludes $b=4$. A drop from $d=1$ therefore gives five or at least seven, as required.
+
+At six multiply the row for two by the rows for three. This doubles the leading coefficient and gives $b\ge7$ at $d=2$. At nine, $d=1$ uses $(3,0),(3,1)$ and $d=2$ uses $(3,0),(3,2)$ or two copies of $(3,1)$, giving the table by multiplication. Higher deficits use $(3,2)$ and give $b\ge3$. The last operation above on the row for two gives $d=2,a'=2,b'\ge7$. On a row for three it gives $d'\ge2$. At $v=0$ one has $b\ge3$, at $v=1$ one has $d\ge1$ and $a'\ge6$, and at $v\ge2$ one has $b'\ge3$ with $a'\ge3$ if $d'=2$. A drop from deficit two gives at least eleven for six and seven for nine. A drop from higher deficit gives at least five. Powers of $z$ preserve the bounds. This proves the table.
+
+For the prefix of $V$ we have $t=1,j=2$, so $v=3-d$. At $d=0,1,2,3$ respectively the three-slot counts are $0,a,3a+b,3a+3b+[X^2]R$. At deficit two the bounds are $13$ for $\lambda=6$ and $9$ for $\lambda=9$. At deficit three, possible only for nine, $q\ge5$ gives $a+b\ge3$. Together with the deficit-one rows and the constructions, this proves Theorem~\ref{thm:small}. \hfill$\square$
+
+\page
+\sect{A finite test for every fixed endpoint}\label{sec:growth}
+
+Let $A_h(N)$ be the largest number of distinct middle counts in a family of $3$-uniform words on $[N]$ with $T=1$, $H=h$ and both endpoint cut polynomials fixed. Take zero for an empty family. Although Theorem~\ref{thm:small} gives long intervals at six and nine, the full sizes grow with different exponents.
+
+Fix $h>1$. For every divisor $p\ge3$ of $h$, enumerate nonempty words $B$ with multiplicities at most three and length at most $2p+3$, up to increasing relabeling. Retain $(p,t)$ if some such word satisfies, for a fresh maximum $x$,
+\begin{equation}\label{eq:gap}
+ v_H(B)<2,\quad H(Bxx)=p,\quad M(B)>0,\quad
+ \lambda_T(B)=1,\quad t=v_T(B).
+\end{equation}
+Here $p$ need not be prime. For composite $h$ let $c(h)$ be the maximum length of a list of retained pairs, allowing repetitions and the empty list, with
+\begin{equation}\label{eq:budget}
+ \prod_i p_i\mid h,\qquad
+ \sum_i(\Omega(p_i)+t_i-1)\le\Omega(h)-2 .
+\end{equation}
+This is finite because $p_i\ge3$.
+
+\begin{theorem}\label{thm:growth}
+If $h$ is prime then $A_h(N)=0$ for all large $N$. For composite $h$ with $c(h)=0$, eventually the only middle count is zero. For every other composite $h$,
+\[
+ A_h(N)=N^{2c(h)-1+o(1)}\qquad(N\longrightarrow\infty).
+\]
+In particular $\mathcal S(h)$ is infinite exactly when $h$ is composite and $c(h)>0$.
+\end{theorem}
+
+The singleton gap supplies $(3,0)$. At six the test gives $c=1$, and at $3^r$ and $2\cdot3^r$ for $r\ge2$ it gives $c=r$, since $3^{r+1}>2\cdot3^r$. In particular, combining the upper bound proved below with Theorem~\ref{thm:small},
+\[
+ A_6(N)=\Theta(N),\qquad A_9(N)=N^{3+o(1)} .
+\]
+
+\paragraph{Why short gaps suffice.}
+If $H(A)>0$, then $[X]C_3(A)\ge(|A|-1)/2$. Induct on length, with constants immediate. Otherwise $A=Ux^a$ for $U$ nonempty below $x$. Let $B_i$ count weighted cuts of $U$ into $i$ nonempty pieces. Fix a minimal positive cut into $q\le a+1$ pieces. Refining one part at a time gives $B_{q+1}\ge(|U|-q)/2$ by induction.
+
+\page
+\sect{Counting the relevant gaps}
+
+Proper cuts of $A$ at or before the end of $U$ contribute $\sum_{i\ge1}\binom{a+1}{i-1}B_i$, by putting the first part before the cut and the rest in the slots of $x^a$. For $q\ge2$ the coefficient of $B_q$ is at least $a+1\ge(a+q-1)/2$. At $q=1$ it is one, and for $a\ge2$ the additional cut $Ux|x^{a-1}$ contributes at least two. Since $a\le3$, this proves the bound. In particular if $v_H(U)<a$ and $p=H(Ux^a)$ then $q\le a$, so $p\ge B_{q+1}$ and
+\begin{equation}\label{eq:short}
+ |U|\le2p+3 .
+\end{equation}
+
+Write $v=v_H$, $\lambda=\lambda_H$ and $g=\Omega(\lambda)+e$ with $e$ as in~\eqref{eq:e}. For any word $A$ with $\lambda(A)\mid h$, $\lambda_T(A)=1$ collect a list of pairs by the recursion in Section~\ref{sec:bound}.
+\begin{itemize}
+\item Constants give an empty list. At a forced cut after the last maximum concatenate the two lists.
+\item At a fresh terminal run $Ux^a$, inherit the list of $U$ if $v(U)\ge a$ and take the empty list otherwise. In the first case $v_T(U)\ge1$, since a positive tortoise output in $U$ would give at least two preimages of $A$. Thus $\lambda_T(U)=1$.
+\item At $A=Y'Bx^a$ with $Y'$ ending in the maximum $x$, $B$ nonempty below $x$ and $a=1,2$, retain the list of $Y'$. If $v(B)\ge a$ also take the list of $B$. Otherwise put $p=H(Bx^a)$ and add just the pair $(p,v_T(B))$ if $a=2$ and $M(B)>0$. The tortoise product identity gives $\lambda_T=1$ in both children.
+\end{itemize}
+In each case the inherited leading coefficients divide $\lambda(A)$. Every added pair passes~\eqref{eq:gap} by~\eqref{eq:short}. The product of the listed first coordinates divides $\lambda(A)$ and the cost on the left in~\eqref{eq:budget} is at most $e(A)$, by induction using the formulas for $e$ in Section~\ref{sec:bound}. Write $d(A)$ for the length of this list.
+
+The reason for counting precisely these gaps is that a crossing cut at capacity two may use a maximum separated from a final pair. When the gap has small hare order, the crossing can contribute two extra powers of the alphabet size. We bound those contributions next.
+
+\page
+\sect{An upper bound by evaluation}
+
+Evaluate at $X=1/n$ for $n\ge1$, so $z=1+1/n$. Put $C(A)=C_2(A;1/n)$. Let $L$ bound $C_2(W;1)$ over lengths at most $2h+6$, finite by relabeling, and take $D_h\ge2L$. Under the preceding hypotheses,
+\begin{equation}\label{eq:weight}
+ C(A)\le D_h^{g(A)} z^{3|A|}n^{2d(A)-v(A)}.
+\end{equation}
+The slot expansion gives $C(Ux^a)\le z^{a+2}n^{\min(a,2)}C(U)$. Indeed discarding negative powers decreases the value, the slot factor is at most $z^3 n^{\min(a,2)}$, and the remaining-run factors sum to $z^{a-1}$.
+
+Induct on length. Constants satisfy~\eqref{eq:weight}. A forced split after the last maximum multiplies $C$ with an extra $1/n$, accounting for the extra unit of $v$ while $g,d$ add. A fresh terminal run with $v(U)\ge a$ uses the run bound, since $v$ drops by $a$ and $g$ does not decrease. Otherwise~\eqref{eq:short} bounds the length and $g\ge1$, $v=0$.
+
+For $A=Y'Bx^a$ put $p=\lambda(Bx^a)$. Then $v(A)=v(Y')+1+\max(0,v(B)-a)$. If $v(B)\ge a$, we have $g(A)=g(Y')+g(B)+a-1$. Otherwise $p\ge a+1$, $|B|\le2p+3$ and $g(A)\ge g(Y')+1$. Hence the separating cuts $C(Y')C(Bx^a)/n$ cost at most $D_h^{1-a}$ times the bound in the former case by the run estimate, and $L/D_h$ times it in the latter. This suffices for $a=1$.
+
+For $a=2$ write $Y'=Ux$. Crossings contribute $M(B)$ times $[z^3 C_2(U)/X^2]_{\ge0}$ evaluated at $1/n$, replacing the latter by one for empty $U$. This factor is at most
+\[
+ D_h^{g(Y')}z^{3|Y'|} n^{2d(Y')-v(Y')+1}.
+\]
+For $v(U)\ge1$ use $n^2z^3 C(U)$ and induction, since $\lambda_T(Y')=1$ forces $v_T(U)\ge1$ and $\lambda_T(U)=1$. At $v(U)=0$ use~\eqref{eq:short} and $C_2(Uxx;1)\le L$. If $v(B)\ge2$, multiply by $C(B)$ and use the spare factor $D_h$. Otherwise the contribution vanishes or $M(B)\le L$ and $d(A)=d(Y')+1$. This pays for both powers of $n$ at cost at most $L/D_h$ times~\eqref{eq:weight}. The two contributions together prove the claim.
+
+For $V=Axxx$ on $N$ labels take $n=3N$. For large $N$,~\eqref{eq:short} forces $v(A)=3$, $\lambda(A)=h$. Then $t=v_T(A)=1$, $\lambda_T(A)=1$ and $e(A)=\Omega(h)-2$. This excludes primes. Otherwise $d(A)\le c(h)$, so $M(V)\le3n^2 C(A)\ll_h n^{2c(h)-1}$. At $c(h)=0$ integrality forces zero.
+
+\page
+\sect{Realizing a maximizing list}
+
+Let $h$ be composite. Choose a maximizing list of length $c$, and one witness $B_i$ for each pair. Write $h/\prod_i p_i$ as a product of $q$ primes with repetitions. For each such prime $p'$ use a fixed block $Q(U_{p'-1})$, with $U_a$ as in Section~\ref{sec:spectrum}. Its tortoise count is one, while its middle and hare polynomials both equal $z^{p'}-1$, of order one and leading coefficient $p'$.
+
+For a retained gap $B$ with data $(p,t)$ and a variable positive odd integer $a$ use the block $W_a(B)=U_a s x B x x$, with a fresh singleton $s$ below $U_a$, all alphabets disjoint and $x$ above everything. Put $\beta=M(B)>0$ and $\gamma=M(Bxx)$. Then
+\begin{align*}
+ C_1(W_a)&=z^{a+4}C_1(B),\\
+ C_3(W_a)&=Xz^{a+1}C_3(Bxx),\\
+ C_2(W_a)&=\beta(z^{a+2}-1)/X+Xz^{a+1} C_2(Bxx).
+\end{align*}
+Indeed $U_a s x$ is a single join. The tortoise identity gives the first formula and the separated maxima force the hare cut. At capacity two a crossing must leave all maxima in the last piece with gap output $B$, giving the first summand by the three-slot transform. The orders in tortoise, middle and hare are $t,0,1$ respectively and the leading coefficients are $1,\beta(a+2),p$.
+
+If $c>0$ leave one variable block unchanged. For each other variable block choose one more positive odd integer $b$ and replace the block by $Q(\J(W_a(B),U_b))$. Both endpoint polynomials are multiplied by $z^{b+3}$. The middle polynomial now has order one and leading coefficient
+\[
+ P_B(a,b)=\beta\,\frac{(a+2)(a+2b+7)}2+\gamma
+\]
+by taking the linear coefficient of $z^{b+3} C_2(W_a)$.
+
+Combine the $c$ variable blocks and $q$ fixed blocks by single joins. Put $\ell=c+q$, $t_*=\sum_i t_i$. The budget in~\eqref{eq:budget} gives $t_*\le\ell-2$. The resulting tortoise, hare and middle orders are
+\[
+ t_*,\quad \ell,\quad \ell-\mathbf1_{c>0},
+\]
+with leading coefficients $1,h$ and the product of the middle leading coefficients above.
+
+\page
+\sect{Counting distinct middle values}
+
+Append $t_*$ consecutive fresh single maxima. Each order decreases by one at every step and the leading coefficients persist. Then perform $\ell-2-t_*$ double joins $\J_2(\text{current word},\text{singleton})$ with a low singleton and a fresh largest root at each step. These leave the tortoise count one and decrease the two other orders by one per step, preserving their leading coefficients by~\eqref{eq:join}. The final tortoise, hare and middle orders are $0,2,2-\mathbf1_{c>0}$.
+
+The number of doubles and the number $r_0$ of private triples are fixed independently of the odd parameters. Take an odd $d\ge5$ exceeding the number of doubles by at least three. Choose every parameter independently among the positive odd integers at most $N/(8(c+1))$. For large $N$ the singleton count is at most $L=N-d-r_0-1$, since each parameter contributes its value plus a bounded offset. Raise that count to $L$ by single joins with at most one pair and then singletons. Apply $Q$ to reach $d$ doubles. There are at least two such applications. These operations preserve the three orders and leading coefficients.
+
+Complete endpoint polynomials now agree. Before the fresh maxima the endpoint polynomials are fixed factors times powers of $z$, with only the powers varying. At each fresh single lift with positive input order the multiplier is $z^2/X$. A double join with a singleton multiplies the tortoise polynomial by $z^3$ and the hare polynomial by $z^2(1+X+X^2)/X$ since the hare constant vanishes. Further padding contributes powers of $z$. Thus each endpoint polynomial is a fixed Laurent factor times a power of $z$. The final degree, being length minus one, fixes that power.
+
+Complete with the two tight permutations and the final triple join as in Section~\ref{sec:construct}, using the smallest one or two doubles in the second permutation as before. This gives $N$ labels with $T=1$, $H=h$ and common complete endpoint records. At $c=0$ the middle count is zero. Otherwise it is the prescribed product with $2c-1$ independent parameters.
+
+Each factor divides the resulting middle count, polynomially bounded in $N$ for fixed $h$. For each fixed $P_B(a,b)$ the positive integer $2(P_B-\gamma)/\beta$ determines $a+2$ up to a divisor choice, and then determines $b$. By the elementary divisor estimate of Section~\ref{sec:divisor}, at most $N^{o(1)}$ parameter lists give the same product. The $\gg_h N^{2c-1}$ lists therefore give $N^{2c-1-o(1)}$ distinct middle counts. Together with the upper estimate this proves Theorem~\ref{thm:growth}. \hfill$\square$
+
+\page
+\fontsize{11.6}{15.2}\selectfont
+\sect{How much alphabet is needed?}\label{sec:linear}
+
+The use of periods in Section~\ref{sec:size} gives an elementary existence proof. We now show that the necessary alphabet grows only linearly with the number of coefficients. We work directly with singleton and equal-pair leaves. This removes the parity issues that arise for permutations.
+
+\begin{theorem}\label{thm:linear}
+For fixed $b,m\ge2$, let $N_{b,m}(k)$ be the least positive integer from which the surjectivity and positivity assertions of Theorem~\ref{thm:main} hold at every alphabet size. Then
+\[
+ \lfloor(k+1)/b\rfloor+1\ \le\ N_{b,m}(k)\ \le\ C_{b,m}(k+1).
+\]
+\end{theorem}
+
+Indeed the nonempty cut polynomial is monic of degree $bN-1$, since a cut into singletons has weight one. Thus the zero jet cannot occur if $bN-1\le k$. For the upper bound the key is the following uniformity of the scalar construction.
+
+\begin{lemma}\label{lem:linear}
+For every $m,k$ all scalar jets can be realized identically at every capacity by positive words of multiplicities at most two, with a common weight $O_m(k+1)$ and a common number of doubled labels, both independent of the target.
+\end{lemma}
+
+We give the proof over the next three sections. Use the nonempty cut polynomial $P=P(X)$ of a word whose series agree at every capacity. It is enough to prescribe $P$ through degree $k$ since $G=z^2P$, $X=u/(1-u)$ and $z=1+X$. Multiplication of $P$ by $E=z^2Q$ is implemented by a join with a word of polynomial $Q$. A single lift acts by
+\[
+ \mathcal L(P)=(z^2P-P_0)/X,\qquad P_i=[X^i]P .
+\]
+Use zero for negative indices of an ordinary polynomial. We will use the reflection identity
+\begin{equation}\label{eq:reflection}
+ [X^i]\mathcal L^q(P)=[X^{q+i}]z^{2q}P-[X^{q-2-i}]z^{2q}P,\qquad i\ge0 .
+\end{equation}
+Extend the finite sequence to negative indices by $P_{-1}=0$ and $P_{-2-i}=-P_i$. Multiplication of the Laurent polynomial by $X+2+X^{-1}$ preserves this antisymmetry and acts on its nonnegative coefficients by $\mathcal L$. Its $q$th power is $X^{-q}z^{2q}$. Binomial symmetry gives the second term of~\eqref{eq:reflection}.
+
+\page
+\sect{Setting a block of high coefficients}
+
+Fix one prime-power factor $p^e\parallel m$. Call this the selected component. All other prime-power factors of $m$ are auxiliary. At any \emph{bounded} precision, Lemma~\ref{lem:scalar} supplies multipliers $E=z^2Q$ with arbitrary low coefficients, including arbitrary constant. Indeed, use $L(1+uz^{-1}F)=F$ for the desired weak series $F$. We may take their degrees equal in any finite list. First make their weights equal modulo an even period of $z$ using the lemma, then add tight factors of period weight. Choose one fixed word for each multiplier.
+
+Take a list of $l\ge2$ such multipliers of the same degree $D\ge2$ with initial coefficients
+\[
+ (E_0,E_1,E_2)=(\theta,0,c)\quad\bmod p^e,\qquad
+ (E_0,E_1,E_2)=(0,0,1)\quad\text{elsewhere},
+\]
+for $\theta\in\{0,1\}$ and every $c\bmod p^e$. Combine these prescriptions by the Chinese remainder theorem. A step replaces $P$ by $\mathcal L^2(EP)$, raising the degree by $d=D+2$. Keep $P_0=1$ at the selected component. Write $R=EP$. Then
+\[
+ \mathcal L^2(R)=\frac{z^4R-z^2R_0-X(R_1+2R_0)}{X^2},
+ \qquad [X^0]\mathcal L^2(R)=5R_0+4R_1+R_2 .
+\]
+Thus we may choose either $\theta$ and then $c=1-\theta(5+4P_1+P_2)$ to retain constant one. At every auxiliary component both subtraction terms vanish.
+
+Reverse a monic polynomial by $\widehat P(x)=x^{\deg P}P(1/x)$ and write $Y=1+x$. If the degree after the step is $h$, the reversed polynomial is
+\[
+ Y^4\widehat E\widehat P-R_0 x^h Y^2-(R_1+2R_0)x^{h+1}.
+\]
+Hence the first possible change relative to the pure product is at depth $h$, where it subtracts $\theta$.
+
+Set $h_0=2k+2d+4$. For each $0\le r<d$ start $p^e-1$ independent words of degree $h_0+r-d$, using tight words of weight two more than this degree. Their $P$ are powers of $z$, with constant one. Apply steps at successive resulting degrees $h_0+r+jd$ for $j\ge0$ up to $h_0+k$. Altogether there are $S=(p^e-1)(k+1)$ steps. Each desired depth has exactly $p^e-1$ independent binary choices.
+
+\page
+\sect{Balancing the choices}
+
+Join the resulting words and multiply by enough additional copies of each listed multiplier to bring its total count to $S$. All weights and numbers of doubled labels are now fixed independently of the choices. The degree $n$ is $O_m(k+1)$. Indeed, there are only $d(p^e-1)$ starting words, $l S$ multiplier occurrences and $2S$ individual lifts. At each auxiliary component the final polynomial is fixed in its entirety. There every step is multiplication by $z^4 E/X^2$, and each additional multiplier starts at $X^2$ with coefficient one. The auxiliary leading term is $X^v$ with
+\[
+ v=2(l-1)S.
+\]
+
+To justify successive prescription, follow each reversed word with all subtractions omitted. This reference product always has constant one. Its final value after combination is fixed, since the multiplier counts, lift counts and number of joins are fixed. Divide each actual reversed polynomial by its own reference product as formal series. A pure multiplication leaves the quotient unchanged. At a step of depth $h$ the quotient changes by a series beginning at degree at least $h$, with coefficient $-\theta$ there. This change depends only on choices through that step. When combining the words the quotients multiply. The final reference product is fixed, so later choices do not affect any earlier depth. Taking $\theta=1$ on any number of the $p^e-1$ words at a depth therefore realizes every residue. This programs depths $h_0$ through $h_0+k$, with earlier depths fixed. Any additional fixed multiplication can be included in this reasoning.
+
+\paragraph{Aligning the auxiliary orders.}
+The integer $n$ need not be even. Multiply by a fixed power of $z$ so the new degree $n'$ satisfies
+\[
+ q=n'-h_0+2=v+2w,
+\]
+where $w$ is the smallest power of $p$ exceeding $n+v+k+10$. The added weight $n'-n$ is at least two, so a tight factor supplies it. Both $w$ and $q$ are $O_m(k+1)$. Denote the resulting polynomial by $P$. The earlier prescription argument includes this fixed factor.
+
+Use the bounded-precision construction once more to choose a multiplier $J$ congruent to one through degree $4p^{e-1}$ modulo $p^e$, beginning with $X^2$ of coefficient one at every auxiliary component. There $J^wP$ begins with $X^q$ of coefficient one. At $p^e$, $J^w$ is one through degree $q+k$. Indeed, in its binomial expansion the terms with $1\le i<w/p^{e-1}$ have $p^e\mid\binom wi$, and all higher powers of $J-1$ start strictly beyond $4w>q+k$.
+
+\page
+\sect{Reading the block and completing the linear bound}
+
+Choose $a\ge2$ with $z^{2q+a}=1$ modulo $p^e$ through degree $q+k$, for example by taking $2q+a=2p^e$ times the least power of $p$ greater than $q+k$. Then $a=O_m(k+1)$. Apply $\mathcal L^q$ to $z^aJ^wP$. At each auxiliary component the output is fixed with constant one. At the selected component,~\eqref{eq:reflection} gives through degree $k$
+\[
+ P_{q+i}-P_{q-2-i}\qquad(0\le i\le k).
+\]
+In the reversed polynomial of degree $n'$ these are depths $h_0-2-i$ and $h_0+i$. The first is fixed and the second is freely prescribed. All factors, including the $w$ copies of $J$, have total weight $O_m(k+1)$.
+
+Repeat for each prime-power component and join the words. In each component the contributions of all other words are fixed units. Divide the desired jet by those units and by the fixed join factors before prescribing its selected polynomial. The numbers of doubled labels and all degrees stay independent of the choices. This proves Lemma~\ref{lem:linear}. \hfill$\square$
+
+\begin{proof}[Upper bound in Theorem~\ref{thm:linear}]
+Take $K=3b-4$, $q_0=k+b-1+K(b-1)$. Apply Section~\ref{sec:sep} through degree $q_0+1$, using Lemma~\ref{lem:linear} for every scalar factor, including identity choices. There are boundedly many such factors and lifts in terms of $b$ and their requested degrees are at most $k+O_b(1)$. Thus the provisional number $S_0$ of singleton and doubled labels together and the number $D_0$ of doubles, excluding the full seed label, are fixed in advance and $O_{b,m}(k+1)$.
+
+Set $S=N-K-2$. If $S-S_0$ is odd, schedule one extra fresh maximum and put $\epsilon=1$, otherwise put $\epsilon=0$. Choose $d\in\{0,1\}$ so that $(b-1)S-D_0-d+K$ is odd. Schedule a tight padding factor of weight $t=S-S_0-\epsilon+d$ with $d$ pairs. For $S\ge S_0+5$ this is feasible, since $t-3d$ is even and at least two. This fixes $|C|$ and all sizes before solving for any jets.
+
+Use the actual factor $z^{|C|}$ in Section~\ref{sec:size}, solve backwards through the runs, divide by $z^t$ and, if needed, invert the extra lift by $L(1+uz^{-1}F)=F$. The provisional word is now synthesized at its planned size. The final alphabet has exactly $N$ labels, giving the asserted bound.
+\end{proof}
+
+\page
+\normalsize
+\sect{Verification and open questions}
+\paragraph{Checking the two example words.}
+For an independent way to reproduce Figure~1, let $x$ be the largest letter of a nonempty output $W$ and let $c$ be the smaller of its multiplicity and the capacity $a$. Unless the last $c$ letters are $x$, the count is zero. Otherwise write
+\[
+ W=A_0 x A_1 x\cdots x A_s x^c
+\]
+with all $A_i$ below $x$, where $s$ is the number of excess copies. The first $c$ input maxima separate preimages of $c+1$ consecutive pieces of $A_0$. Each excess maximum emits one $x$ and starts another gap. Thus
+\[
+ F_a(W)=[u^c]G_a(A_0)\prod_{i=1}^s F_a(A_i).
+\]
+Start from $F_a(\varnothing)=1$ and evaluate on successive intervals. This calculation gives the following first three nonempty cut coefficients for the two words.
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+& $C_1$&$C_2$&$C_3$\\\midrule
+First & $(1,44,946)$&$(9,351,6708)$&$(9,360,7035)$\\
+Second & $(1,44,946)$&$(10,385,7270)$&$(9,360,7035)$\\\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Open questions.}
+For which integers $h$ does $\mathcal S(h)$ contain every sufficiently large integer? For $h=9$, what is the leading asymptotic for the number of distinct middle counts at a given alphabet size? A separate question asks which exact vectors of four or more positive fertilities occur. Simultaneous congruences alone do not give exact vector realizations.
+
+\paragraph{Research and verification note.}
+This is an unreviewed draft. OpenAI Codex developed the constructions, arguments, text and accompanying checks under the author's direction. Lean checks selected algebraic steps, including the separation of the rows. The word constructions and theorems here rely on the written proofs.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{DK} C. Defant and N. Kravitz. \href{https://arxiv.org/abs/1809.09158}{Stack-sorting for words}. \emph{Australas. J. Combin.} \textbf{77} (2020), 51--68.
+\bibitem{Defant} C. Defant. \href{https://arxiv.org/abs/1809.04421}{Fertility numbers}. \emph{J. Combin.} \textbf{11} (2020), 527--548.
+\bibitem{Khan} F. Khan. \href{https://arxiv.org/abs/2609.05681}{Stack sorting on words with bounded-repetition}. arXiv:2609.05681 (2026).
+\bibitem{Rows} R. Rompich. \href{https://doi.org/10.5281/zenodo.25266561}{Prime and composite rows in the joint stack-sorting spectrum}. Zenodo preprint (2026).
+\end{thebibliography}
+\endgroup
+\end{document}

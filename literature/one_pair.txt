@@ -1,0 +1,3 @@
+exhaustive jet identities, moduli 2..9, degrees 0..3, both weights: 35368
+seeded jet identities through degree 49: 1000
+weight and completion checks, multiplicities 2..100: 5940

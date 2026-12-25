@@ -1,0 +1,21 @@
+Verified H=4 and H=8 with M=0
+states 24 by f [(0, 20), (1, 4)]
+states 140 by f [(0, 115), (1, 25)]
+states 390 by f [(0, 320), (1, 70)]
+states 523 by f [(0, 438), (1, 85)]
+states 533 by f [(0, 448), (1, 85)]
+states 533 by f [(0, 448), (1, 85)]
+H 6 deficit 0 clipped M [0]
+H 6 deficit 1 clipped M [2, 6, 8, 10, 11]
+H 6 deficit 2 clipped M [11]
+H 6 deficit 3 clipped M []
+H 9 deficit 0 clipped M [0]
+H 9 deficit 1 clipped M [3, 5, 7, 8, 9, 10, 11]
+H 9 deficit 2 clipped M [9, 11]
+H 9 deficit 3 clipped M [11]
+K 18 H 6 witnesses 9 largest M 14
+K 18 H 9 witnesses 7 largest M 10
+K 19 H 6 witnesses 11 largest M 16
+K 19 H 9 witnesses 8 largest M 11
+K 22 H 6 witnesses 17 largest M 22
+K 22 H 9 witnesses 11 largest M 14
