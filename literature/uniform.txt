@@ -1,0 +1,6 @@
+b 2 m 2 order 1 targets 16 smallest tested alphabet 263 expanded 15
+b 3 m 2 order 0 targets 8 smallest tested alphabet 531 expanded 7
+b 3 m 2 order 2 targets 1 smallest tested alphabet 5712 expanded 1
+b 3 m 3 order 1 targets 1 smallest tested alphabet 75762 expanded 0
+b 4 m 2 order 1 targets 1 smallest tested alphabet 18240 expanded 1
+b 5 m 2 order 1 targets 1 smallest tested alphabet 164096 expanded 0

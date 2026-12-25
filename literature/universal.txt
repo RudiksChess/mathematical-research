@@ -1,0 +1,13 @@
+15-symbol example (2190201, 25394150, 175952100, 934323650, 4173441925, 16443644351) (7824, 153296, 1624748, 12322312, 74737122, 384542622)
+Small plan expansions checked through degree 5 176
+Independent completion checks 343
+modulus 2 degree 2 pairs 64 two sizes each, largest starter 1023
+modulus 3 degree 1 pairs 81 two sizes each, largest starter 19058
+modulus 4 degree 1 pairs 256 two sizes each, largest starter 4202
+modulus 5 degree 1 pairs 2 two sizes each, largest starter 12941
+modulus 6 degree 1 pairs 2 two sizes each, largest starter 444408
+modulus 8 degree 2 pairs 2 two sizes each, largest starter 112369
+modulus 9 degree 1 pairs 2 two sizes each, largest starter 232309
+modulus 12 degree 0 pairs 2 two sizes each, largest starter 5044801
+modulus 25 degree 2 pairs 2 two sizes each, largest starter 10704301
+modulus 2 degree 7 pairs 2 two sizes each, largest starter 4512

@@ -20,7 +20,7 @@ For $k\ge2$ let $R_k(c)$ be the minimum $r$ that realizes *every* tuple of weak 
 |---|---|
 | 2 | [Earlier classification](branch-threshold.md), with thresholds 11, 8 and 7 |
 | 3 | $R_3(0)=16$, $R_3(1)=12$, $R_3(c)=10$ for $2\le c\le8$, and $R_3(c)=9$ for $c\ge9$ |
-| 4 | $R_4(c)$ is finite exactly when $c\ge4$. Its finite values are [at least 16](branch-image.md) and remain open. |
+| 4 | $R_4(c)$ is finite exactly when $c\ge4$. The [global threshold draft](branch-global.md) gives the proposed exact values, ranging from 84 down to 54. |
 | 5 and higher | $R_k(c)=\infty$ for every budget. Even allowing arbitrarily many corrections, the tuple $1+u^5\bmod (25,u^6)$ is missing. |
 
 Thus the [large-prime result at fixed order](local-branching.md#3-arbitrary-fixed-order-via-mixed-character-sums) genuinely needs a restriction on the modulus. The negative results concern this family only. They place no restriction on all positive words or on the validity of the typical quarter.

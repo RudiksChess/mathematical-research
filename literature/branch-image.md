@@ -9,7 +9,7 @@ Use the standard family and the coordinates $X=z-1$, $H$, $w_i$, $A$, $B$ from t
 * For **every** $r,c$, each attainable prefix through degree four has exactly five possible next coefficients. They form one residue class modulo five.
 * For **every** $r\ge16$, a prefix through degree four is attainable exactly when $A\in J_c$. A record through degree five is attainable exactly when $A\in J_c$ and $B=0$.
 * The number 16 is sharp for each budget. The prefix $3+10X^2+15X^3+7X^4$ has $A=0$ but is impossible with fifteen branches even with all corrections.
-* Consequently the attainable fraction of all six-coefficient tuples with unit constant, at $r\ge16$, is $\min(c+1,5)/25$. For $c\ge4$ this gives 39,062,500 out of 195,312,500 tuples. In particular **16 is a lower bound for the universal five-coefficient problem over all admissible moduli**, even when corrections are unlimited. Whether that lower bound suffices globally is open here.
+* Consequently the attainable fraction of all six-coefficient tuples with unit constant, at $r\ge16$, is $\min(c+1,5)/25$. For $c\ge4$ this gives 39,062,500 out of 195,312,500 tuples. In particular **16 is a lower bound for the universal five-coefficient problem over all admissible moduli**, even when corrections are unlimited. The [global threshold draft](branch-global.md) gives a stronger obstruction at 1225 and a matching upper bound.
 
 All counts also hold in $u$ because the triangular change of variables preserves the leading coefficient of each difference. These results concern the given family of series.
 

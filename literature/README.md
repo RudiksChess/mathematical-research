@@ -6,6 +6,14 @@
 
 [Detailed literature screen and limits](https://github.com/RudiksChess/stack-sorting-fertility/blob/main/RESEARCH.md)
 
+## Simultaneous preimage counts
+
+The [draft and reading guide](../research-notes/simultaneous/README.md) connect the following arguments to the [selected Lean checks](../formalizations/modular-cuts/README.md). Run [the transcript checker](verify_modular_cuts.py) to repeat the computational tests.
+
+- [Fixed endpoint classification](middle-classification.md), [small exact spectra](middle-small.md), [hand proof](middle-elementary.md), and [growth bounds](middle-growth.md).
+- [Every stack capacity at once](uniform.md), [the double-occurrence case](universal.md), [optimal order for permutations](permutation-linear.md), and [one repeated label](one-double-image.md).
+- [Sharp five-coefficient thresholds](branch-global.md) combining the [prime five](branch-five-local.md), [prime seven](branch-seven.md) and [larger prime checks](branch_tail.py).
+
 ## Research directions
 
 The [frontier review](where-to-go-next.md) compares the latest drafts with the literature. The [intermediate-capacity argument](capacity-fibers.md) has a [finite verification script](check_frontiers.py). Both notes are drafts.

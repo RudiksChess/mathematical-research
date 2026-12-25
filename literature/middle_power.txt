@@ -1,0 +1,17 @@
+Three-capacity forward and inverse checks 1680 words
+Capacity 1 preimages of 2122 [(2, 2, 1, 2)]
+Capacity 2 preimages of 2122 [(2, 2, 2, 1)]
+Capacity 3 preimages of 2122 []
+Full block and Q identities through 11 singleton labels
+K 11 H 9 words 1 degrees 33 distinct 1 M [5]
+K 13 H 9 words 3 degrees 39 distinct 3 M [5, 7, 10]
+K 15 H 9 words 5 degrees 45 distinct 5 M [5, 7, 9, 10, 12]
+K 17 H 9 words 7 degrees 51 distinct 7 M [5, 7, 9, 10, 11, 12, 14]
+K 19 H 9 words 9 degrees 57 distinct 9 M [5, 7, 9, 10, 11, 12, 13, 14, 16]
+K 21 H 27 words 9 degrees 63 distinct 9 M [30, 40, 42, 50, 54, 56, 60, 72, 80]
+K 25 H 81 words 5 degrees 75 distinct 4 M [180, 240, 252, 360]
+K 35 H 9 words 25 degrees 5 distinct 25 M (5, 32)
+K 31 H 27 words 64 degrees 5 distinct 40 M (30, 196)
+K 31 H 81 words 55 degrees 5 distinct 27 M (180, 800)
+K 35 H 243 words 50 degrees 5 distinct 19 M (1080, 3840)
+Example with T=1, M=H=9: 14 13 12 11 9 6 5 6 6 4 7 3 8 9 2 1 2 2 10 11 12 13 14 7 5 8 4 10 3 12 1 13 7 5 8 4 9 3 10 1 11 14 15 15 15

@@ -1,0 +1,8 @@
+K 15 pairs [] passive [2, 2] H 4 M [0]
+K 22 pairs [(3, 0)] passive [2] H 6 M [6, 10, 14]
+K 29 pairs [(3, 0), (3, 0)] passive [] H 9 M [54, 215, 126]
+K 30 pairs [(16, 1)] passive [2, 2] H 64 M [12, 20, 28]
+K 32 pairs [(53, 0)] passive [2] H 106 M [18, 30, 42]
+K 34 pairs [(3, 0), (12, 0)] passive [2] H 72 M [180, 550, 420]
+K 38 pairs [(12, 0), (16, 1)] passive [3] H 576 M [279, 840, 651]
+K 42 pairs [(3, 0), (16, 1)] passive [2, 2] H 192 M [372, 1120, 868]

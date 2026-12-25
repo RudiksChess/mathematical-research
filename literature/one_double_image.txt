@@ -1,0 +1,14 @@
+m 2 k 0 length even pairs 2
+m 2 k 0 length odd pairs 4
+m 2 k 1 length even pairs 8
+m 2 k 1 length odd pairs 8
+m 2 k 2 length even pairs 16
+m 2 k 2 length odd pairs 32
+m 2 k 4 length even pairs 128
+m 2 k 4 length odd pairs 256
+m 3 k 1 length even pairs 81
+m 3 k 1 length odd pairs 81
+m 4 k 1 length even pairs 128
+m 4 k 1 length odd pairs 128
+m 6 k 1 length even pairs 648
+m 6 k 1 length odd pairs 648

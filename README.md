@@ -4,6 +4,10 @@
 
 I work on combinatorics, mathematical logic and verified algorithms. This repository collects my research notes, computational experiments and links to formal proofs. The [verification guide](publications/verification.md) connects each manuscript to its Lean proofs, computational checks and remaining written arguments.
 
+## Current research draft
+
+[Simultaneous preimage counts for stack sorting with bounded repetition](research-notes/simultaneous/) studies what the two endpoint counts reveal about intermediate stack capacities. The [manuscript](research-notes/simultaneous/main.pdf) gives a proposed classification at fixed tortoise count one and a linear size bound for prescribing residues. [Verification scope](formalizations/modular-cuts/) · [Supporting studies](literature/README.md). This draft awaits independent review.
+
 ## Preprints
 
 - [Sharp thresholds for a product and a Laurent sum modulo m](publications/branch/) · [Zenodo](https://doi.org/10.5281/zenodo.25434745) · [Lean 4](formalizations/branch/). How many units can prescribe both a product and a Laurent sum? The sharp length falls from eleven to eight and then to seven as the correction budget grows. One correction count must work across all prime powers.

@@ -2,6 +2,8 @@
 
 **Research note for Rudik Rompich · 19 December 2026 · draft for independent review**
 
+The [follow-up proof](middle-classification.md) gives a finite criterion at every fixed positive hare count above one, and the [small spectra](middle-small.md) include the exact cases at six and nine.
+
 [Khan, Definition 2.1](https://arxiv.org/pdf/2609.05681#page=2) defines $s_m$ by pushing a smaller letter, popping a smaller top before retrying a larger input, and allowing at most $m$ equal letters together on the stack. At capacity, pop one equal top and retry the input. Write $F_m(w)=|s_m^{-1}(w)|$. On words with three copies of each letter the [Defant–Kravitz](https://arxiv.org/abs/1809.09158) tortoise and hare counts are $F_1$ and $F_3$, respectively. The multiset is preserved on a pass.
 
 **Proposition.** For every $r\ge1$ there is a positive integer $h_r$ and a family of 3-uniform words on $4r-1$ letters for which

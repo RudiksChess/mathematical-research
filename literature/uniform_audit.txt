@@ -1,0 +1,7 @@
+b 2 separator rows 2 completed words times capacities 4
+b 3 separator rows 3 completed words times capacities 6
+b 4 separator rows 4 completed words times capacities 8
+b 5 separator rows 5 completed words times capacities 10
+b 6 separator rows 6 completed words times capacities 12
+b 7 separator rows 7 completed words times capacities 14
+b 8 separator rows 8 completed words times capacities 16
