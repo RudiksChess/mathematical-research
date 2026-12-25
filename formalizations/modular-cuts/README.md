@@ -20,7 +20,7 @@ With the required mathlib modules already cached, omit the option. The runner us
 
 ## General classification
 
-Start with the [audit](../../research-notes/simultaneous/audit.md). The last row states the classification at the level of the actual extremum, with the remaining word hypotheses explicit.
+Start with the [audit](../../research-notes/simultaneous/audit.md). The final word results below discharge the two inputs to the classification. The real logarithmic limit is explained in the audit.
 
 | Files | Result and scope |
 |---|---|
@@ -32,6 +32,14 @@ Start with the [audit](../../research-notes/simultaneous/audit.md). The last row
 | [EndpointShort](EndpointShort.lean) | The improved short-gap and terminal cutoffs from local slot counts and refinement hypotheses. These estimates are independent of the main verification chain. |
 | [DivisorGrowth](DivisorGrowth.lean), [EndpointLower](EndpointLower.lean) | Uniform divisor bound and parameter recovery. The power estimate assumes just the corresponding divisibilities, positivity, pair formula and output membership at polynomial scale. |
 | [EndpointClassification](EndpointClassification.lean) | Two-sided finite inequalities for any supported set containing the parameter family. |
-| [WordSpectrum](WordSpectrum.lean) | Defines the maximum over complete endpoint records. Proves the three cases given upper traces and the relevant lower witnesses. Establishing these hypotheses uniformly for all large alphabets is open in Lean. |
+| [WordSpectrum](WordSpectrum.lean) | Defines the maximum over complete endpoint records. Proves the three cases given upper traces and the relevant lower witnesses. The next rows discharge those hypotheses. |
+| [WordUpperBridge](WordUpperBridge.lean), [WordMass](WordMass.lean), [WordNormalize](WordNormalize.lean) | Construct traces by induction on words. Normalize the actual rational evaluation by its hare order and word length. |
+| [WordMiddleExact](WordMiddleExact.lean), [WordEvalConv](WordEvalConv.lean), [WordEvalFresh](WordEvalFresh.lean), [WordEvalShort](WordEvalShort.lean), [WordEvalGap](WordEvalGap.lean) | Split and crossing recurrence, truncated convolution, fresh runs and short pieces. The short bound is uniform in the evaluation denominator. |
+| [WordLowerReduced](WordLowerReduced.lean), [WordRawMiddle](WordRawMiddle.lean), [WordDouble](WordDouble.lean), [WordLowerTerminal](WordLowerTerminal.lean) | Raw block coefficients, double step, and terminal counts and records at every degree. |
+| [WordLowerIndependent](WordLowerIndependent.lean) | Proves all local identities for the construction. Its lower power estimate also works independently of the upper decomposition. |
+| [WordSharp](WordSharp.lean), [WordLowerSpectrum](WordLowerSpectrum.lean) | Prime exclusion, eventual singleton spectrum in the composite zero case, exact finite reduction, endpoint one, and the infinite-spectrum equivalence for all positive endpoints. |
+| [WordOverall](WordOverall.lean) | Uniform upper trace, individual middle bound and two-sided power inequalities for the extremum. No trace or construction hypotheses remain. |
+| [WordDeficit](WordDeficit.lean), [WordSmallGap](WordSmallGap.lean) | Middle order deficit, one-gap identity and an equivalent faster retention test. |
+| [WordWindow](WordWindow.lean), [WordWindowPowers](WordWindowPowers.lean) | Finite optimization for the [window conjecture](../../literature/middle-windows.md), including six, nine, twelve and two infinite families. The interpretation as a growth exponent remains a written argument. |
 
 The [computational checks](../../literature/verify_modular_cuts.py) are separate from Lean. In particular the finite coverage calculation at primes 11 through 113 uses Python.

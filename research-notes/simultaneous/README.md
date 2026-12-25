@@ -8,6 +8,8 @@ For a target word, let $T,M,H$ count its preimages when the stack can hold one, 
 
 [Classification audit](audit.md) · [Literature comparison](../../literature/middle-priority.md) · [Candidate bounds at every degree](../../literature/middle-envelope.md)
 
+The [word-level proof](../../formalizations/modular-cuts/WordOverall.lean) and [infinite-spectrum criterion](../../formalizations/modular-cuts/WordLowerSpectrum.lean) now cover the fixed-endpoint classification. The [envelope audit](../../literature/envelope-review.md) and the [high-degree windows](../../literature/middle-windows.md), [single coefficients](../../literature/middle-one-coefficient.md) and [linear coefficient at six](../../literature/middle-edge-six.md) are separate research drafts.
+
 ## Where to start
 
 | Pages | Claim in the draft | How to test it |
@@ -34,7 +36,7 @@ From the repository root, run the following commands with Python 3.10 or newer a
     python3 -EB literature/verify_modular_cuts.py
     bash formalizations/modular-cuts/verify.sh --cache
 
-The [quick check](check_manuscript.py) verifies Figure 1, all 45 coefficients at each endpoint, four example gaps and the two mixed-modulus branch obstructions. The longer Python runner compares regenerated output with checked-in transcripts. The Lean runner compiles into a temporary directory and checks the reported dependencies of selected theorems. The English arguments connecting recurrence, state, word, and growth results are still required.
+The [quick check](check_manuscript.py) verifies Figure 1, all 45 coefficients at each endpoint, four example gaps and the two mixed-modulus branch obstructions. The longer Python runner compares regenerated output with checked-in transcripts. The Lean runner compiles into a temporary directory and checks the reported dependencies of selected theorems. For the fixed-endpoint classification the passage from power inequalities to the real logarithmic limit is in prose. Other parts of the manuscript, including the general modular construction, still require the written arguments.
 
 To rebuild the paper, run twice in this directory.
 

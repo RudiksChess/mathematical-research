@@ -1,0 +1,9 @@
+K 26 H 6 gaps 1 slack 0 parameters 2 distinct records 4 last first difference 11
+K 32 H 12 gaps 1 slack 1 parameters 3 distinct records 8 last first difference 20
+K 39 H 24 gaps 1 slack 2 parameters 4 distinct records 16 last first difference 31
+K 38 H 9 gaps 2 slack 0 parameters 4 distinct records 16 last first difference 21
+K 43 H 18 gaps 2 slack 1 parameters 5 distinct records 32 last first difference 27
+K 55 H 128 gaps 1 slack 1 parameters 3 distinct records 8 last first difference 24
+K 59 H 192 gaps 2 slack 1 parameters 5 distinct records 32 last first difference 31
+K 72 H 54 gaps 3 slack 2 parameters 8 distinct records 16 last first difference 48
+K 39 H 30 gaps 1 slack 1 parameters 3 distinct records 8 last first difference 23
