@@ -6,6 +6,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 MODULES = (
+    'endpoint_attack', 'completion_attack', 'priority_gap_check',
     'branch_five_local', 'branch_seven', 'branch_tail', 'universal', 'uniform',
     'uniform_audit', 'middle_power', 'small', 'growth', 'permutation_jets',
     'permutation_quadratic', 'permutation_linear', 'one_pair', 'two_pairs', 'one_double_image', 'classification',
