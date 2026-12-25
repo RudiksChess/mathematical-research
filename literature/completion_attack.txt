@@ -1,0 +1,12 @@
+Negative control D=4: 1449 > 1222
+K 15 pairs [] passive [2, 2] slack 0 words 1 H 4 distinct M 1 range 0 0 endpoint degree 44
+K 21 pairs [] passive [2, 3, 2] slack 1 words 1 H 12 distinct M 1 range 0 0 endpoint degree 62
+K 22 pairs [(3, 0)] passive [2] slack 0 words 3 H 6 distinct M 3 range 6 14 endpoint degree 65
+K 29 pairs [(3, 0), (3, 0)] passive [] slack 0 words 9 H 9 distinct M 9 range 54 560 endpoint degree 86
+K 38 pairs [(12, 0), (16, 1)] passive [3] slack 0 words 9 H 576 distinct M 9 range 279 1953 endpoint degree 113
+K 42 pairs [(3, 0), (16, 1)] passive [2, 2] slack 1 words 9 H 192 distinct M 9 range 372 2604 endpoint degree 125
+K 49 pairs [(57, 2)] passive [2, 2, 2] slack 0 words 3 H 456 distinct M 3 range 24 56 endpoint degree 146
+K 56 pairs [(3, 0), (57, 2)] passive [2, 3, 2] slack 1 words 9 H 2052 distinct M 9 range 2592 11256 endpoint degree 167
+K 52 pairs [(3, 0), (16, 1), (3, 0)] passive [] slack 0 words 33 H 144 distinct M 33 range 1674 52080 endpoint degree 155
+K 63 pairs [(3, 0), (3, 0), (57, 2)] passive [2, 2] slack 1 words 33 H 2052 distinct M 33 range 15552 300160 endpoint degree 188
+K 62 pairs [(16, 1), (16, 1), (3, 0)] passive [2] slack 0 words 33 H 1536 distinct M 33 range 3348 104160 endpoint degree 185

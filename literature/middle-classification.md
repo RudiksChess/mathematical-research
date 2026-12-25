@@ -4,6 +4,8 @@ Further research draft for Rudik Rompich, developed by OpenAI Codex. Independent
 
 Fix $h>1$. Let $A_h(K)$ be the maximum number of distinct middle counts achieved on $K$ labels by 3-uniform words with $T=1$, $H=h$ and common complete endpoint cut polynomials. If there are no words, set $A_h(K)=0$. Write $\mathcal S(h)$ for the union of all middle counts with these endpoint counts, over all alphabet sizes.
 
+The forward block decomposition at repeated maxima is [Khan, Theorem 7.5](https://arxiv.org/pdf/2609.05681#page=10). The inverse counts here also track empty slots and cuts crossing a repeated maximum. See the [classification audit](../research-notes/simultaneous/audit.md) and [literature comparison](middle-priority.md).
+
 ## The test
 
 For each divisor $p\ge3$ of $h$, consider every nonempty gap word $B$ with multiplicities at most three and length at most $2p+3$, relabeled by ranks. Include the pair $(p,t)$ in a list if, with $x$ a fresh largest letter,

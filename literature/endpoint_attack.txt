@@ -1,0 +1,16 @@
+Rank words with at most three copies per letter
+n 1 alphabet at most 1 words 1
+n 2 alphabet at most 2 words 3
+n 3 alphabet at most 3 words 13
+n 4 alphabet at most 4 words 74
+n 5 alphabet at most 5 words 530
+n 6 alphabet at most 6 words 4550
+n 7 alphabet at most 7 words 45570
+n 8 alphabet at most 4 words 31080
+n 9 alphabet at most 4 words 92400
+Total 174221
+Branches [('constant', 3), ('forced', 133023), ('fresh 1', 7901), ('fresh 2', 2141), ('fresh 3', 731), ('separated 1', 26410), ('separated 2', 4012)]
+Tests [('coefficients at unit T lead', 229331), ('minimum D=2', 430), ('minimum D=3', 4), ('minimum D=4', 2), ('nonzero crossing', 1773), ('nonzero crossing at unit T lead', 290), ('positive hare', 5974), ('positive lower at g>0, i>0', 63071), ('reversed coefficients', 229331), ('sharp proper cuts', 1), ('too small if D=1', 436), ('unit T lead', 27988)]
+Retained pairs encountered [(3, 0), (6, 0), (10, 0), (12, 0), (15, 0), (18, 0), (21, 0), (24, 0), (25, 0), (28, 0), (38, 0), (40, 0), (44, 0), (49, 0), (62, 0), (90, 0)]
+3-uniform, four labels, 369600 forward inputs per capacity
+(H,M) at T=1,H<=9 and number of outputs [((4, 0), 18), ((6, 0), 22), ((6, 2), 2), ((6, 6), 1), ((6, 13), 2), ((8, 0), 5), ((9, 3), 2)]

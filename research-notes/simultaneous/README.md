@@ -6,6 +6,8 @@
 
 For a target word, let $T,M,H$ count its preimages when the stack can hold one, two or three equal letters in a run. A cut record counts preimages after splitting the output into consecutive pieces. The central question is how much the endpoint records determine.
 
+[Classification audit](audit.md) · [Literature comparison](../../literature/middle-priority.md) · [Candidate bounds at every degree](../../literature/middle-envelope.md)
+
 ## Where to start
 
 | Pages | Claim in the draft | How to test it |
