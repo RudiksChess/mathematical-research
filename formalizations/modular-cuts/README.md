@@ -1,6 +1,6 @@
 # Lean checks for modular cuts and middle spectra
 
-Companion to the [research manuscript](../../research-notes/simultaneous/README.md) and the [five-coefficient branch draft](../../literature/branch-global.md). These formalizations cover selected implications and calculations. They do not prove the full paper in Lean.
+Companion to the [simultaneous counts preprint](https://doi.org/10.5281/zenodo.25645597), its [reading guide](../../research-notes/simultaneous/README.md) and the [five-coefficient branch draft](../../literature/branch-global.md). These formalizations cover selected implications and calculations. They do not prove the full paper in Lean.
 
 Run from the repository root.
 
