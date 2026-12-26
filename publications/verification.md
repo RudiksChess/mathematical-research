@@ -2,11 +2,11 @@
 
 **Rudik Rompich · 25 December 2026**
 
-These checks concern the mathematical statements described below. They do not certify novelty, journal acceptance or independent peer review. OpenAI Codex and its agents assisted with the proofs, code, manuscripts and checks.
+All six preprints have public Zenodo records. These checks concern the mathematical statements described below. They do not certify novelty, journal acceptance or independent peer review. OpenAI Codex and its agents assisted with the proofs, code, manuscripts and checks.
 
 | Record | Verified in Lean | Limits |
 |---|---|---|
-| [Simultaneous counts](https://research.rudiks.com/papers/simultaneous-preimage-counts/) | [WordOverall](../formalizations/modular-cuts/WordOverall.lean) and [WordLowerSpectrum](../formalizations/modular-cuts/WordLowerSpectrum.lean) check the power bounds and infinite-spectrum criterion. | The limit argument and parts of the modular construction remain written proofs. |
+| [Simultaneous counts](https://zenodo.org/records/25645597) | [WordOverall](../formalizations/modular-cuts/WordOverall.lean) and [WordLowerSpectrum](../formalizations/modular-cuts/WordLowerSpectrum.lean) check the power bounds and infinite-spectrum criterion. | The limit argument and parts of the modular construction remain written proofs. |
 | [Sharp thresholds](https://zenodo.org/records/25434745) | [Lean 4.29](../formalizations/branch/MainBranch.lean) verifies the sharp 11, 8 and 7 lengths and the polynomial triple equivalence. | Seven finite decisions rely on the native compiler. Higher-order investigations are separate. |
 | [Uniform words](https://zenodo.org/records/25224505) | The individual spectra, each at every fixed multiplicity at least two. Five declarations audited in the [uniform project](https://github.com/RudiksChess/stack-sorting-fertility/tree/3f9ad41ff591049e64f164c81aa51710a9962557). | The two maps can have different targets. The paper's length bound is a written proof. |
 | [Joint fertilities](https://zenodo.org/records/25224601) | The joint construction, optimal universal factor four, composite diagonal and density one. Nine core and two density declarations audited in the [joint project](https://github.com/RudiksChess/joint-fertility/tree/978bf0b1ac057af844fc65b995aac45eac16ad77). | Finite searches for prime diagonals give no general exclusion. |
@@ -15,7 +15,7 @@ These checks concern the mathematical statements described below. They do not ce
 
 ## What was rerun
 
-The [simultaneous counts checks](../research-notes/simultaneous/) cover 96 Lean modules with standard axiom reports and 24 reproduced Python transcripts. The [window](../literature/middle-windows.md) and [envelope](../literature/envelope-review.md) extensions await review.
+The [simultaneous counts checks](../research-notes/simultaneous/) cover 96 Lean modules with standard axiom reports and 24 reproduced Python transcripts. The [v1.0 PDF and ZIP](https://doi.org/10.5281/zenodo.25645597) downloaded from Zenodo match the [release SHA-256 hashes](zenodo-sha256.txt). The [window](../literature/middle-windows.md) and [envelope](../literature/envelope-review.md) extensions await review.
 
     python3 -EB research-notes/simultaneous/check_manuscript.py
     python3 -EB literature/verify_modular_cuts.py

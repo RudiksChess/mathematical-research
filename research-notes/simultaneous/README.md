@@ -2,7 +2,7 @@
 
 **Rudik Rompich · 25 December 2026 · Preprint v1.0 · Awaiting independent review**
 
-[Read the 26-page paper](main.pdf) · [LaTeX](main.tex) · [Lean scope](../../formalizations/modular-cuts/README.md) · [Verification runner](../../literature/verify_modular_cuts.py)
+[Zenodo v1.0](https://doi.org/10.5281/zenodo.25645597) · [Read the 26-page paper](main.pdf) · [LaTeX](main.tex) · [Lean scope](../../formalizations/modular-cuts/README.md) · [Verification runner](../../literature/verify_modular_cuts.py)
 
 For a target word, let $T,M,H$ count its preimages when the stack can hold one, two or three equal letters in a run. A cut record counts preimages after splitting the output into consecutive pieces. The central question is how much the endpoint records determine.
 
