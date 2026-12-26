@@ -1,6 +1,6 @@
 # Simultaneous preimage counts for stack sorting with bounded repetition
 
-**Rudik Rompich · 25 December 2026 · Local draft for independent review**
+**Rudik Rompich · 25 December 2026 · Preprint v1.0 · Awaiting independent review**
 
 [Read the 26-page paper](main.pdf) · [LaTeX](main.tex) · [Lean scope](../../formalizations/modular-cuts/README.md) · [Verification runner](../../literature/verify_modular_cuts.py)
 
@@ -8,9 +8,11 @@ For a target word, let $T,M,H$ count its preimages when the stack can hold one, 
 
 [Classification audit](audit.md) · [Literature comparison](../../literature/middle-priority.md) · [Candidate bounds at every degree](../../literature/middle-envelope.md)
 
+The [word-level proof](../../formalizations/modular-cuts/WordOverall.lean) and [infinite-spectrum criterion](../../formalizations/modular-cuts/WordLowerSpectrum.lean) now cover the fixed-endpoint classification. The [envelope audit](../../literature/envelope-review.md) and the [high-degree windows](../../literature/middle-windows.md), [single coefficients](../../literature/middle-one-coefficient.md) and [linear coefficient at six](../../literature/middle-edge-six.md) are separate research drafts.
+
 ## Where to start
 
-| Pages | Claim in the draft | How to test it |
+| Pages | Claim in the preprint | How to test it |
 |---|---|---|
 | 1, 8–9 | Two explicit words share their complete endpoint records and give $(T,M,H)=(1,9,9)$ and $(1,10,9)$. | [Forward rule and independent inverse recurrence](../../literature/middle_power.py) |
 | 11–16 | With $T=1$, the first positive $H$ giving infinitely many middle counts is six. The paper classifies all nine smallest positive endpoints. | [Finite overestimate with 533 states](../../literature/middle-small.md) and [two-coefficient induction](../../literature/middle-elementary.md) |
@@ -34,7 +36,7 @@ From the repository root, run the following commands with Python 3.10 or newer a
     python3 -EB literature/verify_modular_cuts.py
     bash formalizations/modular-cuts/verify.sh --cache
 
-The [quick check](check_manuscript.py) verifies Figure 1, all 45 coefficients at each endpoint, four example gaps and the two mixed-modulus branch obstructions. The longer Python runner compares regenerated output with checked-in transcripts. The Lean runner compiles into a temporary directory and checks the reported dependencies of selected theorems. The English arguments connecting recurrence, state, word, and growth results are still required.
+The [quick check](check_manuscript.py) verifies Figure 1, all 45 coefficients at each endpoint, four example gaps and the two mixed-modulus branch obstructions. The longer Python runner compares regenerated output with checked-in transcripts. The Lean runner compiles into a temporary directory and checks the reported dependencies of selected theorems. For the fixed-endpoint classification the passage from power inequalities to the real logarithmic limit is in prose. Other parts of the manuscript, including the general modular construction, still require the written arguments.
 
 To rebuild the paper, run twice in this directory.
 
@@ -49,4 +51,4 @@ The vector figure is included. Its optional [generator](make_figure.py) uses Rep
 3. Check that balancing the multiplicities of the scalar factors really fixes the size independently of the high-coefficient choices in Sections 23–25.
 4. Compare with the literature on preimages of bounded-repetition stacks before making any novelty claim.
 
-OpenAI Codex and its parallel agents developed these arguments, tests and text under Rudik Rompich’s direction. This is a working draft. No independent peer review or public deposit is claimed.
+OpenAI Codex and its parallel agents developed these arguments, tests and text under Rudik Rompich’s direction. This preprint has not undergone independent peer review.

@@ -1,0 +1,8 @@
+K 35 h 6 tuples 4 strict comparisons 272 all distinguished individually at each reversed index 13 through 52
+K 41 h 12 tuples 8 strict comparisons 1360 all distinguished individually at each reversed index 24 through 61
+K 53 h 24 tuples 16 strict comparisons 7528 all distinguished individually at each reversed index 37 through 79
+K 61 h 9 tuples 16 strict comparisons 9736 all distinguished individually at each reversed index 29 through 91
+K 59 h 18 tuples 32 strict comparisons 38656 all distinguished individually at each reversed index 35 through 88
+K 68 h 128 tuples 8 strict comparisons 2368 all distinguished individually at each reversed index 28 through 101
+K 70 h 192 tuples 32 strict comparisons 45632 all distinguished individually at each reversed index 39 through 104
+K 48 h 6 common endpoints, equal linear coefficient 132, first reversed difference 6

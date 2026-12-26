@@ -1,6 +1,6 @@
 # Formal proof index
 
-[Modular cuts and middle spectra](modular-cuts/README.md) lists the algebraic and arithmetic parts of the current stack-sorting draft checked in Lean.
+[Modular cuts and middle spectra](modular-cuts/README.md) covers the fixed-endpoint classification on actual words and selected steps of the modular construction in the [simultaneous counts preprint](../research-notes/simultaneous/).
 
 | Result | Lean source | Scope |
 | --- | --- | --- |

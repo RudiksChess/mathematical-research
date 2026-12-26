@@ -1,0 +1,10 @@
+n 1 alphabet at most 1 words 1
+n 2 alphabet at most 2 words 3
+n 3 alphabet at most 3 words 13
+n 4 alphabet at most 4 words 74
+n 5 alphabet at most 5 words 530
+n 6 alphabet at most 6 words 4550
+n 7 alphabet at most 7 words 45570
+n 8 alphabet at most 4 words 31080
+n 9 alphabet at most 4 words 92400
+Tests [('length budgets', 27988), ('length count 0', 25794), ('length count 1', 1868), ('length count 2', 326), ('next checked', 174221), ('parity equality', 7923), ('parity needed', 55), ('short fresh', 2283)]

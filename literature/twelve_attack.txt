@@ -1,0 +1,4 @@
+N 43 (T,M,H) (1, 0, 12) one endpoint pair, 64 recovered triples
+distinct reversed prefixes [(8, 1), (9, 2), (11, 4), (15, 11), (20, 34), (25, 54), (30, 64), (32, 64), (128, 64)]
+N 44 (T,M,H) (1, 0, 12) one endpoint pair, 64 recovered triples
+distinct reversed prefixes [(8, 1), (9, 2), (11, 4), (15, 11), (20, 34), (25, 54), (30, 64), (32, 64), (131, 64)]

@@ -1,0 +1,15 @@
+K 31 h 4 c 0 words 1 degrees 93 weak 7 min 1 max 4
+K 31 h 6 c 1 words 1 degrees 93 weak 7 min 2/31 max 1
+K 31 h 12 c 1 words 1 degrees 93 weak 7 min 4/31 max 1
+K 31 h 9 c 2 words 1 degrees 93 weak 7 min 54/138415 max 1
+K 31 h 18 c 2 words 1 degrees 93 weak 7 min 108/138415 max 1
+K 32 h 4 c 0 words 1 degrees 96 weak 7 min 1 max 4
+K 32 h 6 c 1 words 1 degrees 96 weak 7 min 1/16 max 1
+K 32 h 12 c 1 words 1 degrees 96 weak 7 min 1/8 max 1
+K 32 h 9 c 2 words 1 degrees 96 weak 7 min 27/76048 max 1
+K 32 h 18 c 2 words 1 degrees 96 weak 7 min 27/38024 max 1
+K 80 h 4 c 0 words 1 degrees 240 weak 7 min 1 max 4
+K 80 h 6 c 1 words 2 degrees 480 weak 14 min 1/24 max 1
+K 80 h 12 c 1 words 2 degrees 480 weak 14 min 1/12 max 12332086694267970519/9745620018176263576
+K 80 h 9 c 2 words 1 degrees 240 weak 7 min 43/466576 max 1
+K 80 h 18 c 2 words 1 degrees 240 weak 7 min 43/233288 max 1

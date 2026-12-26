@@ -8,7 +8,9 @@
 
 ## Simultaneous preimage counts
 
-The [draft and reading guide](../research-notes/simultaneous/README.md) connect the following arguments to the [selected Lean checks](../formalizations/modular-cuts/README.md). Run [the transcript checker](verify_modular_cuts.py) to repeat the computational tests.
+For the follow-up research see the [envelope audit](envelope-review.md), [window conjecture](middle-windows.md), [single-coefficient argument](middle-one-coefficient.md) and [multiplication table at six](middle-edge-six.md).
+
+The [preprint and reading guide](../research-notes/simultaneous/README.md) connect the following arguments to the [selected Lean checks](../formalizations/modular-cuts/README.md). Run [the transcript checker](verify_modular_cuts.py) to repeat the computational tests.
 
 - [Fixed endpoint classification](middle-classification.md), [small exact spectra](middle-small.md), [hand proof](middle-elementary.md), and [growth bounds](middle-growth.md).
 - [Every stack capacity at once](uniform.md), [the double-occurrence case](universal.md), [optimal order for permutations](permutation-linear.md), and [one repeated label](one-double-image.md).
