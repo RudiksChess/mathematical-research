@@ -1,6 +1,6 @@
 # Simultaneous preimage counts for stack sorting with bounded repetition
 
-**Rudik Rompich · 25 December 2026 · Local draft for independent review**
+**Rudik Rompich · 25 December 2026 · Preprint v1.0 · Awaiting independent review**
 
 [Read the 26-page paper](main.pdf) · [LaTeX](main.tex) · [Lean scope](../../formalizations/modular-cuts/README.md) · [Verification runner](../../literature/verify_modular_cuts.py)
 
@@ -12,7 +12,7 @@ The [word-level proof](../../formalizations/modular-cuts/WordOverall.lean) and [
 
 ## Where to start
 
-| Pages | Claim in the draft | How to test it |
+| Pages | Claim in the preprint | How to test it |
 |---|---|---|
 | 1, 8–9 | Two explicit words share their complete endpoint records and give $(T,M,H)=(1,9,9)$ and $(1,10,9)$. | [Forward rule and independent inverse recurrence](../../literature/middle_power.py) |
 | 11–16 | With $T=1$, the first positive $H$ giving infinitely many middle counts is six. The paper classifies all nine smallest positive endpoints. | [Finite overestimate with 533 states](../../literature/middle-small.md) and [two-coefficient induction](../../literature/middle-elementary.md) |
@@ -51,4 +51,4 @@ The vector figure is included. Its optional [generator](make_figure.py) uses Rep
 3. Check that balancing the multiplicities of the scalar factors really fixes the size independently of the high-coefficient choices in Sections 23–25.
 4. Compare with the literature on preimages of bounded-repetition stacks before making any novelty claim.
 
-OpenAI Codex and its parallel agents developed these arguments, tests and text under Rudik Rompich’s direction. This is a working draft. No independent peer review or public deposit is claimed.
+OpenAI Codex and its parallel agents developed these arguments, tests and text under Rudik Rompich’s direction. This preprint has not undergone independent peer review.
